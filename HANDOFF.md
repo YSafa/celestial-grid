@@ -2,7 +2,7 @@
 _Son güncelleme: 2026-12-26_
 
 ## Şu anki hedef
-2.1.1 (24) yayında; 2.3.0 (32) incelemede (27.12.2026).
+2.3.0 (32) yayında (27.12.2026, tam dağıtım).
 
 ## Son oturumda yapılanlar
 - 26.12: AdMob ONAYLANDI ("Hazır"), telefonda ödüllü reklam açıldı (test cihazı: "Test Ad"). Gizlilik/hesap silme adresleri AdMob'da
@@ -31,8 +31,7 @@ _Son güncelleme: 2026-12-26_
 - Türkçe mağaza girişi incelemeye gönderildi
 
 ## Sıradaki adım
-0. 2.1.1 (24) yayında. Yeni mağaza metni ve test listesinin kaldırılması 27.12'de onaylandı, incelemede bekleyen bir şey yok:
-   yeni sürüm gönderilebilir, arkadaşlar herkese açık yorum yazabilir
+0. Test listesinin kaldırılması 27.12'de onaylandı: arkadaşlar herkese açık yorum yazabilir
 4. App Check → Enforce'tan ÖNCE: Firebase proje ayarlarına telefondaki imzanın SHA-256'sını ekle (Play Integrity
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
@@ -46,12 +45,9 @@ _Son güncelleme: 2026-12-26_
   get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
 - 2.3.0 (32) yazıldı: takımyıldız yolculuğu. Telefonda (USB, 27.12) tamam: açılış, düello + bağlantı, takvim, gökyüzü, sakin mod.
   Kullanıcı isteğiyle yıldız uçuşu yavaşladı (1,8 sn) ve istatistiğe sakin mod sayısı eklendi: hızını onaylasın
-- **2.3.0 (32) 27.12'de üretim incelemesine gönderildi** (tam dağıtım; 2.1.2-2.2.0 içinde, etiketler `v2.1.2`-`v2.3.0` atıldı).
-  İnceleme bitmeden Play Console'da başka değişiklik gönderme (baştan başlar). Yayına girince: kullanıcı USB sürümünü
-  kaldırıp Play'den kursun (Google Play'e bağlı), bağlantı Play imzasıyla da `verified` mı bak
-- 2.3.0 yayına girince mağaza sayfası (kullanıcı onayladı): yeni açıklama ve 8'er görsel (EN + TR) Play Console'da
-  TASLAK kayıtlı. Yayına girince: varsayılan mağaza girişi → İleri → "Öğeleri etiketleme" (kullanıcı kararı) → Kaydet →
-  Yayın özeti'nden gönder
+- **2.3.0 (32) 27.12'de yayına girdi.** Yeni mağaza açıklaması ve 8'er görsel (EN + TR) aynı gün incelemeye gönderildi; bitmeden
+  Play Console'da başka değişiklik gönderme (baştan başlar). Kullanıcı USB sürümünü kaldırıp Play'den kursun (Google Play'e
+  bağlı), sonra düello bağlantısı Play imzasıyla da oyunu açıyor mu dene (`pm get-app-links` → `verified`)
 - Dahili testteki "BEN" listesinin işareti 27.12'de kaldırıldı: hiçbir test kanalında test kullanıcısı yok
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
