@@ -16,20 +16,20 @@ class ProgressController extends Notifier<Progress> {
   Progress build() => ref.read(storageProvider).loadProgress();
 
   /// Records that [level] was solved in [time] with [moves] moves using
-  /// [hints] hints, and unlocks the following level. Without [records]
-  /// (calm mode) the solve counts, but sets no best time or fewest moves.
+  /// [hints] hints, and unlocks the following level. In [calm] mode the
+  /// solve counts, but sets no best time or fewest moves.
   void levelCompleted(
     int level, {
     Duration time = Duration.zero,
     int hints = 0,
     int? moves,
-    bool records = true,
+    bool calm = false,
   }) {
     final p = state;
     final best = p.bestTime;
-    final fastest = records && (best == null || time < best);
+    final fastest = !calm && (best == null || time < best);
     final record =
-        records &&
+        !calm &&
         moves != null &&
         (p.fewestMoves == null || moves < p.fewestMoves!);
     state = Progress(
@@ -44,6 +44,7 @@ class ProgressController extends Notifier<Progress> {
       fewestMovesLevel: record ? level : p.fewestMovesLevel,
       totalMoves: p.totalMoves + (moves ?? 0),
       movesRecorded: p.movesRecorded + (moves == null ? 0 : 1),
+      calmSolved: p.calmSolved + (calm ? 1 : 0),
       solvedDays: p.solvedDays,
       lateDays: p.lateDays,
     );

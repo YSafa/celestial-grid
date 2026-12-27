@@ -60,6 +60,9 @@ class StatsGrid extends StatelessWidget {
         '${p.solvedCount}',
         c.cyan,
       ),
+      // Only for who used calm mode; these levels are part of the count above.
+      if (p.calmSolved > 0)
+        (Icons.spa_outlined, context.s.calmMode, '${p.calmSolved}', c.emerald),
       (
         Icons.bolt,
         context.s.statBest,

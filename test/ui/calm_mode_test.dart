@@ -82,8 +82,21 @@ void main() {
     final progress = container.read(progressProvider);
     expect((progress.currentLevel, progress.solvedCount), (2, 1));
     expect((progress.bestTime, progress.fewestMoves), (null, null));
+    expect(Progress.fromJson(progress.toJson()).calmSolved, 1);
     expect(container.read(levelRecordsProvider), isEmpty);
     expect(container.read(walletProvider).dust, greaterThan(dust));
+  });
+
+  testWidgets('the statistics name the levels solved in calm mode', (
+    tester,
+  ) async {
+    final container = await pumpApp(tester, calm: true);
+    await winLevel(tester, container);
+    await tester.tap(find.byKey(const ValueKey('win-menu')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const ValueKey('stats-button')));
+    await tester.pumpAndSettle();
+    expect(find.text('Sakin mod'), findsOneWidget);
   });
 
   testWidgets('off, everything is shown and recorded as before', (
@@ -94,6 +107,7 @@ void main() {
     expect(find.text('SÜRE'), findsWidgets);
     expect(container.read(levelRecordsProvider), hasLength(1));
     expect(container.read(progressProvider).fewestMoves, isNotNull);
+    expect(container.read(progressProvider).calmSolved, 0);
   });
 
   testWidgets('the settings switch turns it on and it is remembered', (

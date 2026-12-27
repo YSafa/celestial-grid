@@ -5,6 +5,7 @@ import 'package:binario/game/ads.dart';
 import 'package:binario/game/game_controller.dart';
 import 'package:binario/storage/game_storage.dart';
 import 'package:binario/ui/app.dart';
+import 'package:binario/ui/loading_screen.dart';
 import 'package:binario/ui/widgets/constellation_view.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -89,8 +90,8 @@ void main() {
       findsOneWidget,
     );
     expect(name(), findsNothing);
-    // Within about a second the next level is there.
-    await tester.pump(const Duration(milliseconds: 600));
+    // After the flight the next level is there.
+    await tester.pump(LoadingScreen.flight);
     await tester.pump(const Duration(milliseconds: 500));
     await tester.pumpAndSettle();
     expect(loading(), findsNothing);
@@ -112,7 +113,7 @@ void main() {
   ) async {
     final container = await pumpApp(tester, level: 10);
     await winAndGoOn(tester, container);
-    await tester.pump(const Duration(seconds: 1));
+    await tester.pump(LoadingScreen.flight);
     expect(name(), findsOneWidget);
     expect(find.text('Takımyıldız tamamlandı!'), findsOneWidget);
     expect(find.text('+1 ipucu hakkı, +2 geri al hakkı'), findsOneWidget);
@@ -128,7 +129,7 @@ void main() {
   ) async {
     final container = await pumpApp(tester, level: 50);
     await winAndGoOn(tester, container);
-    await tester.pump(const Duration(seconds: 1));
+    await tester.pump(LoadingScreen.flight);
     expect(find.text('Denizciler yeniden yolunu buldu.'), findsOneWidget);
     await tester.tap(loading());
     await tester.pumpAndSettle();

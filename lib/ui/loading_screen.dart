@@ -64,7 +64,7 @@ class LoadingScreen extends ConsumerStatefulWidget {
   static const minimumTime = Duration(milliseconds: 400);
 
   /// How long the star takes to its place, line included.
-  static const flight = Duration(milliseconds: 950);
+  static const flight = Duration(milliseconds: 1800);
 
   /// How long a completed constellation stays, and with a line of the story.
   static const completedTime = Duration(milliseconds: 2600);

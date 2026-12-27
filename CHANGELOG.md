@@ -13,10 +13,11 @@ computer. Work that is not in a shared build yet goes under *Unreleased*.
   star, every 10 levels complete one of 40 constellations (then once more in
   gold). It follows from the level, so everyone's sky is already lit.
 - On the way to the next level the won star flies to its place and draws its
-  line (about a second; a tap skips it). The tenth completes the
+  line (about two seconds; a tap skips it). The tenth completes the
   constellation, with its name, the 10-level reward and, every fifth time, a
   line of a short story. No full-screen ad then: it waits for the next win.
 - The sky: the constellation above the menu's title opens all of them.
+- The statistics show how many levels were solved in calm mode.
 
 ## 2.2.0 — 2026-12-27
 

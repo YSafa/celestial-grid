@@ -19,6 +19,7 @@ class Progress {
     this.fewestMovesLevel,
     this.totalMoves = 0,
     this.movesRecorded = 0,
+    this.calmSolved = 0,
     this.solvedDays = const {},
     this.lateDays = const {},
   });
@@ -57,6 +58,10 @@ class Progress {
   /// Solves whose moves were counted (solves before move tracking are not).
   final int movesRecorded;
 
+  /// Levels solved in calm mode (part of [solvedCount]; they set no best
+  /// time or fewest moves).
+  final int calmSolved;
+
   /// Daily puzzles solved on their day (`DailyDay.key`), for the calendar.
   final Set<String> solvedDays;
 
@@ -83,6 +88,7 @@ class Progress {
     'fewestMovesLevel': fewestMovesLevel,
     'totalMoves': totalMoves,
     'movesRecorded': movesRecorded,
+    if (calmSolved > 0) 'calmSolved': calmSolved,
     if (solvedDays.isNotEmpty) 'solvedDays': solvedDays.toList()..sort(),
     if (lateDays.isNotEmpty) 'lateDays': lateDays.toList()..sort(),
   };
@@ -104,6 +110,7 @@ class Progress {
       fewestMovesLevel: json['fewestMovesLevel'] as int?,
       totalMoves: json['totalMoves'] as int? ?? 0,
       movesRecorded: json['movesRecorded'] as int? ?? 0,
+      calmSolved: json['calmSolved'] as int? ?? 0,
       solvedDays: days('solvedDays'),
       lateDays: days('lateDays'),
     );

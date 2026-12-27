@@ -48,11 +48,10 @@ _Son güncelleme: 2026-12-26_
 - 2.2.0 (30) yazıldı ve derlendi (`dist/`): düello + takvim. TELEFONDA DENENMEDİ (kablo takılı değildi), deneyince `v2.2.0`
   etiketle: sakin mod, takvim, düello gönder, bağlantı oyunu açıyor mu (kapalıyken ve açıkken; `adb shell pm
   get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
-- 2.3.0 (31) yazıldı: takımyıldız yolculuğu
-- **SIRADAKİ: telefonda dene, sonra tek yayın.** Telefonda (USB, 27.12) tamam: açılış, bağlantı doğrulaması
-  (`verified`), oyun açıkken bağlantı → düello daveti. Kalanlar (kullanıcı deniyor): sakin mod, takvim, düello gönder + oyun
-  kapalıyken bağlantı, yıldız uçuşu akıcı mı, 10. bölüm geçişi, gökyüzü. Sorun yoksa `v2.2.0` ve `v2.3.0` etiketle, mağaza
-  metni incelemesi bitmişse AAB'yi yükle (sürüm notu: `CHANGELOG` 2.1.2-2.3.0). İyi olur: yeni ekranlarla mağaza görselleri
+- 2.3.0 (32) yazıldı: takımyıldız yolculuğu. Telefonda (USB, 27.12) tamam: açılış, düello + bağlantı, takvim, gökyüzü, sakin mod.
+  Kullanıcı isteğiyle yıldız uçuşu yavaşladı (1,8 sn) ve istatistiğe sakin mod sayısı eklendi: hızını onaylasın
+- **SIRADAKİ: tek yayın.** `v2.2.0` ve `v2.3.0` etiketle, mağaza metni incelemesi bitmişse AAB'yi yükle (kullanıcı yükler),
+  sürüm notu `CHANGELOG` 2.1.2-2.3.0. İyi olur: yeni ekranlarla mağaza görselleri
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

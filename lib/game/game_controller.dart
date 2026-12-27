@@ -353,7 +353,7 @@ class GameController extends Notifier<GameState?> {
           time: time,
           hints: next.hintsUsed,
           moves: next.moves,
-          records: !calm,
+          calm: calm,
         );
     ref.read(adsProvider.notifier).recordSolve();
     return next;
