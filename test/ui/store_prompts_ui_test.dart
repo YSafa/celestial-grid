@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:typed_data';
 
 import 'package:binario/core/daily.dart';
 import 'package:binario/core/model.dart';
@@ -38,7 +39,8 @@ void main() {
   late _SlowDaily daily;
   late FakeUpdateService update;
   late FakeReviewService review;
-  late List<String> shared;
+  late List<(String, int?)> shared;
+  late bool pictureWorks;
 
   setUp(() {
     now = DateTime.utc(2026, 12, 27, 9);
@@ -46,6 +48,7 @@ void main() {
     update = FakeUpdateService();
     review = FakeReviewService();
     shared = [];
+    pictureWorks = true;
   });
 
   Future<ProviderContainer> pumpApp(
@@ -70,7 +73,13 @@ void main() {
         dailyServiceProvider.overrideWithValue(daily),
         updateServiceProvider.overrideWithValue(update),
         reviewServiceProvider.overrideWithValue(review),
-        shareTextProvider.overrideWithValue((text) async => shared.add(text)),
+        shareSheetProvider.overrideWithValue(
+          (text, {image}) async => shared.add((text, image?.length)),
+        ),
+        shareImageProvider.overrideWithValue((context, card) async {
+          if (!pictureWorks) throw StateError('no picture');
+          return Uint8List(7);
+        }),
         if (reminders != null)
           reminderServiceProvider.overrideWithValue(reminders),
       ],
@@ -210,16 +219,38 @@ void main() {
     });
   });
 
-  testWidgets('the daily result is shared without the board', (tester) async {
+  testWidgets('the daily result is shared as a picture with the link', (
+    tester,
+  ) async {
+    final container = await pumpApp(tester);
+    await winDaily(tester, container);
+    await tester.tap(find.byKey(const ValueKey('share-result')));
+    await tester.pumpAndSettle();
+    expect(shared, [
+      (
+        'Celestial Grid · Günlük bulmaca · 27 Ara\n'
+            'https://play.google.com/store/apps/details?id=com.ysafa.binario',
+        7,
+      ),
+    ]);
+  });
+
+  testWidgets('without a picture the result is shared in words', (
+    tester,
+  ) async {
+    pictureWorks = false;
     final container = await pumpApp(tester);
     await winDaily(tester, container);
     await tester.tap(find.byKey(const ValueKey('share-result')));
     await tester.pumpAndSettle();
     final moves = container.read(dailyGameControllerProvider)!.moves;
     expect(shared, [
-      'Celestial Grid · Günlük bulmaca · 27 Ara\n'
-          '⏱ 01:12 · Hamle: $moves · ⭐ Yardımcısız\n'
-          'https://play.google.com/store/apps/details?id=com.ysafa.binario',
+      (
+        'Celestial Grid · Günlük bulmaca · 27 Ara\n'
+            '⏱ 01:12 · Hamle: $moves · ⭐ Yardımcısız\n'
+            'https://play.google.com/store/apps/details?id=com.ysafa.binario',
+        null,
+      ),
     ]);
   });
 

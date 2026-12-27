@@ -167,19 +167,29 @@ class _GameScreenState extends ConsumerState<GameScreen> {
       (ModalRoute.of(context)?.isCurrent ?? false) &&
       (ref.read(_gameProvider)?.isWon ?? false);
 
+  bool _sharing = false;
+
   /// Opens the share sheet with the daily result of [game].
-  void _shareDaily(GameState game) {
+  Future<void> _shareDaily(GameState game) async {
+    if (_sharing) return;
+    _sharing = true;
     playSfx(ref, Sfx.click);
-    ref.read(shareTextProvider)(
-      dailyShareText(
-        context,
+    final difficulty = _dailyDifficulty;
+    await shareDaily(
+      context,
+      ref,
+      DailyShare(
         day: game.day!,
         time: game.elapsedBefore,
         moves: game.moves,
         helpers: game.hintsUsed + game.undosUsed,
         streak: ref.read(dailyProvider.notifier).streak.count,
+        difficulty: difficulty == null
+            ? null
+            : difficultyName(context, difficulty),
       ),
     );
+    _sharing = false;
   }
 
   /// Taps a cell and plays the move sound if the board changed (the win
