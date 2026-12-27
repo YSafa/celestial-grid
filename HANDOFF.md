@@ -49,7 +49,10 @@ _Son güncelleme: 2026-12-26_
 - **2.3.0 (32) 27.12'de üretim incelemesine gönderildi** (tam dağıtım; 2.1.2-2.2.0 içinde, etiketler `v2.1.2`-`v2.3.0` atıldı).
   İnceleme bitmeden Play Console'da başka değişiklik gönderme (baştan başlar). Yayına girince: kullanıcı USB sürümünü
   kaldırıp Play'den kursun (Google Play'e bağlı), bağlantı Play imzasıyla da `verified` mı bak
-- Sonra (öneri): mağaza açıklaması + ekran görüntülerine takvim, gökyüzü, düello (`docs/screenshots/`)
+- 2.3.0 yayına girince mağaza sayfası (kullanıcı onayladı): yeni açıklama `store/listing-*.md`'de hazır (EN + TR), görseller
+  `dist/magaza-en` ve `dist/magaza-tr` (8'er, numara sırasıyla; kullanıcı yükler). Eski 7 görsel silinir. Yapay zeka beyanı:
+  "etiketleme" (kullanıcı kararı). Sonra incelemeye gönder
+- Dahili testteki "BEN" listesinin işareti 27.12'de kaldırıldı: hiçbir test kanalında test kullanıcısı yok
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

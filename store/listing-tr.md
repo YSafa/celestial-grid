@@ -22,6 +22,11 @@ Neden Celestial Grid?
   bölüm için kontrol eder.
 • Günlük bulmaca: her gün herkese aynı yeni bulmaca, tek deneme ve sıralama.
   Serini sürdür, ilk 3'e girip ödül kazan.
+• Takımyıldız yolculuğu: çözdüğün her bölüm bir yıldız yakar, 10 bölüm kendi
+  gökyüzünde 40 takımyıldızdan birini tamamlar.
+• Takvim: günlük bulmacayı mı kaçırdın? Sonradan oyna, ayın madalyasını topla.
+• Düello: arkadaşına bir bölüm gönder, kim daha hızlı görün.
+• Sakin mod: süreyi ve hamleleri gizle, sadece keyfini çıkar.
 • Öğreten ipuçları: ipucu önce hatanı gösterir, sonra bir sonraki adımı ve
   NEDEN doğru olduğunu açıklar.
 • Gerektiğinde yardımcılar: İpucu, Geri al ve "Hatasız" kontrolü.
@@ -55,5 +60,5 @@ Celestial Grid 2.3
 - Uygulama ikonu 512x512: `store/icon-512.png`
 - Öne çıkan görsel 1024x500: `store/feature-graphic.png`
 - Telefon ekran görüntüleri 1080x2160: `docs/screenshots/*.png`
-  (önerilen sıra: home_dark, game_dark, daily_win, leaderboard, shop,
-  win_dark, game_light)
+  (sıra, Play 8 tane alır: game_dark, constellation_done, home_dark, sky,
+  daily_win, calendar, leaderboard, shop)

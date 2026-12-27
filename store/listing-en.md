@@ -22,6 +22,11 @@ Why Celestial Grid?
   this for every level.
 • Daily puzzle: one new puzzle for everyone each day, one try, and a
   leaderboard. Keep your streak going and win prizes in the top 3.
+• Constellation journey: every level you solve lights a star, and 10 levels
+  complete one of 40 constellations in your own sky.
+• Calendar: missed a daily puzzle? Play it later, and collect the month's medal.
+• Duels: send a level to a friend and see who is faster.
+• Calm mode: hide the timer and the moves and just relax.
 • Hints that teach: a hint first points out your mistake, then shows the next
   step and explains WHY it is right.
 • Helpers when you need them: Hint, Undo and the "Flawless" check.
@@ -56,5 +61,5 @@ Celestial Grid 2.3
 - App icon 512x512: `store/icon-512.png`
 - Feature graphic 1024x500: `store/feature-graphic.png`
 - Phone screenshots 1080x2160: `docs/screenshots/en/*.png`
-  (suggested order: home_dark, game_dark, daily_win, leaderboard, shop,
-  win_dark, game_light)
+  (order, Play takes 8: game_dark, constellation_done, home_dark, sky,
+  daily_win, calendar, leaderboard, shop)
