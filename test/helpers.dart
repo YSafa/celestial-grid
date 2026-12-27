@@ -41,10 +41,13 @@ GeneratedPuzzle testLevel({
 
 /// An [AdService] for widget tests: "shows" ads at once and records them.
 class FakeAdService implements AdService {
-  FakeAdService({this.rewardEarned = true});
+  FakeAdService({this.rewardEarned = true, this.interstitialReady = true});
 
   /// What [showRewarded] answers.
   bool rewardEarned;
+
+  /// Whether a full-screen ad is loaded by the time it should show.
+  bool interstitialReady;
   int rewardedShown = 0;
   int interstitialsShown = 0;
   int interstitialsPrepared = 0;
@@ -65,7 +68,10 @@ class FakeAdService implements AdService {
   void prepareInterstitial() => interstitialsPrepared++;
 
   @override
-  Future<void> showInterstitial() async => interstitialsShown++;
+  Future<bool> showInterstitial() async {
+    if (interstitialReady) interstitialsShown++;
+    return interstitialReady;
+  }
 
   @override
   bool get privacyOptionsRequired => false;

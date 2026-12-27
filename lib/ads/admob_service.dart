@@ -143,21 +143,21 @@ class AdMobService implements AdService {
   }
 
   @override
-  Future<void> showInterstitial() async {
+  Future<bool> showInterstitial() async {
     final ad = _interstitial;
-    // Not loaded in time: no ad this time (the next due one is requested
-    // when its win screen opens).
-    if (ad == null) return;
+    // Not loaded in time (the player left the win screen quickly): the ad
+    // keeps loading and is shown after the next win instead.
+    if (ad == null) return false;
     _interstitial = null;
-    final closed = Completer<void>();
+    final closed = Completer<bool>();
     ad.fullScreenContentCallback = FullScreenContentCallback(
       onAdDismissedFullScreenContent: (ad) {
         ad.dispose();
-        closed.complete();
+        closed.complete(true);
       },
       onAdFailedToShowFullScreenContent: (ad, _) {
         ad.dispose();
-        closed.complete();
+        closed.complete(false);
       },
     );
     await ad.show();

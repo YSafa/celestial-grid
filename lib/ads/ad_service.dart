@@ -23,9 +23,10 @@ abstract class AdService {
   /// nothing when one is loaded already.
   void prepareInterstitial();
 
-  /// Shows the full-screen ad loaded by [prepareInterstitial]; completes when
-  /// it is closed (at once when none is ready: that time there is no ad).
-  Future<void> showInterstitial();
+  /// Shows the full-screen ad loaded by [prepareInterstitial]; completes with
+  /// `true` when it is closed, or with `false` when none was shown (not
+  /// loaded in time, or it failed): it then stays due for the next win.
+  Future<bool> showInterstitial();
 
   /// Whether the player must be able to change their ad consent (shown as
   /// "Gizlilik seçenekleri" in the settings).
@@ -52,7 +53,7 @@ class NoAdService implements AdService {
   void prepareInterstitial() {}
 
   @override
-  Future<void> showInterstitial() async {}
+  Future<bool> showInterstitial() async => false;
 
   @override
   bool get privacyOptionsRequired => false;

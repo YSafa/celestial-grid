@@ -55,7 +55,7 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
   (`ui/widgets/glyphs.dart`, sıra = şekil no, adlar Türkçe), 37 renk (`color.<hex>`) yıldıza VEYA aya, ikisi
   aynı renk olamaz. Envanter ana menüde ayrı (`ShopScreen(inventory: true)`)
 - Reklam: kurallar `game/ads.dart` (ilk 10 bölüm yok, 3 çözümde bir geçiş reklamı sadece kazanma ekranından
-  çıkarken, toz reklamı +10 günde 5). `AdMobService` (UMP izin), Windows/test `NoAdService`/`FakeAdService`.
+  çıkarken (Sonraki ya da Ana menü; yetişmeyen reklam sonraki kazanmaya kalır), toz reklamı +10 günde 5). `AdMobService` (UMP izin), Windows/test `NoAdService`/`FakeAdService`.
   Reklam sadece gösterilecekken istenir (`prepareInterstitial`, ödüllü dokununca). Gerçek kimlikler sadece release'te
   (`AdIds` kReleaseMode, uygulama kimliği build.gradle manifestPlaceholders), debug'da TEST; telefonu `AdIds.testDevices`'a
   ekle. Reklamsız (`AdState.adFree`): geçiş reklamı yok, toz reklamı kalır

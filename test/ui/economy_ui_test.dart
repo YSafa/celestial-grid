@@ -138,6 +138,42 @@ void main() {
     expect(container.read(adsProvider).solvesSinceInterstitial, 0);
   });
 
+  testWidgets('"next" shows the due full-screen ad too', (tester) async {
+    final ads = FakeAdService();
+    final container = await pumpGame(
+      tester,
+      ads: ads,
+      level: 12,
+      adState: const AdState(solvesSinceInterstitial: 2),
+    );
+    await solve(tester, container);
+    await tester.ensureVisible(find.byKey(const ValueKey('next-level')));
+    await tester.tap(find.byKey(const ValueKey('next-level')));
+    // The loading screen, then the next level.
+    for (var i = 0; i < 4; i++) {
+      await tester.pump(const Duration(milliseconds: 500));
+    }
+    expect(ads.interstitialsShown, 1);
+    expect(container.read(adsProvider).solvesSinceInterstitial, 0);
+  });
+
+  testWidgets('a full-screen ad not loaded in time stays due', (tester) async {
+    final ads = FakeAdService(interstitialReady: false);
+    final container = await pumpGame(
+      tester,
+      ads: ads,
+      level: 12,
+      adState: const AdState(solvesSinceInterstitial: 2),
+    );
+    await solve(tester, container);
+    await tester.ensureVisible(find.byKey(const ValueKey('win-menu')));
+    await tester.tap(find.byKey(const ValueKey('win-menu')));
+    await tester.pumpAndSettle();
+    expect(ads.interstitialsShown, 0);
+    expect(container.read(adsProvider).solvesSinceInterstitial, 3);
+    expect(container.read(adsProvider.notifier).interstitialDue(13), isTrue);
+  });
+
   testWidgets('no full-screen ad in the first ten levels', (tester) async {
     final ads = FakeAdService();
     final container = await pumpGame(

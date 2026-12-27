@@ -182,6 +182,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
 
   /// Leaves the win screen with [go] (next level or menu), first showing a
   /// full-screen ad when one is due (see [AdsController.interstitialDue]).
+  /// An ad that was not ready in time stays due for the next win.
   Future<void> _leaveWin(GameState game, VoidCallback go) async {
     playSfx(ref, Sfx.click);
     final ads = ref.read(adServiceProvider);
@@ -191,8 +192,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
           game.level,
           watchedRewarded: game.rewardDoubled,
         )) {
-      await ads.showInterstitial();
-      counter.interstitialShown();
+      if (await ads.showInterstitial()) counter.interstitialShown();
       if (!mounted) return;
     }
     go();

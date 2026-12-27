@@ -6,6 +6,13 @@ Player-facing changes of Celestial Grid, newest first. Versions follow
 `+` in `pubspec.yaml` goes up by one for every APK/AAB that leaves the
 computer. Work that is not in a shared build yet goes under *Unreleased*.
 
+## Unreleased
+
+### Fixed
+- A full-screen ad that was not loaded yet when the player quickly tapped
+  "next" was skipped and the count started again; it now comes after the
+  next win.
+
 ## 2.1.1 — 2026-12-26
 
 ### Added
