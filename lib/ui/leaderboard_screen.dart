@@ -9,6 +9,8 @@ import '../game/economy.dart';
 import '../game/level_board.dart';
 import 'daily_ui.dart';
 import 'l10n.dart';
+import 'share_result.dart';
+import 'sound.dart';
 import 'theme/app_colors.dart';
 import 'theme/app_theme.dart';
 import 'widgets/glass.dart';
@@ -81,9 +83,37 @@ class _LeaderboardScreenState extends ConsumerState<LeaderboardScreen> {
     });
   }
 
+  bool _sharing = false;
+
+  /// Shares the player's own [result] of [day], for who left the win screen
+  /// without doing so.
+  Future<void> _share(DailyDay day, DailyResult result) async {
+    if (_sharing) return;
+    _sharing = true;
+    playSfx(ref, Sfx.click);
+    final difficulty = ref.read(dailyProvider).difficultyOf(day);
+    await shareDaily(
+      context,
+      ref,
+      DailyShare(
+        day: day,
+        time: Duration(seconds: result.seconds),
+        moves: result.moves,
+        helpers: result.helpers,
+        streak: ref.read(dailyProvider.notifier).streak.count,
+        difficulty: difficulty == null
+            ? null
+            : difficultyName(context, difficulty),
+      ),
+    );
+    _sharing = false;
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.colors;
+    final today = ref.read(dailyProvider.notifier).today;
+    final mine = ref.watch(dailyProvider).resultOf(today);
     return Scaffold(
       body: SafeArea(
         child: Center(
@@ -112,7 +142,15 @@ class _LeaderboardScreenState extends ConsumerState<LeaderboardScreen> {
                         ),
                       ),
                     ),
-                    const SizedBox(width: 48),
+                    if (_tab == _Tab.today && mine != null)
+                      IconButton(
+                        key: const ValueKey('leaderboard-share'),
+                        tooltip: context.s.share,
+                        onPressed: () => _share(today, mine.result),
+                        icon: Icon(Icons.share_outlined, color: c.textMuted),
+                      )
+                    else
+                      const SizedBox(width: 48),
                   ],
                 ),
                 const SizedBox(height: 8),

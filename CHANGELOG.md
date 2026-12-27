@@ -12,6 +12,7 @@ computer. Work that is not in a shared build yet goes under *Unreleased*.
 - Share the daily result: a button on the daily win screen makes a picture
   with the time, moves and streak (never the board) in the player's own
   theme and shapes, and opens the phone's share sheet with it and a link.
+  The leaderboard has a small share button for today's own result as well.
 - When a newer version is on Google Play, the main menu offers it. It
   downloads while the player goes on, and installs after they leave the game
   from the menu. "No" is respected for three days.

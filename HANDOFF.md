@@ -39,19 +39,19 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **2.1.2 (26) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`), Play'e yüklenmedi, etiket yok. Telefonda
-  (USB) tamam: açılış, bulut kaydı geri gelmesi, hızlı sıralama, Paylaş düğmesi. DENENMEDİ: paylaşılan GÖRSEL (günlük günde
-  bir), geçiş reklamı (kullanıcının hesabı reklamsız). İçinde: güncelleme penceresi, günlük sonucunu paylaşma, Google yorum penceresi, son
+- **2.1.2 (27) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`), Play'e yüklenmedi, etiket yok. Telefonda
+  (USB) tamam: açılış, bulut kaydı geri gelmesi, hızlı sıralama, Paylaş düğmesi. DENENMEDİ: paylaşılan GÖRSEL (Sıralama → Bugün
+  sekmesindeki paylaş simgesiyle de denenir), geçiş reklamı (kullanıcının hesabı reklamsız). İçinde: güncelleme penceresi, günlük sonucunu paylaşma, Google yorum penceresi, son
   görülen sıralamayı hemen gösterme + paralel istekler, "Sonraki"ye hızlı basınca kaçan reklam düzeltmesi
-  1. Bir sonraki günlükte Paylaş görselini telefonda dene. Yayından sonra USB sürümü kaldırılıp Play'den kurulmalı
+  1. Paylaş görselini telefonda dene. Yayından sonra USB sürümü kaldırılıp Play'den kurulmalı
      (imza farklı; Google Play'e bağlı, ilerleme geri gelir)
   2. Mağaza metni + test listesi incelemesi bitince AAB'yi yükle (önce yüklenirse o inceleme baştan başlar)
   - Güncelleme penceresi ilk kez 2.1.2'den SONRAKİ sürümde görülür; yorum penceresini Google her zaman göstermez
   - `in_app_review` eski Kotlin eklentisi kullanıyor: derleme uyarısı, şimdilik zararsız, Flutter yükseltince bak
-- Sakin mod önerisi (2.1.3, kullanıcı onayı bekliyor): Ayarlar'da aç/kapat; süre/hamle gizli, rekor yazılmaz; bölüm, toz,
-  sıralama, ipucu hakları ve reklam aynı; sınırsız ipucu YOK (her bölüm ipucuyla geçilir); günlük etkilenmez
-- Sonraki sürümler (kullanıcı beğendi): arkadaşa meydan oku (karşı taraf o bölüme gelmemiş olabilir, çözülmeli), geçmiş
-  günlükler (seri/sıralama yok), aylık takvim + rozet, sakin mod (süre gizli)
+- **2.1.3 (öneri):** sakin mod (kullanıcı beğendi; ayrı sekme değil Ayarlar'da aç/kapat: süre/hamle gizli, rekor yazılmaz;
+  bölüm, toz, sıralama, ipucu hakları, reklam aynı; sınırsız ipucu YOK, günlük etkilenmez) + normal bölümde "meydan oku"
+  paylaşımı (aynı `ShareCard`; karşı taraf o bölüme gelmemiş olabilir, çözülmeli)
+- **2.2.0 (öneri):** aylık takvim + geçmiş günlükler tek ekranda (güne dokun → oyna; seri/sıralama/ödül yok) + aylık rozet
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

@@ -12,6 +12,7 @@ import 'theme/app_theme.dart';
 import 'widget_image.dart';
 import 'widgets/glass.dart';
 import 'widgets/symbol_view.dart';
+import 'widgets/win_panel.dart';
 
 /// The game's page on Google Play, at the end of shared texts.
 const storeLink =
@@ -99,13 +100,22 @@ class DailyShare {
   /// app's own widgets.
   ShareCard card(BuildContext context) {
     final s = context.s;
+    final c = context.colors;
     return ShareCard(
-      title: s.upper(s.daily),
-      subtitle: [_date(context), ?difficulty].join(' · '),
-      time: formatDuration(time),
-      moves: '${s.moves}: $moves',
+      title: s.upper(s.winTitle),
+      subtitle: [s.daily, _date(context), ?difficulty].join(' · '),
+      rows: [
+        (Icons.timer_outlined, s.upper(s.time), formatDuration(time), c.cyan),
+        (Icons.tag, s.upper(s.moves), '$moves', c.purple),
+        if (streak > 1)
+          (
+            Icons.local_fire_department_outlined,
+            s.upper(s.streakTitle),
+            '$streak',
+            c.rose,
+          ),
+      ],
       badge: helpers == 0 ? s.noHelpersBadge : null,
-      streak: streak > 1 ? '${s.streakTitle}: ${s.streakDays(streak)}' : null,
     );
   }
 }
@@ -129,28 +139,27 @@ Future<void> shareDaily(
   await share(image == null ? fullText : caption, image: image);
 }
 
-/// The square picture of a daily result, in the player's own colours and
-/// star and moon shapes.
+/// The picture of a daily result: the design's win panel (glowing star,
+/// "puzzle solved", glass rows) under the game's title, in the player's own
+/// colours and star shape.
 class ShareCard extends StatelessWidget {
   const ShareCard({
     super.key,
     required this.title,
     required this.subtitle,
-    required this.time,
-    required this.moves,
+    required this.rows,
     this.badge,
-    this.streak,
   });
 
-  /// Drawn at three times this size: 1080 x 1080 pixels.
-  static const size = Size.square(360);
+  /// Drawn at three times this size: 1080 x 1350 pixels.
+  static const size = Size(360, 450);
 
   final String title;
   final String subtitle;
-  final String time;
-  final String moves;
+
+  /// Icon, label (already in capitals), value and the value's colour.
+  final List<(IconData, String, String, Color)> rows;
   final String? badge;
-  final String? streak;
 
   @override
   Widget build(BuildContext context) {
@@ -158,6 +167,24 @@ class ShareCard extends StatelessWidget {
 
     /// One line that shrinks instead of wrapping (long languages).
     Widget line(Widget child) => FittedBox(fit: BoxFit.scaleDown, child: child);
+
+    /// The design's blurred colour discs behind the panel.
+    Widget blob(Alignment at, Color color) => Align(
+      alignment: at,
+      child: SizedBox.square(
+        dimension: 260,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: RadialGradient(
+              colors: [
+                color.withValues(alpha: 0.16),
+                color.withValues(alpha: 0),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
 
     // No Material above it off screen: without this one Flutter marks the
     // texts with its yellow "no style" underline.
@@ -172,97 +199,106 @@ class ShareCard extends StatelessWidget {
             stops: const [0, 0.5, 1],
           ),
         ),
-        child: Padding(
-          padding: const EdgeInsets.all(20),
-          child: Container(
-            decoration: BoxDecoration(
-              color: c.glassFill,
-              borderRadius: BorderRadius.circular(24),
-              border: Border.all(color: c.glassBorder),
-            ),
-            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 18),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                line(const GradientTitle(appTitle, size: 24)),
-                const Row(
-                  mainAxisSize: MainAxisSize.min,
+        child: Stack(
+          children: [
+            blob(const Alignment(-0.9, -0.6), c.cyan),
+            blob(const Alignment(0.9, 0.7), c.purple),
+            Positioned.fill(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+                child: Column(
                   children: [
-                    SizedBox.square(
-                      dimension: 64,
-                      child: SymbolView(CellSymbol.star, scale: 0.85),
-                    ),
-                    SizedBox(width: 12),
-                    SizedBox.square(
-                      dimension: 64,
-                      child: SymbolView(CellSymbol.moon, scale: 0.85),
+                    line(const GradientTitle(appTitle, size: 24)),
+                    const SizedBox(height: 18),
+                    Expanded(
+                      child: Container(
+                        width: double.infinity,
+                        decoration: BoxDecoration(
+                          color: c.overlay,
+                          borderRadius: BorderRadius.circular(24),
+                          border: Border.all(color: c.glassBorder),
+                        ),
+                        padding: const EdgeInsets.all(20),
+                        // Scripts with tall lines (Urdu, Burmese...) shrink.
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: SizedBox(
+                            width: 278,
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                const SizedBox.square(
+                                  dimension: 56,
+                                  child: SymbolView(
+                                    CellSymbol.star,
+                                    scale: 0.85,
+                                  ),
+                                ),
+                                const SizedBox(height: 12),
+                                line(
+                                  Text(
+                                    title,
+                                    style: AppTheme.text(
+                                      size: 26,
+                                      weight: 300,
+                                      spacing: 0.12,
+                                      color: c.textStrong,
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(height: 6),
+                                line(
+                                  Text(
+                                    subtitle,
+                                    style: AppTheme.text(
+                                      size: 13,
+                                      color: c.textMuted,
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(height: 18),
+                                for (final (icon, label, value, color) in rows)
+                                  WinStatRow(
+                                    icon: icon,
+                                    label: label,
+                                    value: value,
+                                    color: color,
+                                  ),
+                                if (badge != null) ...[
+                                  const SizedBox(height: 4),
+                                  line(
+                                    Row(
+                                      mainAxisSize: MainAxisSize.min,
+                                      children: [
+                                        Icon(
+                                          Icons.star_rounded,
+                                          size: 18,
+                                          color: c.amber,
+                                        ),
+                                        const SizedBox(width: 6),
+                                        Text(
+                                          badge!,
+                                          style: AppTheme.text(
+                                            size: 14,
+                                            weight: 500,
+                                            color: c.amber,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ],
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
                     ),
                   ],
                 ),
-                Column(
-                  children: [
-                    line(
-                      Text(
-                        title,
-                        style: AppTheme.text(
-                          size: 13,
-                          weight: 500,
-                          spacing: 0.15,
-                          color: c.textStrong,
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    line(
-                      Text(
-                        subtitle,
-                        style: AppTheme.text(size: 13, color: c.textMuted),
-                      ),
-                    ),
-                  ],
-                ),
-                Text(time, style: AppTheme.monoText(size: 56, color: c.cyan)),
-                line(
-                  Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text(
-                        moves,
-                        style: AppTheme.text(size: 15, color: c.purple),
-                      ),
-                      if (badge != null) ...[
-                        const SizedBox(width: 12),
-                        Icon(Icons.star_rounded, size: 18, color: c.amber),
-                        const SizedBox(width: 4),
-                        Text(
-                          badge!,
-                          style: AppTheme.text(size: 15, color: c.amber),
-                        ),
-                      ],
-                    ],
-                  ),
-                ),
-                if (streak != null)
-                  line(
-                    Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(
-                          Icons.local_fire_department_outlined,
-                          size: 18,
-                          color: c.rose,
-                        ),
-                        const SizedBox(width: 4),
-                        Text(
-                          streak!,
-                          style: AppTheme.text(size: 15, color: c.rose),
-                        ),
-                      ],
-                    ),
-                  ),
-              ],
+              ),
             ),
-          ),
+          ],
         ),
       ),
     );

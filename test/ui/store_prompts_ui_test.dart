@@ -235,6 +235,25 @@ void main() {
     ]);
   });
 
+  testWidgets('the leaderboard shares today\'s own result too', (tester) async {
+    final container = await pumpApp(tester);
+    Finder share() => find.byKey(const ValueKey('leaderboard-share'));
+    await tester.tap(find.byKey(const ValueKey('home-leaderboard')));
+    await tester.pumpAndSettle();
+    expect(share(), findsNothing, reason: 'nothing solved yet');
+    await tester.tap(find.byKey(const ValueKey('leaderboard-back')));
+    await tester.pumpAndSettle();
+    await winDaily(tester, container);
+    await tester.tap(find.byKey(const ValueKey('next-level')));
+    await tester.pumpAndSettle();
+    await tester.tap(share());
+    await tester.pumpAndSettle();
+    expect(shared, hasLength(1));
+    await tester.tap(find.text('Dün'));
+    await tester.pumpAndSettle();
+    expect(share(), findsNothing);
+  });
+
   testWidgets('without a picture the result is shared in words', (
     tester,
   ) async {

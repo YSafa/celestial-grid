@@ -143,44 +143,12 @@ class _WinPanelState extends State<WinPanel> with TickerProviderStateMixin {
                   ),
                   const SizedBox(height: 22),
                   for (final (icon, label, value, color, record, key) in rows)
-                    Container(
-                      margin: const EdgeInsets.only(bottom: 10),
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 12,
-                      ),
-                      decoration: BoxDecoration(
-                        color: c.glassFill,
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(
-                          color: record
-                              ? color.withValues(alpha: 0.5)
-                              : c.glassBorder,
-                        ),
-                      ),
-                      child: Row(
-                        children: [
-                          Icon(icon, size: 18, color: c.textMuted),
-                          const SizedBox(width: 10),
-                          Expanded(
-                            child: Text(
-                              context.s.upper(label),
-                              style: AppTheme.label(
-                                size: 13,
-                                color: c.textMuted,
-                              ),
-                            ),
-                          ),
-                          if (record) ...[
-                            _RecordChip(key: ValueKey(key), color: color),
-                            const SizedBox(width: 10),
-                          ],
-                          Text(
-                            value,
-                            style: AppTheme.monoText(size: 20, color: color),
-                          ),
-                        ],
-                      ),
+                    WinStatRow(
+                      icon: icon,
+                      label: context.s.upper(label),
+                      value: value,
+                      color: color,
+                      recordKey: record ? ValueKey(key) : null,
                     ),
                   if (widget.reward.dust > 0) ...[
                     const SizedBox(height: 4),
@@ -376,6 +344,65 @@ class ShareResultButton extends StatelessWidget {
           spacing: 0.1,
           color: c.textStrong,
         ),
+      ),
+    );
+  }
+}
+
+/// One glass row of the design's win panel: icon, label and value. Also used
+/// on the shared picture.
+class WinStatRow extends StatelessWidget {
+  const WinStatRow({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.color,
+    this.recordKey,
+  });
+
+  final IconData icon;
+
+  /// In capitals already (there is no language to read off screen).
+  final String label;
+  final String value;
+
+  /// The colour of the value.
+  final Color color;
+
+  /// Marks the row as a new record, with a chip of this key.
+  final Key? recordKey;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    final record = recordKey != null;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      decoration: BoxDecoration(
+        color: c.glassFill,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(
+          color: record ? color.withValues(alpha: 0.5) : c.glassBorder,
+        ),
+      ),
+      child: Row(
+        children: [
+          Icon(icon, size: 18, color: c.textMuted),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              label,
+              style: AppTheme.label(size: 13, color: c.textMuted),
+            ),
+          ),
+          if (record) ...[
+            _RecordChip(key: recordKey, color: color),
+            const SizedBox(width: 10),
+          ],
+          Text(value, style: AppTheme.monoText(size: 20, color: color)),
+        ],
       ),
     );
   }

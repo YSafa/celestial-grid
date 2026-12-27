@@ -62,15 +62,14 @@ void main() {
       const Directionality(
         textDirection: TextDirection.ltr,
         child: Center(
-          child: SizedBox.square(
-            dimension: 360,
+          child: SizedBox(
+            width: 360,
+            height: 450,
             child: ShareCard(
               title: 'a',
               subtitle: 'b',
-              time: '01:12',
-              moves: 'd',
+              rows: [(Icons.tag, 'c', '1', Colors.white)],
               badge: 'e',
-              streak: 'f',
             ),
           ),
         ),
@@ -81,8 +80,17 @@ void main() {
     }
   });
 
-  for (final (language, dark) in [('tr', true), ('ar', true), ('de', false)]) {
-    testWidgets('the picture is 1080 x 1080 and fits ($language)', (
+  for (final (language, dark) in [
+    ('tr', true),
+    ('de', false),
+    ('ar', true),
+    // Tall lines and long words.
+    ('ur', true),
+    ('my', true),
+    ('km', true),
+    ('ml', true),
+  ]) {
+    testWidgets('the picture is 1080 x 1350 and fits ($language)', (
       tester,
     ) async {
       late BuildContext context;
@@ -111,7 +119,7 @@ void main() {
         final codec = await ui.instantiateImageCodec(png);
         image = (await codec.getNextFrame()).image;
       });
-      expect((image.width, image.height), (1080, 1080));
+      expect((image.width, image.height), (1080, 1350));
       image.dispose();
       if (_out != null) File('$_out/card_$language.png').writeAsBytesSync(png);
       // An overflow while drawing off screen is reported here.
