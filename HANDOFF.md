@@ -39,7 +39,7 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **2.1.2 (27) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`), Play'e yüklenmedi, etiket yok. Telefonda
+- **2.1.2 (28) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`), Play'e yüklenmedi, etiket yok. Telefonda
   (USB) tamam: açılış, bulut kaydı geri gelmesi, hızlı sıralama, Paylaş düğmesi. DENENMEDİ: paylaşılan GÖRSEL (Sıralama → Bugün
   sekmesindeki paylaş simgesiyle de denenir), geçiş reklamı (kullanıcının hesabı reklamsız). İçinde: güncelleme penceresi, günlük sonucunu paylaşma, Google yorum penceresi, son
   görülen sıralamayı hemen gösterme + paralel istekler, "Sonraki"ye hızlı basınca kaçan reklam düzeltmesi

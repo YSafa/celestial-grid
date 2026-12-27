@@ -67,7 +67,7 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
 - Pencereler `game/store_prompts.dart` (Play: `play_store_prompts.dart`, Windows/test sahte): güncelleme (in-app update,
   flexible, Google'ın kendi penceresi) sadece ana menüde, 3 günde bir; kurulum sadece ana menüden çıkınca (reklam/satın alma
   da uygulamayı "arka plana" atar, kurulum oyunu kapatır). Yorum: günlük kazanma/rekor, 15 çözüm + 3 gün, sürümde bir kez
-- Paylaşma `ui/share_result.dart`: 1080x1350 görsel (Figma kazanma paneli; `ShareCard`, ekran dışında `ui/widget_image.dart` çizer) + kısa not ve
+- Paylaşma `ui/share_result.dart`: 1080x1080 görsel (kullanıcının seçtiği tasarım: yıldız + ay, büyük süre; `ShareCard`, ekran dışında `ui/widget_image.dart` çizer) + kısa not ve
   Play linki; görsel olmazsa düz metin. Tahta asla paylaşılmaz (cevap olur). Sıralamalar önce son görüleni gösterir
   (`game/board_cache.dart`), profil değişince silinir
 - Bulut kaydı `game/cloud_save.dart`: sadece Google Play'e bağlı profil, `profiles/{uid}.save` (ayarlar ve yarım
