@@ -35,13 +35,17 @@ Why Celestial Grid?
 
 Available in 84 languages, from English, Spanish, Japanese and Hindi to Arabic, Russian, Thai and Swahili.
 
-**Release notes 2.0.0 (500):**
+**Release notes 2.3.0 (500):**
 
-Celestial Grid 2.0
-• Daily puzzle: a new puzzle for everyone every day, with a leaderboard, streak and prizes
-• Cloud save with Google Play
-• Star dust packs and "Remove ads" in the shop, redeem codes
-• A reminder when the next daily puzzle is ready
+Celestial Grid 2.3
+• Constellation journey: every level you solve lights a star in your own sky
+• Calendar: play the daily puzzles you missed
+• Duels: send a level to a friend and beat each other's time
+• Share your daily result as a picture
+• Calm mode: no time, no move counter
+• Leaderboards open much faster
+• The game tells you when a new version is ready
+• Small fixes
 
 **Category:** Games › Puzzle
 **Contact website:** https://github.com/YSafa/celestial-grid

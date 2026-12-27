@@ -35,13 +35,17 @@ Neden Celestial Grid?
 
 84 dilde: Türkçe, İngilizce, İspanyolca, Japonca, Hintçe, Arapça, Rusça, Tayca, Svahili ve daha fazlası.
 
-**Sürüm notları 2.0.0 (500):**
+**Sürüm notları 2.3.0 (500):**
 
-Celestial Grid 2.0
-• Günlük bulmaca: her gün herkese yeni bir bulmaca, sıralama, seri ve ödüller
-• Google Play ile bulut kaydı
-• Mağazada yıldız tozu paketleri ve "Reklamları kaldır", kod kullanma
-• Yeni günlük bulmaca hazır olunca bildirim
+Celestial Grid 2.3
+• Takımyıldız yolculuğu: çözdüğün her bölüm kendi gökyüzünde bir yıldız yakar
+• Takvim: kaçırdığın günlük bulmacaları oyna
+• Düello: arkadaşına bir bölüm gönder, birbirinizin süresini geçin
+• Günlük sonucunu görsel olarak paylaş
+• Sakin mod: süre ve hamle sayacı yok
+• Sıralamalar çok daha hızlı açılıyor
+• Yeni sürüm çıkınca oyun haber verir
+• Küçük düzeltmeler
 
 **Kategori:** Oyunlar › Bulmaca
 **Gizlilik politikası:** https://ysafa.github.io/celestial-grid/privacy-policy
