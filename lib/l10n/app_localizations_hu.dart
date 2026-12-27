@@ -863,6 +863,9 @@ class AppLocalizationsHu extends AppLocalizations {
   String get leaderboard => 'Ranglista';
 
   @override
+  String get share => 'Megosztás';
+
+  @override
   String get leaderboardToday => 'Ma';
 
   @override

@@ -862,6 +862,9 @@ class AppLocalizationsKn extends AppLocalizations {
   String get leaderboard => 'ಲೀಡರ್‌ಬೋರ್ಡ್';
 
   @override
+  String get share => 'ಹಂಚಿಕೊಳ್ಳಿ';
+
+  @override
   String get leaderboardToday => 'ಇಂದು';
 
   @override

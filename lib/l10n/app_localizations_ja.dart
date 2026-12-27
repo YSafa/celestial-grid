@@ -790,6 +790,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get leaderboard => 'ランキング';
 
   @override
+  String get share => '共有';
+
+  @override
   String get leaderboardToday => '今日';
 
   @override

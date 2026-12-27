@@ -187,6 +187,7 @@
   "retry": "Try again",
   "dailyYourRank": "Your place: {rank} of {players}",
   "leaderboard": "Leaderboard",
+  "share": "Share",
   "leaderboardToday": "Today",
   "leaderboardYesterday": "Yesterday",
   "leaderboardNote": "The day changes at 00:00 UTC",

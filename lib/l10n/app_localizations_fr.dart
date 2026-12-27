@@ -872,6 +872,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get leaderboard => 'Classement';
 
   @override
+  String get share => 'Partager';
+
+  @override
   String get leaderboardToday => 'Aujourd\'hui';
 
   @override

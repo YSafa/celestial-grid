@@ -864,6 +864,9 @@ class AppLocalizationsFil extends AppLocalizations {
   String get leaderboard => 'Leaderboard';
 
   @override
+  String get share => 'Ibahagi';
+
+  @override
   String get leaderboardToday => 'Ngayon';
 
   @override

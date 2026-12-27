@@ -862,6 +862,9 @@ class AppLocalizationsJv extends AppLocalizations {
   String get leaderboard => 'Papan peringkat';
 
   @override
+  String get share => 'Bagekake';
+
+  @override
   String get leaderboardToday => 'Dina iki';
 
   @override

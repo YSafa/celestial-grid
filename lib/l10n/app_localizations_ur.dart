@@ -861,6 +861,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get leaderboard => 'لیڈر بورڈ';
 
   @override
+  String get share => 'شیئر کریں';
+
+  @override
   String get leaderboardToday => 'آج';
 
   @override

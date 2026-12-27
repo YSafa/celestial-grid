@@ -863,6 +863,9 @@ class AppLocalizationsMn extends AppLocalizations {
   String get leaderboard => 'Тэргүүлэгчид';
 
   @override
+  String get share => 'Хуваалцах';
+
+  @override
   String get leaderboardToday => 'Өнөөдөр';
 
   @override

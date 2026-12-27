@@ -867,6 +867,9 @@ class AppLocalizationsVi extends AppLocalizations {
   String get leaderboard => 'Bảng xếp hạng';
 
   @override
+  String get share => 'Chia sẻ';
+
+  @override
   String get leaderboardToday => 'Hôm nay';
 
   @override

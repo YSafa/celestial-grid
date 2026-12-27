@@ -793,6 +793,9 @@ class AppLocalizationsKo extends AppLocalizations {
   String get leaderboard => '순위표';
 
   @override
+  String get share => '공유';
+
+  @override
   String get leaderboardToday => '오늘';
 
   @override

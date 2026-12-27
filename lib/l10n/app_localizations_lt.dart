@@ -860,6 +860,9 @@ class AppLocalizationsLt extends AppLocalizations {
   String get leaderboard => 'Reitingas';
 
   @override
+  String get share => 'Bendrinti';
+
+  @override
   String get leaderboardToday => 'Šiandien';
 
   @override

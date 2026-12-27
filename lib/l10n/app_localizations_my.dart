@@ -862,6 +862,9 @@ class AppLocalizationsMy extends AppLocalizations {
   String get leaderboard => 'အဆင့်ဇယား';
 
   @override
+  String get share => 'မျှဝေရန်';
+
+  @override
   String get leaderboardToday => 'ယနေ့';
 
   @override

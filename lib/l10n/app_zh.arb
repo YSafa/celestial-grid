@@ -169,6 +169,7 @@
   "retry": "重试",
   "dailyYourRank": "你的名次：{players} 人中第 {rank} 名",
   "leaderboard": "排行榜",
+  "share": "分享",
   "leaderboardToday": "今天",
   "leaderboardYesterday": "昨天",
   "leaderboardNote": "每天 00:00 UTC 换日",

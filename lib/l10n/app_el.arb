@@ -169,6 +169,7 @@
   "retry": "Ξανά",
   "dailyYourRank": "Η θέση σου: {rank} από {players}",
   "leaderboard": "Κατάταξη",
+  "share": "Κοινοποίηση",
   "leaderboardToday": "Σήμερα",
   "leaderboardYesterday": "Χθες",
   "leaderboardNote": "Η μέρα αλλάζει στις 00:00 UTC",

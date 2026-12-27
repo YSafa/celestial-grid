@@ -169,6 +169,7 @@
   "retry": "Tentar de novo",
   "dailyYourRank": "O teu posto: {rank} de {players}",
   "leaderboard": "Clasificación",
+  "share": "Compartir",
   "leaderboardToday": "Hoxe",
   "leaderboardYesterday": "Onte",
   "leaderboardNote": "O día cambia ás 00:00 UTC",

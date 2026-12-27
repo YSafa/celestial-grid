@@ -863,6 +863,9 @@ class AppLocalizationsTk extends AppLocalizations {
   String get leaderboard => 'Liderler tablisasy';
 
   @override
+  String get share => 'Paýlaş';
+
+  @override
   String get leaderboardToday => 'Şu gün';
 
   @override

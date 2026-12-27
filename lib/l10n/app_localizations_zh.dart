@@ -816,6 +816,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get leaderboard => '排行榜';
 
   @override
+  String get share => '分享';
+
+  @override
   String get leaderboardToday => '今天';
 
   @override
@@ -1931,6 +1934,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get leaderboard => '排行榜';
+
+  @override
+  String get share => '分享';
 
   @override
   String get leaderboardToday => '今天';

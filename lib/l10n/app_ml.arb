@@ -169,6 +169,7 @@
   "retry": "വീണ്ടും ശ്രമിക്കുക",
   "dailyYourRank": "നിങ്ങളുടെ സ്ഥാനം: {players}-ൽ {rank}",
   "leaderboard": "ലീഡർബോർഡ്",
+  "share": "പങ്കിടുക",
   "leaderboardToday": "ഇന്ന്",
   "leaderboardYesterday": "ഇന്നലെ",
   "leaderboardNote": "ദിവസം 00:00 UTC-ന് മാറും",

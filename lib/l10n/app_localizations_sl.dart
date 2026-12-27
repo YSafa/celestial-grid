@@ -858,6 +858,9 @@ class AppLocalizationsSl extends AppLocalizations {
   String get leaderboard => 'Lestvica';
 
   @override
+  String get share => 'Deli';
+
+  @override
   String get leaderboardToday => 'Danes';
 
   @override

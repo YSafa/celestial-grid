@@ -169,6 +169,7 @@
   "retry": "እንደገና ሞክር",
   "dailyYourRank": "ቦታዎ፦ ከ{players} {rank}ኛ",
   "leaderboard": "የመሪዎች ሰሌዳ",
+  "share": "አጋራ",
   "leaderboardToday": "ዛሬ",
   "leaderboardYesterday": "ትላንት",
   "leaderboardNote": "ቀኑ በ00:00 UTC ይቀየራል",

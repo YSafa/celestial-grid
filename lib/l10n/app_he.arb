@@ -169,6 +169,7 @@
   "retry": "נסו שוב",
   "dailyYourRank": "המקום שלכם: {rank} מתוך {players}",
   "leaderboard": "טבלת המובילים",
+  "share": "שיתוף",
   "leaderboardToday": "היום",
   "leaderboardYesterday": "אתמול",
   "leaderboardNote": "היום מתחלף ב-00:00 UTC",

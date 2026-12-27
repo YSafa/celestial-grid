@@ -169,6 +169,7 @@
   "retry": "Қайталау",
   "dailyYourRank": "Орныңыз: {players} ішінен {rank}",
   "leaderboard": "Көшбасшылар кестесі",
+  "share": "Бөлісу",
   "leaderboardToday": "Бүгін",
   "leaderboardYesterday": "Кеше",
   "leaderboardNote": "Күн 00:00 UTC-де ауысады",

@@ -347,3 +347,36 @@ class WinActions extends StatelessWidget {
     );
   }
 }
+
+/// Shares the daily result; right under the win panel, so it is seen
+/// without scrolling past the leaderboard.
+class ShareResultButton extends StatelessWidget {
+  const ShareResultButton({super.key, required this.onPressed});
+
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.colors;
+    return OutlinedButton.icon(
+      key: const ValueKey('share-result'),
+      style: OutlinedButton.styleFrom(
+        backgroundColor: c.purple.withValues(alpha: 0.08),
+        side: BorderSide(color: c.purple.withValues(alpha: 0.45)),
+        padding: const EdgeInsets.symmetric(vertical: 14),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+      ),
+      onPressed: onPressed,
+      icon: Icon(Icons.share_outlined, size: 20, color: c.purple),
+      label: Text(
+        context.s.upper(context.s.share),
+        style: AppTheme.text(
+          size: 14,
+          weight: 500,
+          spacing: 0.1,
+          color: c.textStrong,
+        ),
+      ),
+    );
+  }
+}

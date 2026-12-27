@@ -169,6 +169,7 @@
   "retry": "Probeer weer",
   "dailyYourRank": "Jou plek: {rank} van {players}",
   "leaderboard": "Ranglys",
+  "share": "Deel",
   "leaderboardToday": "Vandag",
   "leaderboardYesterday": "Gister",
   "leaderboardNote": "Die dag verander om 00:00 UTC",

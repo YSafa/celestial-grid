@@ -858,6 +858,9 @@ class AppLocalizationsSw extends AppLocalizations {
   String get leaderboard => 'Ubao wa washindi';
 
   @override
+  String get share => 'Shiriki';
+
+  @override
   String get leaderboardToday => 'Leo';
 
   @override

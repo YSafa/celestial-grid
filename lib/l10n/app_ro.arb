@@ -169,6 +169,7 @@
   "retry": "Încearcă din nou",
   "dailyYourRank": "Locul tău: {rank} din {players}",
   "leaderboard": "Clasament",
+  "share": "Distribuie",
   "leaderboardToday": "Azi",
   "leaderboardYesterday": "Ieri",
   "leaderboardNote": "Ziua se schimbă la 00:00 UTC",

@@ -860,6 +860,9 @@ class AppLocalizationsEu extends AppLocalizations {
   String get leaderboard => 'Sailkapena';
 
   @override
+  String get share => 'Partekatu';
+
+  @override
   String get leaderboardToday => 'Gaur';
 
   @override

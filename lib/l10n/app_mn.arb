@@ -169,6 +169,7 @@
   "retry": "Дахин оролдох",
   "dailyYourRank": "Таны байр: {players}-аас {rank}",
   "leaderboard": "Тэргүүлэгчид",
+  "share": "Хуваалцах",
   "leaderboardToday": "Өнөөдөр",
   "leaderboardYesterday": "Өчигдөр",
   "leaderboardNote": "Өдөр 00:00 UTC-д солигдоно",

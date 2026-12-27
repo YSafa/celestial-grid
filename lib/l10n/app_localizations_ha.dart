@@ -863,6 +863,9 @@ class AppLocalizationsHa extends AppLocalizations {
   String get leaderboard => 'Allon jagorori';
 
   @override
+  String get share => 'Raba';
+
+  @override
   String get leaderboardToday => 'Yau';
 
   @override

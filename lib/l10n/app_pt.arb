@@ -169,6 +169,7 @@
   "retry": "Tentar de novo",
   "dailyYourRank": "Sua posição: {rank} de {players}",
   "leaderboard": "Ranking",
+  "share": "Compartilhar",
   "leaderboardToday": "Hoje",
   "leaderboardYesterday": "Ontem",
   "leaderboardNote": "O dia muda às 00:00 UTC",

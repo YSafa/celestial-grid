@@ -865,6 +865,9 @@ class AppLocalizationsTa extends AppLocalizations {
   String get leaderboard => 'தரவரிசைப் பட்டியல்';
 
   @override
+  String get share => 'பகிர்';
+
+  @override
   String get leaderboardToday => 'இன்று';
 
   @override

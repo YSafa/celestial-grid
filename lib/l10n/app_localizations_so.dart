@@ -862,6 +862,9 @@ class AppLocalizationsSo extends AppLocalizations {
   String get leaderboard => 'Liiska hoggaamiyeyaasha';
 
   @override
+  String get share => 'La wadaag';
+
+  @override
   String get leaderboardToday => 'Maanta';
 
   @override

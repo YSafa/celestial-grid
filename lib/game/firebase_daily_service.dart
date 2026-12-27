@@ -191,25 +191,26 @@ class FirebaseDailyService implements DailyService {
   }) => _call(() async {
     final uid = await _uid();
     final entries = _entries(day);
-    final rows = await entries
-        .orderBy('key')
-        .orderBy('submittedAt')
-        .limit(top)
-        .get(_server);
-    final players = (await entries.count().get()).count ?? 0;
-    final mine = await entries.doc(uid).get(_server);
+    // All at once: one after another they add up on a slow connection.
+    final [rows, players, mine] = await Future.wait<Object>([
+      entries.orderBy('key').orderBy('submittedAt').limit(top).get(_server),
+      entries.count().get(),
+      entries.doc(uid).get(_server),
+    ]);
+    final docs = (rows as QuerySnapshot<Map<String, dynamic>>).docs;
+    final topRows = [
+      for (var i = 0; i < docs.length; i++)
+        _entry(docs[i].data(), rank: i + 1, isMe: docs[i].id == uid),
+    ];
+    final own = mine as DocumentSnapshot<Map<String, dynamic>>;
     return DailyLeaderboard(
       day: day,
-      top: [
-        for (var i = 0; i < rows.docs.length; i++)
-          _entry(
-            rows.docs[i].data(),
-            rank: i + 1,
-            isMe: rows.docs[i].id == uid,
-          ),
-      ],
-      players: players,
-      me: mine.exists ? await _entryOf(day, mine, uid) : null,
+      top: topRows,
+      players: (players as AggregateQuerySnapshot).count ?? 0,
+      // The place is only counted on the server below the top rows.
+      me:
+          topRows.where((e) => e.isMe).firstOrNull ??
+          (own.exists ? await _entryOf(day, own, uid) : null),
     );
   });
 

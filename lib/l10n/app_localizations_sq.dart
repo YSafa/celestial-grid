@@ -859,6 +859,9 @@ class AppLocalizationsSq extends AppLocalizations {
   String get leaderboard => 'Renditja';
 
   @override
+  String get share => 'Ndaj';
+
+  @override
   String get leaderboardToday => 'Sot';
 
   @override

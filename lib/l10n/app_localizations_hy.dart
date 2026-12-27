@@ -863,6 +863,9 @@ class AppLocalizationsHy extends AppLocalizations {
   String get leaderboard => 'Առաջատարներ';
 
   @override
+  String get share => 'Կիսվել';
+
+  @override
   String get leaderboardToday => 'Այսօր';
 
   @override

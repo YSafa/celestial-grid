@@ -10,6 +10,7 @@ import '../core/logic_solver.dart';
 import '../core/model.dart';
 import '../core/rules.dart';
 import '../storage/game_storage.dart';
+import 'board_cache.dart';
 import 'daily_service.dart';
 import 'economy.dart';
 import 'game_controller.dart';
@@ -207,6 +208,7 @@ class DailyController extends Notifier<DailyStatus> {
   /// [ArgumentError] (a name that breaks [DailyRules.isValidName]).
   Future<void> setProfileName(String name) async {
     await _service.setProfileName(name);
+    _forgetBoards();
     // The level leaderboard shows the new name (or the player for the
     // first time, now that they have one).
     await submitBestLevel(
@@ -214,6 +216,10 @@ class DailyController extends Notifier<DailyStatus> {
       ref.read(progressProvider),
     );
   }
+
+  /// The remembered leaderboards name another profile (or its old name) as
+  /// the player.
+  void _forgetBoards() => ref.read(boardCacheProvider).clear();
 
   /// Keeps a copy of the streak with the profile (for a new phone). Best
   /// effort: offline or without a profile it is simply skipped.
@@ -231,6 +237,7 @@ class DailyController extends Notifier<DailyStatus> {
   Future<bool> linkGooglePlay() async {
     final switched = await _service.linkGooglePlay();
     if (switched) {
+      _forgetBoards();
       final saved = await _service.loadStreak().catchError((Object _) => null);
       _saveData(
         _lockedIfPlayed(
@@ -254,6 +261,7 @@ class DailyController extends Notifier<DailyStatus> {
   /// The daily data on the phone stays. Throws [DailyException] (offline).
   Future<void> unlinkGooglePlay() async {
     await _service.unlinkGooglePlay();
+    _forgetBoards();
     _saveData(_lockedIfPlayed(state.data));
     // The old profile's row and result no longer apply.
     state = DailyStatus(data: state.data);
@@ -264,6 +272,7 @@ class DailyController extends Notifier<DailyStatus> {
   /// Throws [DailyException].
   Future<void> deleteAccount() async {
     await _service.deleteAccount();
+    _forgetBoards();
     _saveData(
       _lockedIfPlayed(
         DailyData(

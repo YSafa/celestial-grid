@@ -169,6 +169,7 @@
   "retry": "Torna-ho a provar",
   "dailyYourRank": "La teva posició: {rank} de {players}",
   "leaderboard": "Classificació",
+  "share": "Comparteix",
   "leaderboardToday": "Avui",
   "leaderboardYesterday": "Ahir",
   "leaderboardNote": "El dia canvia a les 00:00 UTC",

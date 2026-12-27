@@ -862,6 +862,9 @@ class AppLocalizationsPs extends AppLocalizations {
   String get leaderboard => 'د مخکښانو جدول';
 
   @override
+  String get share => 'شریکول';
+
+  @override
   String get leaderboardToday => 'نن';
 
   @override

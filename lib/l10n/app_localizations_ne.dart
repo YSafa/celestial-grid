@@ -859,6 +859,9 @@ class AppLocalizationsNe extends AppLocalizations {
   String get leaderboard => 'लिडरबोर्ड';
 
   @override
+  String get share => 'सेयर गर्नुहोस्';
+
+  @override
   String get leaderboardToday => 'आज';
 
   @override

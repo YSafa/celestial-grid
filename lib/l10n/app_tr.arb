@@ -235,6 +235,7 @@
   "dailyYourRank": "Sıran: {rank} / {players}",
   "@dailyYourRank": {"placeholders":{"rank":{"type":"int"},"players":{"type":"int"}}},
   "leaderboard": "Sıralama",
+  "share": "Paylaş",
   "leaderboardToday": "Bugün",
   "leaderboardYesterday": "Dün",
   "leaderboardNote": "Gün 00:00 UTC'de değişir",

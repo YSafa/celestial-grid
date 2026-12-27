@@ -870,6 +870,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get leaderboard => 'Topplista';
 
   @override
+  String get share => 'Dela';
+
+  @override
   String get leaderboardToday => 'Idag';
 
   @override

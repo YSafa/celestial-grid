@@ -861,6 +861,9 @@ class AppLocalizationsFi extends AppLocalizations {
   String get leaderboard => 'Tulostaulukko';
 
   @override
+  String get share => 'Jaa';
+
+  @override
   String get leaderboardToday => 'Tänään';
 
   @override

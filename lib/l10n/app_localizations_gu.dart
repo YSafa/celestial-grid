@@ -860,6 +860,9 @@ class AppLocalizationsGu extends AppLocalizations {
   String get leaderboard => 'લીડરબોર્ડ';
 
   @override
+  String get share => 'શેર કરો';
+
+  @override
   String get leaderboardToday => 'આજે';
 
   @override

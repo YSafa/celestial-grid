@@ -169,6 +169,7 @@
   "retry": "もう一度",
   "dailyYourRank": "あなたの順位：{players}人中{rank}位",
   "leaderboard": "ランキング",
+  "share": "共有",
   "leaderboardToday": "今日",
   "leaderboardYesterday": "昨日",
   "leaderboardNote": "日付は00:00 UTCに変わります",

@@ -169,6 +169,7 @@
   "retry": "Yritä uudelleen",
   "dailyYourRank": "Sijoituksesi: {rank} / {players}",
   "leaderboard": "Tulostaulukko",
+  "share": "Jaa",
   "leaderboardToday": "Tänään",
   "leaderboardYesterday": "Eilen",
   "leaderboardNote": "Päivä vaihtuu klo 00:00 UTC",

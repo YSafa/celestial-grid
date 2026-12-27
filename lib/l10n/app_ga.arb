@@ -169,6 +169,7 @@
   "retry": "Bain triail eile as",
   "dailyYourRank": "D'áit: {rank} as {players}",
   "leaderboard": "Clár ceannairí",
+  "share": "Comhroinn",
   "leaderboardToday": "Inniu",
   "leaderboardYesterday": "Inné",
   "leaderboardNote": "Athraíonn an lá ag 00:00 UTC",

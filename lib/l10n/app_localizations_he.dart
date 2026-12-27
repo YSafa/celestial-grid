@@ -857,6 +857,9 @@ class AppLocalizationsHe extends AppLocalizations {
   String get leaderboard => 'טבלת המובילים';
 
   @override
+  String get share => 'שיתוף';
+
+  @override
   String get leaderboardToday => 'היום';
 
   @override

@@ -861,6 +861,9 @@ class AppLocalizationsSk extends AppLocalizations {
   String get leaderboard => 'Rebríček';
 
   @override
+  String get share => 'Zdieľať';
+
+  @override
   String get leaderboardToday => 'Dnes';
 
   @override

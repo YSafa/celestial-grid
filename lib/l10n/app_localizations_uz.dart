@@ -863,6 +863,9 @@ class AppLocalizationsUz extends AppLocalizations {
   String get leaderboard => 'Reyting';
 
   @override
+  String get share => 'Ulashish';
+
+  @override
   String get leaderboardToday => 'Bugun';
 
   @override

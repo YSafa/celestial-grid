@@ -169,6 +169,7 @@
   "retry": "Mēģināt vēlreiz",
   "dailyYourRank": "Tava vieta: {rank} no {players}",
   "leaderboard": "Reitings",
+  "share": "Kopīgot",
   "leaderboardToday": "Šodien",
   "leaderboardYesterday": "Vakar",
   "leaderboardNote": "Diena mainās 00:00 UTC",

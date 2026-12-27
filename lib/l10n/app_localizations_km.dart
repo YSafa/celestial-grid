@@ -862,6 +862,9 @@ class AppLocalizationsKm extends AppLocalizations {
   String get leaderboard => 'តារាងពិន្ទុ';
 
   @override
+  String get share => 'ចែករំលែក';
+
+  @override
   String get leaderboardToday => 'ថ្ងៃនេះ';
 
   @override

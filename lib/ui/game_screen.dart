@@ -22,7 +22,9 @@ import 'daily_ui.dart';
 import 'leaderboard_screen.dart';
 import 'loading_screen.dart';
 import 'haptics.dart';
+import 'share_result.dart';
 import 'sound.dart';
+import 'store_prompts_ui.dart';
 import 'l10n.dart';
 import 'theme/app_colors.dart';
 import 'theme/app_theme.dart';
@@ -128,7 +130,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
         after.isWon) {
       playSfx(ref, Sfx.win);
       buzz(ref, Buzz.win);
-      if (after.isDaily) unawaited(remindAfterDaily(context, ref));
+      if (after.isDaily) unawaited(_afterDailyWin());
       // The level leaderboard keeps the best solved level (progress moves
       // on with this win first).
       if (!after.isDaily) {
@@ -145,8 +147,39 @@ class _GameScreenState extends ConsumerState<GameScreen> {
       if (!after.isDaily &&
           ref.read(adsProvider.notifier).interstitialDue(after.level)) {
         ref.read(adServiceProvider).prepareInterstitial();
+      } else if (after.newTimeRecord || after.newMoveRecord) {
+        // A happy moment without an ad to follow.
+        unawaited(askForReview(ref, stillShown: _winShown));
       }
     }
+  }
+
+  /// The reminder question the first time, else maybe the review window.
+  Future<void> _afterDailyWin() async {
+    final asked = await remindAfterDaily(context, ref);
+    if (!mounted || asked) return;
+    await askForReview(ref, stillShown: _winShown);
+  }
+
+  /// Whether a win is on screen, without a dialog over it.
+  bool _winShown() =>
+      mounted &&
+      (ModalRoute.of(context)?.isCurrent ?? false) &&
+      (ref.read(_gameProvider)?.isWon ?? false);
+
+  /// Opens the share sheet with the daily result of [game].
+  void _shareDaily(GameState game) {
+    playSfx(ref, Sfx.click);
+    ref.read(shareTextProvider)(
+      dailyShareText(
+        context,
+        day: game.day!,
+        time: game.elapsedBefore,
+        moves: game.moves,
+        helpers: game.hintsUsed + game.undosUsed,
+        streak: ref.read(dailyProvider.notifier).streak.count,
+      ),
+    );
   }
 
   /// Taps a cell and plays the move sound if the board changed (the win
@@ -327,6 +360,8 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                   ),
                   const SizedBox(height: 24),
                   if (game.isWon && game.isDaily) ...[
+                    ShareResultButton(onPressed: () => _shareDaily(game)),
+                    const SizedBox(height: 20),
                     DailyWinBox(day: game.day!),
                     const SizedBox(height: 16),
                     WinActions(

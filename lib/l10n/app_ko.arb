@@ -169,6 +169,7 @@
   "retry": "다시 시도",
   "dailyYourRank": "내 순위: {players}명 중 {rank}위",
   "leaderboard": "순위표",
+  "share": "공유",
   "leaderboardToday": "오늘",
   "leaderboardYesterday": "어제",
   "leaderboardNote": "날짜는 00:00 UTC에 바뀝니다",

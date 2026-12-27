@@ -169,6 +169,7 @@
   "retry": "Opnieuw proberen",
   "dailyYourRank": "Je plaats: {rank} van {players}",
   "leaderboard": "Ranglijst",
+  "share": "Delen",
   "leaderboardToday": "Vandaag",
   "leaderboardYesterday": "Gisteren",
   "leaderboardNote": "De dag wisselt om 00:00 UTC",

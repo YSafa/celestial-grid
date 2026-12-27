@@ -169,6 +169,7 @@
   "retry": "Saiatu berriro",
   "dailyYourRank": "Zure postua: {rank} / {players}",
   "leaderboard": "Sailkapena",
+  "share": "Partekatu",
   "leaderboardToday": "Gaur",
   "leaderboardYesterday": "Atzo",
   "leaderboardNote": "Eguna 00:00 UTC-etan aldatzen da",

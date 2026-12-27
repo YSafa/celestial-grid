@@ -169,6 +169,7 @@
   "retry": "ထပ်ကြိုးစားမည်",
   "dailyYourRank": "သင့်နေရာ- {players} ယောက်တွင် {rank}",
   "leaderboard": "အဆင့်ဇယား",
+  "share": "မျှဝေရန်",
   "leaderboardToday": "ယနေ့",
   "leaderboardYesterday": "မနေ့က",
   "leaderboardNote": "နေ့သည် 00:00 UTC တွင် ပြောင်းသည်",

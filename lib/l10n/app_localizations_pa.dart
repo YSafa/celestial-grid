@@ -863,6 +863,9 @@ class AppLocalizationsPa extends AppLocalizations {
   String get leaderboard => 'ਲੀਡਰਬੋਰਡ';
 
   @override
+  String get share => 'ਸਾਂਝਾ ਕਰੋ';
+
+  @override
   String get leaderboardToday => 'ਅੱਜ';
 
   @override

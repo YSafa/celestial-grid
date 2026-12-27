@@ -862,6 +862,9 @@ class AppLocalizationsYo extends AppLocalizations {
   String get leaderboard => 'Tábìlì àwọn aṣáájú';
 
   @override
+  String get share => 'Pín';
+
+  @override
   String get leaderboardToday => 'Òní';
 
   @override

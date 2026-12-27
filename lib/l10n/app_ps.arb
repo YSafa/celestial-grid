@@ -169,6 +169,7 @@
   "retry": "بیا هڅه",
   "dailyYourRank": "ستاسو ځای: له {players} څخه {rank}",
   "leaderboard": "د مخکښانو جدول",
+  "share": "شریکول",
   "leaderboardToday": "نن",
   "leaderboardYesterday": "پرون",
   "leaderboardNote": "ورځ په 00:00 UTC بدلېږي",

@@ -169,6 +169,7 @@
   "retry": "ລອງໃໝ່",
   "dailyYourRank": "ອັນດັບຂອງເຈົ້າ: {rank} ຈາກ {players}",
   "leaderboard": "ກະດານຜູ້ນຳ",
+  "share": "ແບ່ງປັນ",
   "leaderboardToday": "ມື້ນີ້",
   "leaderboardYesterday": "ມື້ວານ",
   "leaderboardNote": "ມື້ປ່ຽນເວລາ 00:00 UTC",

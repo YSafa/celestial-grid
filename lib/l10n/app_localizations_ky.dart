@@ -863,6 +863,9 @@ class AppLocalizationsKy extends AppLocalizations {
   String get leaderboard => 'Лидерлер тизмеси';
 
   @override
+  String get share => 'Бөлүшүү';
+
+  @override
   String get leaderboardToday => 'Бүгүн';
 
   @override

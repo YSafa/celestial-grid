@@ -843,6 +843,9 @@ class AppLocalizationsAm extends AppLocalizations {
   String get leaderboard => 'የመሪዎች ሰሌዳ';
 
   @override
+  String get share => 'አጋራ';
+
+  @override
   String get leaderboardToday => 'ዛሬ';
 
   @override

@@ -12,6 +12,7 @@ import 'levels_screen.dart';
 import 'loading_screen.dart';
 import 'shop_screen.dart';
 import 'sound.dart';
+import 'store_prompts_ui.dart';
 import 'l10n.dart';
 import 'theme/app_colors.dart';
 import 'theme/app_theme.dart';
@@ -63,157 +64,171 @@ class HomeScreen extends ConsumerWidget {
       openLevel(navigator, level);
     }
 
-    return Scaffold(
-      body: SafeArea(
-        child: Stack(
-          children: [
-            Center(
-              child: SingleChildScrollView(
-                padding: const EdgeInsets.all(24),
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 480),
-                  child: _Entrance(
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(
-                          Icons.auto_awesome,
-                          size: 32,
-                          color: c.cyan.withValues(alpha: 0.5),
-                        ),
-                        const SizedBox(height: 16),
-                        const FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: GradientTitle(appTitle, size: 42),
-                        ),
-                        const SizedBox(height: 16),
-                        Text(
-                          context.s.upper(context.s.subtitle),
-                          textAlign: TextAlign.center,
-                          style: AppTheme.text(
-                            size: 12,
-                            weight: 300,
-                            spacing: 0.25,
-                            color: c.subtitle,
+    return UpdateOffer(
+      child: Scaffold(
+        body: SafeArea(
+          child: Stack(
+            children: [
+              Center(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(24),
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 480),
+                    child: _Entrance(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            Icons.auto_awesome,
+                            size: 32,
+                            color: c.cyan.withValues(alpha: 0.5),
                           ),
-                        ),
-                        const SizedBox(height: 48),
-                        // The daily button sits under "play", as wide.
-                        IntrinsicWidth(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
-                            children: [
-                              _PlayButton(
-                                label: unfinished
-                                    ? context.s.continueLevel(level)
-                                    : context.s.playLevel(level),
-                                onPressed: open,
-                              ),
-                              const SizedBox(height: 12),
-                              DailyMenuButton(
-                                onPressed: () => openDaily(context, ref),
-                              ),
-                            ],
+                          const SizedBox(height: 16),
+                          const FittedBox(
+                            fit: BoxFit.scaleDown,
+                            child: GradientTitle(appTitle, size: 42),
                           ),
-                        ),
-                        const SizedBox(height: 16),
-                        // A fixed 2 + 2 + 1 layout, so the buttons stay in
-                        // place whatever the language's text lengths.
-                        ConstrainedBox(
-                          constraints: const BoxConstraints(maxWidth: 340),
-                          child: Column(
-                            children: [
-                              Row(
-                                children: [
-                                  _MenuButton(
-                                    icon: Icons.help_outline,
-                                    label: context.s.howToPlay,
-                                    onPressed: () => showRulesDialog(context),
-                                  ),
-                                  _MenuButton(
-                                    key: const ValueKey('levels-button'),
-                                    icon: Icons.grid_view_rounded,
-                                    label: context.s.levels,
-                                    onPressed: () => Navigator.of(context).push(
-                                      fadeRoute<void>(const LevelsScreen()),
+                          const SizedBox(height: 16),
+                          Text(
+                            context.s.upper(context.s.subtitle),
+                            textAlign: TextAlign.center,
+                            style: AppTheme.text(
+                              size: 12,
+                              weight: 300,
+                              spacing: 0.25,
+                              color: c.subtitle,
+                            ),
+                          ),
+                          const SizedBox(height: 48),
+                          // The daily button sits under "play", as wide.
+                          IntrinsicWidth(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.stretch,
+                              children: [
+                                _PlayButton(
+                                  label: unfinished
+                                      ? context.s.continueLevel(level)
+                                      : context.s.playLevel(level),
+                                  onPressed: open,
+                                ),
+                                const SizedBox(height: 12),
+                                DailyMenuButton(
+                                  onPressed: () => openDaily(context, ref),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(height: 16),
+                          // A fixed 2 + 2 + 1 layout, so the buttons stay in
+                          // place whatever the language's text lengths.
+                          ConstrainedBox(
+                            constraints: const BoxConstraints(maxWidth: 340),
+                            child: Column(
+                              children: [
+                                Row(
+                                  children: [
+                                    _MenuButton(
+                                      icon: Icons.help_outline,
+                                      label: context.s.howToPlay,
+                                      onPressed: () => showRulesDialog(context),
                                     ),
-                                  ),
-                                ],
-                              ),
-                              Row(
-                                children: [
-                                  _MenuButton(
-                                    key: const ValueKey('shop-button'),
-                                    icon: Icons.storefront_outlined,
-                                    label: context.s.shop,
-                                    onPressed: () => Navigator.of(
-                                      context,
-                                    ).push(fadeRoute<void>(const ShopScreen())),
-                                  ),
-                                  _MenuButton(
-                                    key: const ValueKey('inventory-button'),
-                                    icon: Icons.checkroom_outlined,
-                                    label: context.s.inventory,
-                                    onPressed: () => Navigator.of(context).push(
-                                      fadeRoute<void>(
-                                        const ShopScreen(inventory: true),
-                                      ),
+                                    _MenuButton(
+                                      key: const ValueKey('levels-button'),
+                                      icon: Icons.grid_view_rounded,
+                                      label: context.s.levels,
+                                      onPressed: () => Navigator.of(context)
+                                          .push(
+                                            fadeRoute<void>(
+                                              const LevelsScreen(),
+                                            ),
+                                          ),
                                     ),
-                                  ),
-                                ],
-                              ),
-                              Row(
-                                children: [
-                                  _MenuButton(
-                                    key: const ValueKey('stats-button'),
-                                    icon: Icons.bar_chart_rounded,
-                                    label: context.s.statsTitle,
-                                    onPressed: () =>
-                                        showStatsDialog(context, progress),
-                                  ),
-                                ],
-                              ),
-                            ],
+                                  ],
+                                ),
+                                Row(
+                                  children: [
+                                    _MenuButton(
+                                      key: const ValueKey('shop-button'),
+                                      icon: Icons.storefront_outlined,
+                                      label: context.s.shop,
+                                      onPressed: () => Navigator.of(context)
+                                          .push(
+                                            fadeRoute<void>(const ShopScreen()),
+                                          ),
+                                    ),
+                                    _MenuButton(
+                                      key: const ValueKey('inventory-button'),
+                                      icon: Icons.checkroom_outlined,
+                                      label: context.s.inventory,
+                                      onPressed: () => Navigator.of(context)
+                                          .push(
+                                            fadeRoute<void>(
+                                              const ShopScreen(inventory: true),
+                                            ),
+                                          ),
+                                    ),
+                                  ],
+                                ),
+                                Row(
+                                  children: [
+                                    _MenuButton(
+                                      key: const ValueKey('stats-button'),
+                                      icon: Icons.bar_chart_rounded,
+                                      label: context.s.statsTitle,
+                                      onPressed: () =>
+                                          showStatsDialog(context, progress),
+                                    ),
+                                  ],
+                                ),
+                              ],
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
-            const PositionedDirectional(
-              top: 16,
-              start: 16,
-              child: Row(
-                children: [DustCounter(), SizedBox(width: 8), StreakCounter()],
+              const PositionedDirectional(
+                top: 16,
+                start: 16,
+                child: Row(
+                  children: [
+                    DustCounter(),
+                    SizedBox(width: 8),
+                    StreakCounter(),
+                  ],
+                ),
               ),
-            ),
-            PositionedDirectional(
-              top: 8,
-              end: 8,
-              child: Row(
-                children: [
-                  IconButton(
-                    key: const ValueKey('home-leaderboard'),
-                    tooltip: context.s.leaderboard,
-                    icon: Icon(Icons.emoji_events_outlined, color: c.textMuted),
-                    onPressed: () {
-                      playSfx(ref, Sfx.click);
-                      Navigator.of(context)
-                          .push(fadeRoute<void>(const LeaderboardScreen()));
-                    },
-                  ),
-                  IconButton(
-                    key: const ValueKey('home-settings'),
-                    tooltip: context.s.settings,
-                    icon: Icon(Icons.settings_outlined, color: c.textMuted),
-                    onPressed: () => showSettingsDialog(context),
-                  ),
-                ],
+              PositionedDirectional(
+                top: 8,
+                end: 8,
+                child: Row(
+                  children: [
+                    IconButton(
+                      key: const ValueKey('home-leaderboard'),
+                      tooltip: context.s.leaderboard,
+                      icon: Icon(
+                        Icons.emoji_events_outlined,
+                        color: c.textMuted,
+                      ),
+                      onPressed: () {
+                        playSfx(ref, Sfx.click);
+                        Navigator.of(context)
+                            .push(fadeRoute<void>(const LeaderboardScreen()));
+                      },
+                    ),
+                    IconButton(
+                      key: const ValueKey('home-settings'),
+                      tooltip: context.s.settings,
+                      icon: Icon(Icons.settings_outlined, color: c.textMuted),
+                      onPressed: () => showSettingsDialog(context),
+                    ),
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

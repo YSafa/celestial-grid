@@ -169,6 +169,7 @@
   "retry": "ลองอีกครั้ง",
   "dailyYourRank": "อันดับของคุณ: {rank} จาก {players}",
   "leaderboard": "กระดานอันดับ",
+  "share": "แชร์",
   "leaderboardToday": "วันนี้",
   "leaderboardYesterday": "เมื่อวาน",
   "leaderboardNote": "วันใหม่เริ่มเวลา 00:00 UTC",

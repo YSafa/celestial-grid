@@ -861,6 +861,9 @@ class AppLocalizationsGa extends AppLocalizations {
   String get leaderboard => 'Clár ceannairí';
 
   @override
+  String get share => 'Comhroinn';
+
+  @override
   String get leaderboardToday => 'Inniu';
 
   @override

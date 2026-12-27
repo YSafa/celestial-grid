@@ -858,6 +858,9 @@ class AppLocalizationsKa extends AppLocalizations {
   String get leaderboard => 'ლიდერბორდი';
 
   @override
+  String get share => 'გაზიარება';
+
+  @override
   String get leaderboardToday => 'დღეს';
 
   @override

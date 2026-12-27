@@ -870,6 +870,9 @@ class AppLocalizationsAz extends AppLocalizations {
   String get leaderboard => 'Liderlər cədvəli';
 
   @override
+  String get share => 'Paylaş';
+
+  @override
   String get leaderboardToday => 'Bu gün';
 
   @override

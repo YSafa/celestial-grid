@@ -69,17 +69,22 @@ class FirebaseLevelBoardService implements LevelBoardService {
 
   @override
   Future<LevelBoard> load({int top = LevelBoardService.defaultTop}) async {
-    final (uid, name) = await _me().timeout(_timeout);
+    if (_auth.currentUser == null) throw const LevelBoardNeedsName();
+    // Both at once: one after the other they add up on a slow connection.
+    final [profile, rows] = await Future.wait<Object>([
+      _me(),
+      _rows
+          .orderBy('level', descending: true)
+          .orderBy('reachedAt')
+          .limit(top)
+          .get(_server),
+    ]).timeout(_timeout);
+    final (uid, name) = profile as (String, String?);
     if (name == null) throw const LevelBoardNeedsName();
-    final rows = await _rows
-        .orderBy('level', descending: true)
-        .orderBy('reachedAt')
-        .limit(top)
-        .get(_server)
-        .timeout(_timeout);
+    final docs = (rows as QuerySnapshot<Map<String, dynamic>>).docs;
     final topRows = [
-      for (var i = 0; i < rows.docs.length; i++)
-        _entry(rows.docs[i].data(), rank: i + 1, isMe: rows.docs[i].id == uid),
+      for (var i = 0; i < docs.length; i++)
+        _entry(docs[i].data(), rank: i + 1, isMe: docs[i].id == uid),
     ];
     LevelBoardEntry? me = topRows.where((e) => e.isMe).firstOrNull;
     if (me == null) {

@@ -860,6 +860,9 @@ class AppLocalizationsIg extends AppLocalizations {
   String get leaderboard => 'Bọọdụ ndị ndu';
 
   @override
+  String get share => 'Kekọrịta';
+
+  @override
   String get leaderboardToday => 'Taa';
 
   @override

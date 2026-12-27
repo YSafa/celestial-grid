@@ -16,8 +16,10 @@ import 'game/firebase_level_board_service.dart';
 import 'game/level_board.dart';
 import 'game/local_reminder_service.dart';
 import 'game/play_purchase_service.dart';
+import 'game/play_store_prompts.dart';
 import 'game/purchases.dart';
 import 'game/reminders.dart';
+import 'game/store_prompts.dart';
 import 'storage/game_storage.dart';
 import 'ui/app.dart';
 import 'ui/haptics.dart';
@@ -35,7 +37,8 @@ import 'ui/sound.dart';
 /// app). Windows is for development only: no ads, the daily puzzle runs
 /// on [FakeDailyService] and the shop's real-money items on
 /// [FakePurchaseService] (they are given at once). The daily puzzle
-/// reminder is a local notification on Android only.
+/// reminder is a local notification, and the update and review windows are
+/// Google Play's, on Android only.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final storage = await SharedPreferencesStorage.open();
@@ -55,6 +58,8 @@ Future<void> main() async {
           dailyServiceProvider.overrideWithValue(FirebaseDailyService()),
           purchaseServiceProvider.overrideWithValue(PlayPurchaseService()),
           reminderServiceProvider.overrideWithValue(reminders!),
+          updateServiceProvider.overrideWithValue(PlayUpdateService()),
+          reviewServiceProvider.overrideWithValue(PlayReviewService()),
           levelBoardServiceProvider.overrideWithValue(
             FirebaseLevelBoardService(),
           ),

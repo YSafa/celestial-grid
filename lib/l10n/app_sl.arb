@@ -169,6 +169,7 @@
   "retry": "Poskusi znova",
   "dailyYourRank": "Tvoje mesto: {rank} od {players}",
   "leaderboard": "Lestvica",
+  "share": "Deli",
   "leaderboardToday": "Danes",
   "leaderboardYesterday": "Včeraj",
   "leaderboardNote": "Dan se zamenja ob 00:00 UTC",

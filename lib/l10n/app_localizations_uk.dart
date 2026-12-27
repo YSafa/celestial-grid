@@ -860,6 +860,9 @@ class AppLocalizationsUk extends AppLocalizations {
   String get leaderboard => 'Рейтинг';
 
   @override
+  String get share => 'Поділитися';
+
+  @override
   String get leaderboardToday => 'Сьогодні';
 
   @override

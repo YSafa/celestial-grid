@@ -862,6 +862,9 @@ class AppLocalizationsTe extends AppLocalizations {
   String get leaderboard => 'లీడర్‌బోర్డ్';
 
   @override
+  String get share => 'షేర్ చేయి';
+
+  @override
   String get leaderboardToday => 'ఈరోజు';
 
   @override

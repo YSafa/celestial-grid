@@ -169,6 +169,7 @@
   "retry": "Újra",
   "dailyYourRank": "Helyezésed: {rank} / {players}",
   "leaderboard": "Ranglista",
+  "share": "Megosztás",
   "leaderboardToday": "Ma",
   "leaderboardYesterday": "Tegnap",
   "leaderboardNote": "A nap 00:00 UTC-kor vált",

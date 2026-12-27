@@ -863,6 +863,9 @@ class AppLocalizationsKk extends AppLocalizations {
   String get leaderboard => 'Көшбасшылар кестесі';
 
   @override
+  String get share => 'Бөлісу';
+
+  @override
   String get leaderboardToday => 'Бүгін';
 
   @override

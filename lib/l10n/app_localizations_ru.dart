@@ -859,6 +859,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get leaderboard => 'Рейтинг';
 
   @override
+  String get share => 'Поделиться';
+
+  @override
   String get leaderboardToday => 'Сегодня';
 
   @override

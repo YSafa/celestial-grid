@@ -862,6 +862,9 @@ class AppLocalizationsBg extends AppLocalizations {
   String get leaderboard => 'Класиране';
 
   @override
+  String get share => 'Споделяне';
+
+  @override
   String get leaderboardToday => 'Днес';
 
   @override

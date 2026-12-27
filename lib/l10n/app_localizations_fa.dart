@@ -862,6 +862,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get leaderboard => 'جدول برترین‌ها';
 
   @override
+  String get share => 'هم‌رسانی';
+
+  @override
   String get leaderboardToday => 'امروز';
 
   @override

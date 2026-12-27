@@ -169,6 +169,7 @@
   "retry": "Zama kwakhona",
   "dailyYourRank": "Indawo yakho: {rank} kwaba-{players}",
   "leaderboard": "Ibhodi yabakhokeli",
+  "share": "Yabelana",
   "leaderboardToday": "Namhlanje",
   "leaderboardYesterday": "Izolo",
   "leaderboardNote": "Usuku luyatshintsha ngo-00:00 UTC",

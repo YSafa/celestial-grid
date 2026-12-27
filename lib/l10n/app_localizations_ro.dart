@@ -872,6 +872,9 @@ class AppLocalizationsRo extends AppLocalizations {
   String get leaderboard => 'Clasament';
 
   @override
+  String get share => 'Distribuie';
+
+  @override
   String get leaderboardToday => 'Azi';
 
   @override

@@ -169,6 +169,7 @@
   "retry": "Coba lagi",
   "dailyYourRank": "Peringkatmu: {rank} dari {players}",
   "leaderboard": "Papan peringkat",
+  "share": "Bagikan",
   "leaderboardToday": "Hari ini",
   "leaderboardYesterday": "Kemarin",
   "leaderboardNote": "Hari berganti pukul 00:00 UTC",

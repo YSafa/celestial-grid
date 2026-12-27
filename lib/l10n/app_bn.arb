@@ -169,6 +169,7 @@
   "retry": "আবার চেষ্টা করুন",
   "dailyYourRank": "আপনার স্থান: {players} জনের মধ্যে {rank}",
   "leaderboard": "লিডারবোর্ড",
+  "share": "শেয়ার করুন",
   "leaderboardToday": "আজ",
   "leaderboardYesterday": "গতকাল",
   "leaderboardNote": "দিন বদলায় 00:00 UTC-তে",

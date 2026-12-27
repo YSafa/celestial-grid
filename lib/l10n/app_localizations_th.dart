@@ -858,6 +858,9 @@ class AppLocalizationsTh extends AppLocalizations {
   String get leaderboard => 'กระดานอันดับ';
 
   @override
+  String get share => 'แชร์';
+
+  @override
   String get leaderboardToday => 'วันนี้';
 
   @override

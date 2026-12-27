@@ -870,6 +870,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get leaderboard => 'Ranking';
 
   @override
+  String get share => 'Compartilhar';
+
+  @override
   String get leaderboardToday => 'Hoje';
 
   @override

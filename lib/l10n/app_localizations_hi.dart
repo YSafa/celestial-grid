@@ -861,6 +861,9 @@ class AppLocalizationsHi extends AppLocalizations {
   String get leaderboard => 'लीडरबोर्ड';
 
   @override
+  String get share => 'शेयर करें';
+
+  @override
   String get leaderboardToday => 'आज';
 
   @override

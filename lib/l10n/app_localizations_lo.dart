@@ -847,6 +847,9 @@ class AppLocalizationsLo extends AppLocalizations {
   String get leaderboard => 'ກະດານຜູ້ນຳ';
 
   @override
+  String get share => 'ແບ່ງປັນ';
+
+  @override
   String get leaderboardToday => 'ມື້ນີ້';
 
   @override

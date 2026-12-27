@@ -6,7 +6,20 @@ Player-facing changes of Celestial Grid, newest first. Versions follow
 `+` in `pubspec.yaml` goes up by one for every APK/AAB that leaves the
 computer. Work that is not in a shared build yet goes under *Unreleased*.
 
-## Unreleased
+## 2.1.2 — 2026-12-27
+
+### Added
+- Share the daily result: a button on the daily win screen opens the phone's
+  share sheet with the time, moves and streak (never the board).
+- When a newer version is on Google Play, the main menu offers it. It
+  downloads while the player goes on, and installs after they leave the game
+  from the menu. "No" is respected for three days.
+- After a daily win or a new record, players who know the game may see
+  Google Play's own rating window, at most once per version.
+
+### Changed
+- The leaderboards open at once with what was last seen and refresh in
+  place; their requests now go out together instead of one by one.
 
 ### Fixed
 - A full-screen ad that was not loaded yet when the player quickly tapped

@@ -862,6 +862,9 @@ class AppLocalizationsSi extends AppLocalizations {
   String get leaderboard => 'ප්‍රමුඛ පුවරුව';
 
   @override
+  String get share => 'බෙදාගන්න';
+
+  @override
   String get leaderboardToday => 'අද';
 
   @override

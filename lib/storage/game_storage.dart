@@ -318,6 +318,51 @@ class AdState {
   );
 }
 
+/// When the game last asked the player for something outside the puzzles:
+/// the update window and Google's review window (see
+/// `game/store_prompts.dart`).
+class PromptState {
+  const PromptState({this.firstSeen, this.updateAskedAt, this.reviewVersion});
+
+  /// When this phone first ran a version with these prompts.
+  final DateTime? firstSeen;
+
+  /// When the update window was last shown.
+  final DateTime? updateAskedAt;
+
+  /// The app version that last asked for a review.
+  final String? reviewVersion;
+
+  PromptState copyWith({
+    DateTime? firstSeen,
+    DateTime? updateAskedAt,
+    String? reviewVersion,
+  }) => PromptState(
+    firstSeen: firstSeen ?? this.firstSeen,
+    updateAskedAt: updateAskedAt ?? this.updateAskedAt,
+    reviewVersion: reviewVersion ?? this.reviewVersion,
+  );
+
+  Map<String, Object?> toJson() => {
+    if (firstSeen != null) 'firstSeen': firstSeen!.millisecondsSinceEpoch,
+    if (updateAskedAt != null)
+      'updateAskedAt': updateAskedAt!.millisecondsSinceEpoch,
+    if (reviewVersion != null) 'reviewVersion': reviewVersion,
+  };
+
+  factory PromptState.fromJson(Map<String, Object?> json) {
+    DateTime? time(String key) => switch (json[key]) {
+      final int ms => DateTime.fromMillisecondsSinceEpoch(ms),
+      _ => null,
+    };
+    return PromptState(
+      firstSeen: time('firstSeen'),
+      updateAskedAt: time('updateAskedAt'),
+      reviewVersion: json['reviewVersion'] as String?,
+    );
+  }
+}
+
 /// Player preferences.
 class AppSettings {
   const AppSettings({
@@ -706,6 +751,15 @@ abstract interface class GameStorage {
   /// reports again is not given twice).
   Set<String> loadDeliveredPurchases();
   Future<void> saveDeliveredPurchases(Set<String> ids);
+
+  /// The leaderboards last seen, as JSON (see `BoardCache`); empty before
+  /// one was opened.
+  Map<String, Object?> loadBoards();
+  Future<void> saveBoards(Map<String, Object?> boards);
+
+  /// When the update and review windows were last shown.
+  PromptState loadPrompts();
+  Future<void> savePrompts(PromptState prompts);
 }
 
 /// The storage used by the app. Defaults to an in-memory store; `main`
@@ -725,6 +779,7 @@ class MemoryStorage implements GameStorage {
     AdState ads = const AdState(),
     DailyData daily = const DailyData(),
     Set<String> deliveredPurchases = const {},
+    PromptState prompts = const PromptState(),
   })
     // ignore: prefer_initializing_formals
     : _progress = progress,
@@ -743,7 +798,9 @@ class MemoryStorage implements GameStorage {
        // ignore: prefer_initializing_formals
        _daily = daily,
        // ignore: prefer_initializing_formals
-       _deliveredPurchases = deliveredPurchases;
+       _deliveredPurchases = deliveredPurchases,
+       // ignore: prefer_initializing_formals
+       _prompts = prompts;
 
   Progress _progress;
   SavedGame? _game;
@@ -754,6 +811,21 @@ class MemoryStorage implements GameStorage {
   AdState _ads;
   DailyData _daily;
   Set<String> _deliveredPurchases;
+  PromptState _prompts;
+  Map<String, Object?> _boards = const {};
+
+  @override
+  Map<String, Object?> loadBoards() => _boards;
+
+  @override
+  Future<void> saveBoards(Map<String, Object?> boards) async =>
+      _boards = boards;
+
+  @override
+  PromptState loadPrompts() => _prompts;
+
+  @override
+  Future<void> savePrompts(PromptState prompts) async => _prompts = prompts;
 
   @override
   Set<String> loadDeliveredPurchases() => _deliveredPurchases;
@@ -829,6 +901,8 @@ class SharedPreferencesStorage implements GameStorage {
   static const _adsKey = 'ads.v1';
   static const _dailyKey = 'daily.v1';
   static const _purchasesKey = 'purchases.v1';
+  static const _boardsKey = 'boards.v1';
+  static const _promptsKey = 'prompts.v1';
 
   final SharedPreferencesWithCache _prefs;
 
@@ -847,6 +921,8 @@ class SharedPreferencesStorage implements GameStorage {
               _adsKey,
               _dailyKey,
               _purchasesKey,
+              _boardsKey,
+              _promptsKey,
             },
           ),
         ),
@@ -888,6 +964,23 @@ class SharedPreferencesStorage implements GameStorage {
   @override
   Future<void> saveWallet(Wallet wallet) =>
       _prefs.setString(_walletKey, jsonEncode(wallet.toJson()));
+
+  @override
+  Map<String, Object?> loadBoards() =>
+      _decode(_prefs.getString(_boardsKey), (json) => json) ?? const {};
+
+  @override
+  Future<void> saveBoards(Map<String, Object?> boards) =>
+      _prefs.setString(_boardsKey, jsonEncode(boards));
+
+  @override
+  PromptState loadPrompts() =>
+      _decode(_prefs.getString(_promptsKey), PromptState.fromJson) ??
+      const PromptState();
+
+  @override
+  Future<void> savePrompts(PromptState prompts) =>
+      _prefs.setString(_promptsKey, jsonEncode(prompts.toJson()));
 
   @override
   AdState loadAds() =>

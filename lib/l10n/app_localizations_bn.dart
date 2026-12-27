@@ -859,6 +859,9 @@ class AppLocalizationsBn extends AppLocalizations {
   String get leaderboard => 'লিডারবোর্ড';
 
   @override
+  String get share => 'শেয়ার করুন';
+
+  @override
   String get leaderboardToday => 'আজ';
 
   @override

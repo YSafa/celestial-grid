@@ -169,6 +169,7 @@
   "retry": "නැවත උත්සාහ කරන්න",
   "dailyYourRank": "ඔබේ ස්ථානය: {players} න් {rank}",
   "leaderboard": "ප්‍රමුඛ පුවරුව",
+  "share": "බෙදාගන්න",
   "leaderboardToday": "අද",
   "leaderboardYesterday": "ඊයේ",
   "leaderboardNote": "දිනය 00:00 UTC ට මාරු වේ",

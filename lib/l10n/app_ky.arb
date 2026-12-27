@@ -169,6 +169,7 @@
   "retry": "Кайра аракет кылуу",
   "dailyYourRank": "Ордуңуз: {players} ичинен {rank}",
   "leaderboard": "Лидерлер тизмеси",
+  "share": "Бөлүшүү",
   "leaderboardToday": "Бүгүн",
   "leaderboardYesterday": "Кечээ",
   "leaderboardNote": "Күн 00:00 UTC'де алмашат",

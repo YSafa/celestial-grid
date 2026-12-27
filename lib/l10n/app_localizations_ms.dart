@@ -869,6 +869,9 @@ class AppLocalizationsMs extends AppLocalizations {
   String get leaderboard => 'Papan pendahulu';
 
   @override
+  String get share => 'Kongsi';
+
+  @override
   String get leaderboardToday => 'Hari ini';
 
   @override

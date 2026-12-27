@@ -859,6 +859,9 @@ class AppLocalizationsBe extends AppLocalizations {
   String get leaderboard => 'Рэйтынг';
 
   @override
+  String get share => 'Падзяліцца';
+
+  @override
   String get leaderboardToday => 'Сёння';
 
   @override

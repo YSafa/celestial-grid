@@ -169,6 +169,7 @@
   "retry": "សាកម្ដងទៀត",
   "dailyYourRank": "ចំណាត់ថ្នាក់អ្នក៖ {rank} ក្នុងចំណោម {players}",
   "leaderboard": "តារាងពិន្ទុ",
+  "share": "ចែករំលែក",
   "leaderboardToday": "ថ្ងៃនេះ",
   "leaderboardYesterday": "ម្សិលមិញ",
   "leaderboardNote": "ថ្ងៃប្ដូរនៅម៉ោង 00:00 UTC",

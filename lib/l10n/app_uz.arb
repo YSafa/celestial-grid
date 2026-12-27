@@ -169,6 +169,7 @@
   "retry": "Qayta urinish",
   "dailyYourRank": "O'rningiz: {players} tadan {rank}",
   "leaderboard": "Reyting",
+  "share": "Ulashish",
   "leaderboardToday": "Bugun",
   "leaderboardYesterday": "Kecha",
   "leaderboardNote": "Kun 00:00 UTC da almashadi",

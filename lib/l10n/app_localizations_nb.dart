@@ -869,6 +869,9 @@ class AppLocalizationsNb extends AppLocalizations {
   String get leaderboard => 'Rangering';
 
   @override
+  String get share => 'Del';
+
+  @override
   String get leaderboardToday => 'I dag';
 
   @override

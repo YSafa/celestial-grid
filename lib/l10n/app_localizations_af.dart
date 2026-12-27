@@ -867,6 +867,9 @@ class AppLocalizationsAf extends AppLocalizations {
   String get leaderboard => 'Ranglys';
 
   @override
+  String get share => 'Deel';
+
+  @override
   String get leaderboardToday => 'Vandag';
 
   @override

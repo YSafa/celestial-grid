@@ -868,6 +868,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get leaderboard => 'Papan peringkat';
 
   @override
+  String get share => 'Bagikan';
+
+  @override
   String get leaderboardToday => 'Hari ini';
 
   @override

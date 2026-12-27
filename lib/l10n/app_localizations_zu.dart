@@ -861,6 +861,9 @@ class AppLocalizationsZu extends AppLocalizations {
   String get leaderboard => 'Ibhodi labaholayo';
 
   @override
+  String get share => 'Yabelana';
+
+  @override
   String get leaderboardToday => 'Namuhla';
 
   @override

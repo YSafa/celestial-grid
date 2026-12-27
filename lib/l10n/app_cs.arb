@@ -169,6 +169,7 @@
   "retry": "Zkusit znovu",
   "dailyYourRank": "Tvoje místo: {rank} z {players}",
   "leaderboard": "Žebříček",
+  "share": "Sdílet",
   "leaderboardToday": "Dnes",
   "leaderboardYesterday": "Včera",
   "leaderboardNote": "Den se mění v 00:00 UTC",

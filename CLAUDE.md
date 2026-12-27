@@ -31,7 +31,7 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
   TR+EN, sonra toplu çeviri (emoji yok). Noto/telefon fontu `AppTheme.notoLanguages`/`phoneFontLanguages`; RTL
   (ar, fa, he, ps, ur) aynalanır, tahta değil. `font_coverage_test` her çevirinin harflerini fontta arar
 - Kayıt `GameStorage` (testte `MemoryStorage`): `progress.v1`, `savedGame.v1`, `settings.v1`, `levelRecords.v1`,
-  `wallet.v1`, `cosmetics.v1`, `ads.v1`, `daily.v1`, `purchases.v1`. Yeni anahtar `allowList`'e de eklenmeli
+  `wallet.v1`, `cosmetics.v1`, `ads.v1`, `daily.v1`, `purchases.v1`, `boards.v1`, `prompts.v1`. Yeni anahtar `allowList`'e de eklenmeli
 - REKOR: aynı bölümün önceki çözümünü geçince. Çözülmüş bölüm = `< currentLevel`. Hamle: aynı hücreye ardışık
   dokunuş tek hamle. Hata 1 sn gecikmeli. Süre `elapsedBefore` + `runningSince`, Timer yok. Ekonomi
   `game/economy.dart`, başlangıç 150 toz, ödül sadece ilk çözümde
@@ -62,6 +62,11 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
 - Satın alma `game/purchases.dart` (Play: `play_purchase_service.dart`, Windows/test `FakePurchaseService`): ürün
   id'leri kalıcı (dust_500/1500/4000/10000, remove_ads). Önce teslim, sonra tüket (`autoConsume: false`); doğrulama
   sadece cihazda (Spark). Fiyatlar Play Console'da (dünya $, Türkiye TL ayrı)
+- Pencereler `game/store_prompts.dart` (Play: `play_store_prompts.dart`, Windows/test sahte): güncelleme (in-app update,
+  flexible, Google'ın kendi penceresi) sadece ana menüde, 3 günde bir; kurulum sadece ana menüden çıkınca (reklam/satın alma
+  da uygulamayı "arka plana" atar, kurulum oyunu kapatır). Yorum: günlük kazanma/rekor, 15 çözüm + 3 gün, sürümde bir kez
+- Paylaşma `ui/share_result.dart`: tahta asla paylaşılmaz (cevap olur). Sıralamalar önce son görüleni gösterir
+  (`game/board_cache.dart`), profil değişince silinir
 - Bulut kaydı `game/cloud_save.dart`: sadece Google Play'e bağlı profil, `profiles/{uid}.save` (ayarlar ve yarım
   bölüm hariç). Bağlanınca farklı kayıt → oyuncu seçer; seçmeden asla yüklenmez; reklamsızlık hiç kaybolmaz.
   Ayarlar → Bağlı → bağlantıyı kes (Firebase çıkışı + `CloudSync.forget`)

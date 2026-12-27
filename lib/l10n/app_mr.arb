@@ -169,6 +169,7 @@
   "retry": "पुन्हा प्रयत्न करा",
   "dailyYourRank": "तुमचे स्थान: {players} पैकी {rank}",
   "leaderboard": "लीडरबोर्ड",
+  "share": "शेअर करा",
   "leaderboardToday": "आज",
   "leaderboardYesterday": "काल",
   "leaderboardNote": "दिवस 00:00 UTC ला बदलतो",

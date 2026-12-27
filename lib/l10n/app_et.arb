@@ -169,6 +169,7 @@
   "retry": "Proovi uuesti",
   "dailyYourRank": "Sinu koht: {rank} / {players}",
   "leaderboard": "Edetabel",
+  "share": "Jaga",
   "leaderboardToday": "Täna",
   "leaderboardYesterday": "Eile",
   "leaderboardNote": "Päev vahetub kell 00:00 UTC",

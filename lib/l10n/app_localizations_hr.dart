@@ -859,6 +859,9 @@ class AppLocalizationsHr extends AppLocalizations {
   String get leaderboard => 'Ljestvica';
 
   @override
+  String get share => 'Podijeli';
+
+  @override
   String get leaderboardToday => 'Danas';
 
   @override

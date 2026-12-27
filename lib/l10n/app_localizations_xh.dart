@@ -862,6 +862,9 @@ class AppLocalizationsXh extends AppLocalizations {
   String get leaderboard => 'Ibhodi yabakhokeli';
 
   @override
+  String get share => 'Yabelana';
+
+  @override
   String get leaderboardToday => 'Namhlanje';
 
   @override

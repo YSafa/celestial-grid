@@ -169,6 +169,7 @@
   "retry": "Prøv igen",
   "dailyYourRank": "Din placering: {rank} af {players}",
   "leaderboard": "Rangliste",
+  "share": "Del",
   "leaderboardToday": "I dag",
   "leaderboardYesterday": "I går",
   "leaderboardNote": "Dagen skifter kl. 00:00 UTC",

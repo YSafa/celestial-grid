@@ -860,6 +860,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get leaderboard => 'Žebříček';
 
   @override
+  String get share => 'Sdílet';
+
+  @override
   String get leaderboardToday => 'Dnes';
 
   @override

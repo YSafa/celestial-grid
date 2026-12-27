@@ -169,6 +169,7 @@
   "retry": "Паўтарыць",
   "dailyYourRank": "Ваша месца: {rank} з {players}",
   "leaderboard": "Рэйтынг",
+  "share": "Падзяліцца",
   "leaderboardToday": "Сёння",
   "leaderboardYesterday": "Учора",
   "leaderboardNote": "Дзень мяняецца а 00:00 UTC",

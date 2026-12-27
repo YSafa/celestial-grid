@@ -860,6 +860,9 @@ class AppLocalizationsMl extends AppLocalizations {
   String get leaderboard => 'ലീഡർബോർഡ്';
 
   @override
+  String get share => 'പങ്കിടുക';
+
+  @override
   String get leaderboardToday => 'ഇന്ന്';
 
   @override

@@ -860,6 +860,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get leaderboard => 'لوحة المتصدرين';
 
   @override
+  String get share => 'مشاركة';
+
+  @override
   String get leaderboardToday => 'اليوم';
 
   @override

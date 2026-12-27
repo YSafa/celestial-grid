@@ -169,6 +169,7 @@
   "retry": "Կրկին փորձել",
   "dailyYourRank": "Ձեր տեղը՝ {rank} / {players}",
   "leaderboard": "Առաջատարներ",
+  "share": "Կիսվել",
   "leaderboardToday": "Այսօր",
   "leaderboardYesterday": "Երեկ",
   "leaderboardNote": "Օրը փոխվում է 00:00 UTC-ին",

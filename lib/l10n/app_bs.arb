@@ -169,6 +169,7 @@
   "retry": "Pokušaj ponovo",
   "dailyYourRank": "Tvoje mjesto: {rank} od {players}",
   "leaderboard": "Rang-lista",
+  "share": "Podijeli",
   "leaderboardToday": "Danas",
   "leaderboardYesterday": "Jučer",
   "leaderboardNote": "Dan se mijenja u 00:00 UTC",

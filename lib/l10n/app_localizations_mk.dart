@@ -863,6 +863,9 @@ class AppLocalizationsMk extends AppLocalizations {
   String get leaderboard => 'Ранг-листа';
 
   @override
+  String get share => 'Сподели';
+
+  @override
   String get leaderboardToday => 'Денес';
 
   @override

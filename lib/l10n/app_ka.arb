@@ -169,6 +169,7 @@
   "retry": "ხელახლა ცდა",
   "dailyYourRank": "თქვენი ადგილი: {rank} / {players}",
   "leaderboard": "ლიდერბორდი",
+  "share": "გაზიარება",
   "leaderboardToday": "დღეს",
   "leaderboardYesterday": "გუშინ",
   "leaderboardNote": "დღე იცვლება 00:00 UTC-ზე",

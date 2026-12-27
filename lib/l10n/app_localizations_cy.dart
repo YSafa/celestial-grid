@@ -861,6 +861,9 @@ class AppLocalizationsCy extends AppLocalizations {
   String get leaderboard => 'Tabl arweinwyr';
 
   @override
+  String get share => 'Rhannu';
+
+  @override
   String get leaderboardToday => 'Heddiw';
 
   @override

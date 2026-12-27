@@ -1275,6 +1275,12 @@ abstract class AppLocalizations {
   /// **'Sıralama'**
   String get leaderboard;
 
+  /// No description provided for @share.
+  ///
+  /// In tr, this message translates to:
+  /// **'Paylaş'**
+  String get share;
+
   /// No description provided for @leaderboardToday.
   ///
   /// In tr, this message translates to:

@@ -169,6 +169,7 @@
   "retry": "دوباره امتحان کنید",
   "dailyYourRank": "جایگاه شما: {rank} از {players}",
   "leaderboard": "جدول برترین‌ها",
+  "share": "هم‌رسانی",
   "leaderboardToday": "امروز",
   "leaderboardYesterday": "دیروز",
   "leaderboardNote": "روز ساعت 00:00 UTC عوض می‌شود",

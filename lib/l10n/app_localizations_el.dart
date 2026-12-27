@@ -863,6 +863,9 @@ class AppLocalizationsEl extends AppLocalizations {
   String get leaderboard => 'Κατάταξη';
 
   @override
+  String get share => 'Κοινοποίηση';
+
+  @override
   String get leaderboardToday => 'Σήμερα';
 
   @override

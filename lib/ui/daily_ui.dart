@@ -558,22 +558,24 @@ class DailyWinBox extends ConsumerWidget {
 /// After a daily is won: sets the reminder for the next one
 /// ([DailyReminder.after]), replacing the previous one. The first time, it
 /// asks the player (then Android's permission dialog); when they say no,
-/// the reminder stays off until they turn it on in Settings.
-Future<void> remindAfterDaily(BuildContext context, WidgetRef ref) async {
+/// the reminder stays off until they turn it on in Settings. Returns whether
+/// the player was asked just now.
+Future<bool> remindAfterDaily(BuildContext context, WidgetRef ref) async {
   final service = ref.read(reminderServiceProvider);
-  if (!service.available) return;
+  if (!service.available) return false;
   final settings = ref.read(settingsProvider.notifier);
   var on = ref.read(settingsProvider).dailyReminder;
+  final ask = on == null;
   if (on == null) {
     // Let the win sound and box settle before asking.
     await Future<void>.delayed(const Duration(milliseconds: 1200));
-    if (!context.mounted) return;
+    if (!context.mounted) return ask;
     final yes = await showReminderAskDialog(context);
     on = yes && await service.requestPermission();
     settings.setDailyReminder(on);
   }
-  if (!on || !context.mounted) return;
-  await scheduleDailyReminder(context, ref);
+  if (on && context.mounted) await scheduleDailyReminder(context, ref);
+  return ask;
 }
 
 /// Sets the reminder for one day after now (see [DailyReminder.after]),

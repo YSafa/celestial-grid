@@ -871,6 +871,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get leaderboard => 'Sıralama';
 
   @override
+  String get share => 'Paylaş';
+
+  @override
   String get leaderboardToday => 'Bugün';
 
   @override

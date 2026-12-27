@@ -859,6 +859,9 @@ class AppLocalizationsMt extends AppLocalizations {
   String get leaderboard => 'Klassifika';
 
   @override
+  String get share => 'Aqsam';
+
+  @override
   String get leaderboardToday => 'Illum';
 
   @override
