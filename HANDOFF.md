@@ -45,7 +45,9 @@ _Son güncelleme: 2026-12-26_
 - 2.1.2 (28) bitti, etiketli. Telefonda (USB) tamam: açılış, bulut kaydı, hızlı sıralama, paylaşılan görsel. Denenmedi:
   geçiş reklamı (kullanıcının hesabı reklamsız), yorum penceresi. `in_app_review` eski Kotlin eklentisi: derleme uyarısı
 - 2.1.3 (29) bitti, etiketli: sakin mod. Telefonda denenmedi, APK derlenmedi
-- 2.2.0 (30) yazıldı: düello + takvim. GBox için ayrı çözüm yok (kullanıcı kararı)
+- 2.2.0 (30) yazıldı ve derlendi (`dist/`): düello + takvim. TELEFONDA DENENMEDİ (kablo takılı değildi), deneyince `v2.2.0`
+  etiketle: sakin mod, takvim, düello gönder, bağlantı oyunu açıyor mu (kapalıyken ve açıkken; `adb shell pm
+  get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
 - **SIRADAKİ 2.3.0 (kullanıcı onayladı, önce ayrıntılı planı anlat):** takımyıldız yolculuğu (Maze, Infinity Games'ten ilham): her
   bölüm bir yıldız yakar, 10 bölüm bir takımyıldız (10 bölüm ödülüyle aynı an), geçişte yıldız yerine uçar (en fazla 1 sn,
   dokununca geçilir), gökyüzü haritası, takımyıldız başına tek cümle hikaye. Sonra hepsi birden yayın
