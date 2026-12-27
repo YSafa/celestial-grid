@@ -88,6 +88,8 @@
   "sfxVolume": "Efectes de so",
   "darkTheme": "Tema fosc",
   "vibration": "Vibració",
+  "calmMode": "Mode tranquil",
+  "calmModeNote": "Amaga el temps i els moviments als nivells i no desa rècords.",
   "language": "Llengua",
   "languageSoon": "Aviat",
   "backToMenu": "Torna al menú principal",

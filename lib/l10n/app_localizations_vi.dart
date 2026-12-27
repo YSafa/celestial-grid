@@ -470,6 +470,13 @@ class AppLocalizationsVi extends AppLocalizations {
   String get vibration => 'Rung';
 
   @override
+  String get calmMode => 'Chế độ thư giãn';
+
+  @override
+  String get calmModeNote =>
+      'Ẩn thời gian và số nước đi trong màn chơi, không lưu kỷ lục.';
+
+  @override
   String get language => 'Ngôn ngữ';
 
   @override

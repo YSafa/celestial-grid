@@ -469,6 +469,13 @@ class AppLocalizationsSq extends AppLocalizations {
   String get vibration => 'Dridhje';
 
   @override
+  String get calmMode => 'Modaliteti i qetë';
+
+  @override
+  String get calmModeNote =>
+      'Fsheh kohën dhe lëvizjet në nivele dhe nuk ruan rekorde.';
+
+  @override
   String get language => 'Gjuha';
 
   @override

@@ -469,6 +469,13 @@ class AppLocalizationsPs extends AppLocalizations {
   String get vibration => 'لړزه';
 
   @override
+  String get calmMode => 'ارام حالت';
+
+  @override
+  String get calmModeNote =>
+      'په پړاوونو کې وخت او حرکتونه پټوي او ریکارډ نه ساتي.';
+
+  @override
   String get language => 'ژبه';
 
   @override

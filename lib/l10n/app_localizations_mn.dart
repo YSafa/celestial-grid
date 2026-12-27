@@ -469,6 +469,13 @@ class AppLocalizationsMn extends AppLocalizations {
   String get vibration => 'Чичиргээ';
 
   @override
+  String get calmMode => 'Тайван горим';
+
+  @override
+  String get calmModeNote =>
+      'Түвшинд хугацаа, нүүдлийг нууж, дээд амжилт хадгалахгүй.';
+
+  @override
   String get language => 'Хэл';
 
   @override

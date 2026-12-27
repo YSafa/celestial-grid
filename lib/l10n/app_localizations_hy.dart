@@ -469,6 +469,13 @@ class AppLocalizationsHy extends AppLocalizations {
   String get vibration => 'Թրթռոց';
 
   @override
+  String get calmMode => 'Հանգիստ ռեժիմ';
+
+  @override
+  String get calmModeNote =>
+      'Մակարդակներում թաքցնում է ժամանակն ու քայլերը և ռեկորդներ չի պահում։';
+
+  @override
   String get language => 'Լեզու';
 
   @override

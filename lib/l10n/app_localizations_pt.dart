@@ -469,6 +469,13 @@ class AppLocalizationsPt extends AppLocalizations {
   String get vibration => 'Vibração';
 
   @override
+  String get calmMode => 'Modo calmo';
+
+  @override
+  String get calmModeNote =>
+      'Oculta o tempo e as jogadas nos níveis e não guarda recordes.';
+
+  @override
   String get language => 'Idioma';
 
   @override

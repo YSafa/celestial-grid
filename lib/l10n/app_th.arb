@@ -88,6 +88,8 @@
   "sfxVolume": "เสียงเอฟเฟกต์",
   "darkTheme": "ธีมมืด",
   "vibration": "การสั่น",
+  "calmMode": "โหมดสงบ",
+  "calmModeNote": "ซ่อนเวลาและจำนวนการเดินในด่าน และไม่บันทึกสถิติ",
   "language": "ภาษา",
   "languageSoon": "เร็วๆ นี้",
   "backToMenu": "กลับไปเมนูหลัก",

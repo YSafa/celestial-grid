@@ -88,6 +88,8 @@
   "sfxVolume": "Garso efektai",
   "darkTheme": "Tamsi tema",
   "vibration": "Vibracija",
+  "calmMode": "Ramus režimas",
+  "calmModeNote": "Lygiuose slepia laiką ir ėjimus ir nesaugo rekordų.",
   "language": "Kalba",
   "languageSoon": "Netrukus",
   "backToMenu": "Grįžti į pagrindinį meniu",

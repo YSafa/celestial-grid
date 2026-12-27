@@ -88,6 +88,8 @@
   "sfxVolume": "Hangeffektek",
   "darkTheme": "Sötét téma",
   "vibration": "Rezgés",
+  "calmMode": "Nyugodt mód",
+  "calmModeNote": "A pályákon elrejti az időt és a lépéseket, és nem ment rekordokat.",
   "language": "Nyelv",
   "languageSoon": "Hamarosan",
   "backToMenu": "Vissza a főmenübe",

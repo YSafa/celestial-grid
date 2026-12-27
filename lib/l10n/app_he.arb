@@ -88,6 +88,8 @@
   "sfxVolume": "אפקטים קוליים",
   "darkTheme": "ערכה כהה",
   "vibration": "רטט",
+  "calmMode": "מצב רגוע",
+  "calmModeNote": "מסתיר את הזמן והמהלכים בשלבים ולא שומר שיאים.",
   "language": "שפה",
   "languageSoon": "בקרוב",
   "backToMenu": "חזרה לתפריט הראשי",

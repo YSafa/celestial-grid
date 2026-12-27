@@ -469,6 +469,13 @@ class AppLocalizationsTe extends AppLocalizations {
   String get vibration => 'కంపనం';
 
   @override
+  String get calmMode => 'ప్రశాంత మోడ్';
+
+  @override
+  String get calmModeNote =>
+      'స్థాయిలలో సమయాన్ని, కదలికలను దాచుతుంది, రికార్డులు ఉంచదు.';
+
+  @override
   String get language => 'భాష';
 
   @override

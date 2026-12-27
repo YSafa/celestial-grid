@@ -469,6 +469,13 @@ class AppLocalizationsYo extends AppLocalizations {
   String get vibration => 'Ìgbọ̀n';
 
   @override
+  String get calmMode => 'Ipò ìfọ̀kànbalẹ̀';
+
+  @override
+  String get calmModeNote =>
+      'Ó ń fi àkókò àti ìgbésẹ̀ pamọ́ nínú àwọn ìpele, kò sì ń tọ́jú àkọsílẹ̀.';
+
+  @override
   String get language => 'Èdè';
 
   @override

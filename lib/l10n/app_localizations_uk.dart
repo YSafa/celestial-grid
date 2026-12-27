@@ -470,6 +470,13 @@ class AppLocalizationsUk extends AppLocalizations {
   String get vibration => 'Вібрація';
 
   @override
+  String get calmMode => 'Спокійний режим';
+
+  @override
+  String get calmModeNote =>
+      'Приховує час і ходи на рівнях і не зберігає рекорди.';
+
+  @override
   String get language => 'Мова';
 
   @override

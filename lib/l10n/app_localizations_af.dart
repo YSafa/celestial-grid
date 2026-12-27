@@ -469,6 +469,13 @@ class AppLocalizationsAf extends AppLocalizations {
   String get vibration => 'Vibrasie';
 
   @override
+  String get calmMode => 'Rustige modus';
+
+  @override
+  String get calmModeNote =>
+      'Versteek tyd en skuiwe in vlakke en hou geen rekords nie.';
+
+  @override
   String get language => 'Taal';
 
   @override

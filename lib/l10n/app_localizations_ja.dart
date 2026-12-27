@@ -461,6 +461,12 @@ class AppLocalizationsJa extends AppLocalizations {
   String get vibration => 'バイブレーション';
 
   @override
+  String get calmMode => 'のんびりモード';
+
+  @override
+  String get calmModeNote => 'レベルのタイムと手数を隠し、記録を残しません。';
+
+  @override
   String get language => '言語';
 
   @override

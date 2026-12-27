@@ -88,6 +88,8 @@
   "sfxVolume": "Geluidseffecten",
   "darkTheme": "Donker thema",
   "vibration": "Trillen",
+  "calmMode": "Rustige modus",
+  "calmModeNote": "Verbergt tijd en zetten in levels en houdt geen records bij.",
   "language": "Taal",
   "languageSoon": "Binnenkort",
   "backToMenu": "Terug naar hoofdmenu",

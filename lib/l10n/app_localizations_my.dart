@@ -468,6 +468,13 @@ class AppLocalizationsMy extends AppLocalizations {
   String get vibration => 'တုန်ခါမှု';
 
   @override
+  String get calmMode => 'အေးဆေးမုဒ်';
+
+  @override
+  String get calmModeNote =>
+      'အဆင့်များတွင် အချိန်နှင့် ရွှေ့ကွက်များကို ဝှက်ထားပြီး စံချိန် မမှတ်ပါ။';
+
+  @override
   String get language => 'ဘာသာစကား';
 
   @override

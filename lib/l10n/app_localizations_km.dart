@@ -470,6 +470,13 @@ class AppLocalizationsKm extends AppLocalizations {
   String get vibration => 'ការញ័រ';
 
   @override
+  String get calmMode => 'របៀបស្ងប់ស្ងាត់';
+
+  @override
+  String get calmModeNote =>
+      'លាក់ពេលវេលា និងជំហានក្នុងកម្រិត ហើយមិនរក្សាទុកកំណត់ត្រា។';
+
+  @override
   String get language => 'ភាសា';
 
   @override

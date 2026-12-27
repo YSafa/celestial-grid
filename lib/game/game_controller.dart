@@ -13,6 +13,7 @@ import 'economy.dart';
 import 'hints.dart';
 import 'level_records.dart';
 import 'progress.dart';
+import 'settings.dart';
 import 'wallet.dart';
 
 /// Builds the puzzle for a level number. A provider so tests can swap in
@@ -315,8 +316,9 @@ class GameController extends Notifier<GameState?> {
   @protected
   GameState onWin(GameState won, CellPosition? tappedCell) {
     // Records are per level: only beating an earlier solve of this same
-    // level counts (a first solve has nothing to beat).
-    final before = ref.read(levelRecordsProvider)[won.level];
+    // level counts (a first solve has nothing to beat). Calm mode sets none.
+    final calm = ref.read(settingsProvider).calmMode;
+    final before = calm ? null : ref.read(levelRecordsProvider)[won.level];
     final time = won.elapsedAt(now());
     final reward = Economy.rewardFor(
       level: won.level,
@@ -334,14 +336,16 @@ class GameController extends Notifier<GameState?> {
           before != null && time.inSeconds < before.bestTime.inSeconds,
       reward: reward,
     );
-    ref
-        .read(levelRecordsProvider.notifier)
-        .recordSolve(
-          won.level,
-          time: time,
-          moves: next.moves,
-          hints: next.hintsUsed,
-        );
+    if (!calm) {
+      ref
+          .read(levelRecordsProvider.notifier)
+          .recordSolve(
+            won.level,
+            time: time,
+            moves: next.moves,
+            hints: next.hintsUsed,
+          );
+    }
     ref
         .read(progressProvider.notifier)
         .levelCompleted(
@@ -349,6 +353,7 @@ class GameController extends Notifier<GameState?> {
           time: time,
           hints: next.hintsUsed,
           moves: next.moves,
+          records: !calm,
         );
     ref.read(adsProvider.notifier).recordSolve();
     return next;

@@ -88,6 +88,8 @@
   "sfxVolume": "Zvučni efekti",
   "darkTheme": "Tamna tema",
   "vibration": "Vibracija",
+  "calmMode": "Mirni način",
+  "calmModeNote": "Skriva vrijeme i poteze u nivoima i ne bilježi rekorde.",
   "language": "Jezik",
   "languageSoon": "Uskoro",
   "backToMenu": "Nazad na glavni meni",

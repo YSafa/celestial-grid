@@ -469,6 +469,13 @@ class AppLocalizationsTk extends AppLocalizations {
   String get vibration => 'Titreme';
 
   @override
+  String get calmMode => 'Asuda režim';
+
+  @override
+  String get calmModeNote =>
+      'Tapgyrlarda wagty we ädimleri gizleýär, rekord saklamaýar.';
+
+  @override
   String get language => 'Dil';
 
   @override

@@ -470,6 +470,13 @@ class AppLocalizationsDe extends AppLocalizations {
   String get vibration => 'Vibration';
 
   @override
+  String get calmMode => 'Ruhemodus';
+
+  @override
+  String get calmModeNote =>
+      'Blendet Zeit und Züge in Leveln aus und speichert keine Rekorde.';
+
+  @override
   String get language => 'Sprache';
 
   @override

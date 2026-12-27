@@ -468,6 +468,13 @@ class AppLocalizationsKa extends AppLocalizations {
   String get vibration => 'ვიბრაცია';
 
   @override
+  String get calmMode => 'მშვიდი რეჟიმი';
+
+  @override
+  String get calmModeNote =>
+      'დონეებზე მალავს დროსა და სვლებს და რეკორდებს არ ინახავს.';
+
+  @override
   String get language => 'ენა';
 
   @override

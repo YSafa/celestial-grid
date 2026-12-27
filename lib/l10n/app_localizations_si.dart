@@ -470,6 +470,12 @@ class AppLocalizationsSi extends AppLocalizations {
   String get vibration => 'කම්පනය';
 
   @override
+  String get calmMode => 'සන්සුන් ප්‍රකාරය';
+
+  @override
+  String get calmModeNote => 'මට්ටම්වල කාලය සහ පියවර සඟවයි, වාර්තා තබා නොගනී.';
+
+  @override
   String get language => 'භාෂාව';
 
   @override

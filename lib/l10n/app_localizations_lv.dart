@@ -469,6 +469,13 @@ class AppLocalizationsLv extends AppLocalizations {
   String get vibration => 'Vibrācija';
 
   @override
+  String get calmMode => 'Mierīgais režīms';
+
+  @override
+  String get calmModeNote =>
+      'Līmeņos paslēpj laiku un gājienus un nesaglabā rekordus.';
+
+  @override
   String get language => 'Valoda';
 
   @override

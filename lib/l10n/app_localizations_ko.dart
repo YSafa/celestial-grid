@@ -462,6 +462,12 @@ class AppLocalizationsKo extends AppLocalizations {
   String get vibration => '진동';
 
   @override
+  String get calmMode => '차분한 모드';
+
+  @override
+  String get calmModeNote => '레벨에서 시간과 이동 횟수를 숨기고 기록을 남기지 않습니다.';
+
+  @override
   String get language => '언어';
 
   @override

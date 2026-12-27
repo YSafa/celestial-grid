@@ -88,6 +88,8 @@
   "sfxVolume": "Mga sound effect",
   "darkTheme": "Madilim na tema",
   "vibration": "Pag-vibrate",
+  "calmMode": "Kalmadong mode",
+  "calmModeNote": "Itinatago ang oras at mga galaw sa mga level at walang itinatalang rekord.",
   "language": "Wika",
   "languageSoon": "Malapit na",
   "backToMenu": "Bumalik sa pangunahing menu",

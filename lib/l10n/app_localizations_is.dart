@@ -470,6 +470,13 @@ class AppLocalizationsIs extends AppLocalizations {
   String get vibration => 'Titringur';
 
   @override
+  String get calmMode => 'Rólegur hamur';
+
+  @override
+  String get calmModeNote =>
+      'Felur tíma og leiki í borðum og geymir engin met.';
+
+  @override
   String get language => 'Tungumál';
 
   @override

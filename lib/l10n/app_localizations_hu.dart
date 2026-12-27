@@ -469,6 +469,13 @@ class AppLocalizationsHu extends AppLocalizations {
   String get vibration => 'Rezgés';
 
   @override
+  String get calmMode => 'Nyugodt mód';
+
+  @override
+  String get calmModeNote =>
+      'A pályákon elrejti az időt és a lépéseket, és nem ment rekordokat.';
+
+  @override
   String get language => 'Nyelv';
 
   @override

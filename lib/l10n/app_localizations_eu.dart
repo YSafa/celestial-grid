@@ -469,6 +469,13 @@ class AppLocalizationsEu extends AppLocalizations {
   String get vibration => 'Bibrazioa';
 
   @override
+  String get calmMode => 'Modu lasaia';
+
+  @override
+  String get calmModeNote =>
+      'Denbora eta mugimenduak ezkutatzen ditu mailetan, eta ez du errekorrik gordetzen.';
+
+  @override
   String get language => 'Hizkuntza';
 
   @override

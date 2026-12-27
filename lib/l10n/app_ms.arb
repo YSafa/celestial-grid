@@ -88,6 +88,8 @@
   "sfxVolume": "Kesan bunyi",
   "darkTheme": "Tema gelap",
   "vibration": "Getaran",
+  "calmMode": "Mod tenang",
+  "calmModeNote": "Menyembunyikan masa dan langkah dalam tahap dan tidak menyimpan rekod.",
   "language": "Bahasa",
   "languageSoon": "Akan datang",
   "backToMenu": "Kembali ke menu utama",

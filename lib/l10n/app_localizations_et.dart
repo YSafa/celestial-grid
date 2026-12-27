@@ -469,6 +469,13 @@ class AppLocalizationsEt extends AppLocalizations {
   String get vibration => 'Vibreerimine';
 
   @override
+  String get calmMode => 'Rahulik režiim';
+
+  @override
+  String get calmModeNote =>
+      'Peidab tasemetel aja ja käigud ega salvesta rekordeid.';
+
+  @override
   String get language => 'Keel';
 
   @override

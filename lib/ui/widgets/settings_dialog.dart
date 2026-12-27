@@ -247,6 +247,39 @@ class _SettingsDialog extends ConsumerWidget {
                       ),
                     ],
                   ),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              context.s.upper(context.s.calmMode),
+                              style: AppTheme.label(color: c.textMuted),
+                            ),
+                            Text(
+                              context.s.calmModeNote,
+                              style: AppTheme.text(
+                                size: 11,
+                                color: c.textMuted,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Switch(
+                        key: const ValueKey('calm-switch'),
+                        value: settings.calmMode,
+                        activeThumbColor: const Color(0xFFCFFAFE),
+                        activeTrackColor: const Color(0x6606B6D4),
+                        onChanged: (v) {
+                          playSfx(ref, Sfx.click);
+                          controller.setCalmMode(v);
+                        },
+                      ),
+                    ],
+                  ),
                   const _ReminderRow(),
                   Row(
                     // The picker sits at the right edge, like the switches above.

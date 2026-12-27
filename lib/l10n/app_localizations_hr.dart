@@ -469,6 +469,13 @@ class AppLocalizationsHr extends AppLocalizations {
   String get vibration => 'Vibracija';
 
   @override
+  String get calmMode => 'Mirni način';
+
+  @override
+  String get calmModeNote =>
+      'Skriva vrijeme i poteze u razinama i ne bilježi rekorde.';
+
+  @override
   String get language => 'Jezik';
 
   @override

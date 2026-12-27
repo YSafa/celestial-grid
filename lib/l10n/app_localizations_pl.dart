@@ -469,6 +469,13 @@ class AppLocalizationsPl extends AppLocalizations {
   String get vibration => 'Wibracje';
 
   @override
+  String get calmMode => 'Tryb spokojny';
+
+  @override
+  String get calmModeNote =>
+      'Ukrywa czas i ruchy w poziomach i nie zapisuje rekordów.';
+
+  @override
   String get language => 'Język';
 
   @override

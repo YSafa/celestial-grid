@@ -469,6 +469,13 @@ class AppLocalizationsFil extends AppLocalizations {
   String get vibration => 'Pag-vibrate';
 
   @override
+  String get calmMode => 'Kalmadong mode';
+
+  @override
+  String get calmModeNote =>
+      'Itinatago ang oras at mga galaw sa mga level at walang itinatalang rekord.';
+
+  @override
   String get language => 'Wika';
 
   @override

@@ -470,6 +470,13 @@ class AppLocalizationsZu extends AppLocalizations {
   String get vibration => 'Ukudlidliza';
 
   @override
+  String get calmMode => 'Imodi ezolile';
+
+  @override
+  String get calmModeNote =>
+      'Ifihla isikhathi nokunyakaza emazingeni futhi ayigcini amarekhodi.';
+
+  @override
   String get language => 'Ulimi';
 
   @override

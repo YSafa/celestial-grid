@@ -465,6 +465,12 @@ class AppLocalizationsAm extends AppLocalizations {
   String get vibration => 'ንዝረት';
 
   @override
+  String get calmMode => 'የእርጋታ ሁነታ';
+
+  @override
+  String get calmModeNote => 'በደረጃዎች ውስጥ ጊዜንና እንቅስቃሴዎችን ይደብቃል፤ ሪከርድ አይይዝም።';
+
+  @override
   String get language => 'ቋንቋ';
 
   @override

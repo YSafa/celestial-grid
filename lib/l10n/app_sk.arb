@@ -88,6 +88,8 @@
   "sfxVolume": "Zvukové efekty",
   "darkTheme": "Tmavý motív",
   "vibration": "Vibrácie",
+  "calmMode": "Pokojný režim",
+  "calmModeNote": "V úrovniach skryje čas a ťahy a neukladá rekordy.",
   "language": "Jazyk",
   "languageSoon": "Už čoskoro",
   "backToMenu": "Späť do hlavnej ponuky",

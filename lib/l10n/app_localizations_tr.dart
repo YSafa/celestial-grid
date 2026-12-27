@@ -470,6 +470,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get vibration => 'Titreşim';
 
   @override
+  String get calmMode => 'Sakin mod';
+
+  @override
+  String get calmModeNote =>
+      'Bölümlerde süre ve hamle gizlenir, rekor tutulmaz.';
+
+  @override
   String get language => 'Dil';
 
   @override

@@ -469,6 +469,13 @@ class AppLocalizationsNl extends AppLocalizations {
   String get vibration => 'Trillen';
 
   @override
+  String get calmMode => 'Rustige modus';
+
+  @override
+  String get calmModeNote =>
+      'Verbergt tijd en zetten in levels en houdt geen records bij.';
+
+  @override
   String get language => 'Taal';
 
   @override

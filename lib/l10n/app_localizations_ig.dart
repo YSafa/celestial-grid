@@ -469,6 +469,13 @@ class AppLocalizationsIg extends AppLocalizations {
   String get vibration => 'Ịma jijiji';
 
   @override
+  String get calmMode => 'Ọnọdụ dị jụụ';
+
+  @override
+  String get calmModeNote =>
+      'Ọ na-ezo oge na mmegharị n’ọkwa, ọ naghịkwa edekọ ihe ndekọ.';
+
+  @override
   String get language => 'Asụsụ';
 
   @override

@@ -88,6 +88,8 @@
   "sfxVolume": "Maisíochtaí fuaime",
   "darkTheme": "Téama dorcha",
   "vibration": "Crith",
+  "calmMode": "Mód ciúin",
+  "calmModeNote": "Folaíonn sé am agus beartanna sna leibhéil agus ní choinníonn sé curiarrachtaí.",
   "language": "Teanga",
   "languageSoon": "Go luath",
   "backToMenu": "Ar ais go dtí an príomh-roghchlár",

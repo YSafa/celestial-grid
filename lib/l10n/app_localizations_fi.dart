@@ -469,6 +469,13 @@ class AppLocalizationsFi extends AppLocalizations {
   String get vibration => 'Värinä';
 
   @override
+  String get calmMode => 'Rauhallinen tila';
+
+  @override
+  String get calmModeNote =>
+      'Piilottaa ajan ja siirrot tasoissa eikä tallenna ennätyksiä.';
+
+  @override
   String get language => 'Kieli';
 
   @override

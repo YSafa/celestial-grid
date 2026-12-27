@@ -88,6 +88,8 @@
   "sfxVolume": "Hljóðbrellur",
   "darkTheme": "Dökkt þema",
   "vibration": "Titringur",
+  "calmMode": "Rólegur hamur",
+  "calmModeNote": "Felur tíma og leiki í borðum og geymir engin met.",
   "language": "Tungumál",
   "languageSoon": "Væntanlegt",
   "backToMenu": "Aftur í aðalvalmynd",

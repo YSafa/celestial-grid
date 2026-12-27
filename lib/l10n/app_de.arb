@@ -88,6 +88,8 @@
   "sfxVolume": "Soundeffekte",
   "darkTheme": "Dunkles Design",
   "vibration": "Vibration",
+  "calmMode": "Ruhemodus",
+  "calmModeNote": "Blendet Zeit und Züge in Leveln aus und speichert keine Rekorde.",
   "language": "Sprache",
   "languageSoon": "Bald verfügbar",
   "backToMenu": "Zurück zum Hauptmenü",

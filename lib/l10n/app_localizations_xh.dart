@@ -470,6 +470,13 @@ class AppLocalizationsXh extends AppLocalizations {
   String get vibration => 'Ukungcangcazela';
 
   @override
+  String get calmMode => 'Imo ezolileyo';
+
+  @override
+  String get calmModeNote =>
+      'Ifihla ixesha neentshukumo kumanqanaba kwaye ayigcini zirekhodi.';
+
+  @override
   String get language => 'Ulwimi';
 
   @override

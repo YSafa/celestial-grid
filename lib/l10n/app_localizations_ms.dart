@@ -470,6 +470,13 @@ class AppLocalizationsMs extends AppLocalizations {
   String get vibration => 'Getaran';
 
   @override
+  String get calmMode => 'Mod tenang';
+
+  @override
+  String get calmModeNote =>
+      'Menyembunyikan masa dan langkah dalam tahap dan tidak menyimpan rekod.';
+
+  @override
   String get language => 'Bahasa';
 
   @override

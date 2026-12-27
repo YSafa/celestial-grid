@@ -88,6 +88,8 @@
   "sfxVolume": "Lydeffekter",
   "darkTheme": "Mørkt tema",
   "vibration": "Vibration",
+  "calmMode": "Rolig tilstand",
+  "calmModeNote": "Skjuler tid og træk i banerne og gemmer ingen rekorder.",
   "language": "Sprog",
   "languageSoon": "Kommer snart",
   "backToMenu": "Tilbage til hovedmenuen",

@@ -88,6 +88,8 @@
   "sfxVolume": "ध्वनि प्रभाव",
   "darkTheme": "डार्क थिम",
   "vibration": "कम्पन",
+  "calmMode": "शान्त मोड",
+  "calmModeNote": "तहहरूमा समय र चालहरू लुकाउँछ र कीर्तिमान राख्दैन।",
   "language": "भाषा",
   "languageSoon": "छिट्टै आउँदैछ",
   "backToMenu": "मुख्य मेनुमा फर्कनुहोस्",

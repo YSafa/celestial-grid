@@ -469,6 +469,13 @@ class AppLocalizationsKy extends AppLocalizations {
   String get vibration => 'Титирөө';
 
   @override
+  String get calmMode => 'Тынч режим';
+
+  @override
+  String get calmModeNote =>
+      'Деңгээлдерде убакыт менен жүрүштөрдү жашырат, рекорд сактабайт.';
+
+  @override
   String get language => 'Тил';
 
   @override

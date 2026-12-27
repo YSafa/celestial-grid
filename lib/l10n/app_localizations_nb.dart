@@ -469,6 +469,13 @@ class AppLocalizationsNb extends AppLocalizations {
   String get vibration => 'Vibrasjon';
 
   @override
+  String get calmMode => 'Rolig modus';
+
+  @override
+  String get calmModeNote =>
+      'Skjuler tid og trekk i brettene og lagrer ingen rekorder.';
+
+  @override
   String get language => 'Språk';
 
   @override

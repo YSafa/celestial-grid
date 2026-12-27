@@ -470,6 +470,13 @@ class AppLocalizationsCy extends AppLocalizations {
   String get vibration => 'Dirgrynu';
 
   @override
+  String get calmMode => 'Modd tawel';
+
+  @override
+  String get calmModeNote =>
+      'Mae\'n cuddio amser a symudiadau mewn lefelau ac nid yw\'n cadw recordiau.';
+
+  @override
   String get language => 'Iaith';
 
   @override

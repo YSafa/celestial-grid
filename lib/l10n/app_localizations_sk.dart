@@ -471,6 +471,13 @@ class AppLocalizationsSk extends AppLocalizations {
   String get vibration => 'Vibrácie';
 
   @override
+  String get calmMode => 'Pokojný režim';
+
+  @override
+  String get calmModeNote =>
+      'V úrovniach skryje čas a ťahy a neukladá rekordy.';
+
+  @override
   String get language => 'Jazyk';
 
   @override

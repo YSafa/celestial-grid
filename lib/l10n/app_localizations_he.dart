@@ -467,6 +467,12 @@ class AppLocalizationsHe extends AppLocalizations {
   String get vibration => 'רטט';
 
   @override
+  String get calmMode => 'מצב רגוע';
+
+  @override
+  String get calmModeNote => 'מסתיר את הזמן והמהלכים בשלבים ולא שומר שיאים.';
+
+  @override
   String get language => 'שפה';
 
   @override

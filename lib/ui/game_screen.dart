@@ -289,6 +289,9 @@ class _GameScreenState extends ConsumerState<GameScreen> {
     }
 
     final wallet = ref.watch(walletProvider);
+    // The daily puzzle is ranked by time: it always shows it.
+    final calm =
+        !game.isDaily && ref.watch(settingsProvider.select((s) => s.calmMode));
 
     /// Shows a short message at the bottom of the screen.
     void say(String message) => showGameSnackBar(context, message);
@@ -344,8 +347,10 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                         showSettingsDialog(context, onBackToMenu: _backToMenu),
                   ),
                   const SizedBox(height: 20),
-                  _StatusBar(game: game),
-                  const SizedBox(height: 24),
+                  if (!calm) ...[
+                    _StatusBar(game: game),
+                    const SizedBox(height: 24),
+                  ],
                   BoardView(
                     puzzle: game.puzzle,
                     board: game.board,
@@ -365,6 +370,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                             newTimeRecord: game.newTimeRecord,
                             newMoveRecord: game.newMoveRecord,
                             reward: game.reward,
+                            showStats: !calm,
                           )
                         : null,
                   ),

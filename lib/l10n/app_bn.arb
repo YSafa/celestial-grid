@@ -88,6 +88,8 @@
   "sfxVolume": "শব্দ প্রভাব",
   "darkTheme": "ডার্ক থিম",
   "vibration": "কম্পন",
+  "calmMode": "শান্ত মোড",
+  "calmModeNote": "লেভেলে সময় ও চাল লুকিয়ে রাখে, কোনো রেকর্ড রাখে না।",
   "language": "ভাষা",
   "languageSoon": "শীঘ্রই আসছে",
   "backToMenu": "প্রধান মেনুতে ফিরুন",

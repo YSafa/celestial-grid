@@ -88,6 +88,8 @@
   "sfxVolume": "Efecte sonore",
   "darkTheme": "Temă întunecată",
   "vibration": "Vibrații",
+  "calmMode": "Mod liniștit",
+  "calmModeNote": "Ascunde timpul și mutările în niveluri și nu păstrează recorduri.",
   "language": "Limbă",
   "languageSoon": "În curând",
   "backToMenu": "Înapoi la meniul principal",

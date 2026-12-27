@@ -468,6 +468,13 @@ class AppLocalizationsGu extends AppLocalizations {
   String get vibration => 'કંપન';
 
   @override
+  String get calmMode => 'શાંત મોડ';
+
+  @override
+  String get calmModeNote =>
+      'લેવલમાં સમય અને ચાલ છુપાવે છે અને રેકોર્ડ રાખતું નથી.';
+
+  @override
   String get language => 'ભાષા';
 
   @override

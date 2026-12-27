@@ -470,6 +470,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get vibration => 'الاهتزاز';
 
   @override
+  String get calmMode => 'الوضع الهادئ';
+
+  @override
+  String get calmModeNote =>
+      'يخفي الوقت والحركات في المستويات ولا يسجل أرقامًا قياسية.';
+
+  @override
   String get language => 'اللغة';
 
   @override

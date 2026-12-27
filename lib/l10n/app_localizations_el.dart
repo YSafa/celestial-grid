@@ -469,6 +469,13 @@ class AppLocalizationsEl extends AppLocalizations {
   String get vibration => 'Δόνηση';
 
   @override
+  String get calmMode => 'Ήρεμη λειτουργία';
+
+  @override
+  String get calmModeNote =>
+      'Κρύβει τον χρόνο και τις κινήσεις στα επίπεδα και δεν κρατά ρεκόρ.';
+
+  @override
   String get language => 'Γλώσσα';
 
   @override

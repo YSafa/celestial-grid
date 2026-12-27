@@ -88,6 +88,8 @@
   "sfxVolume": "Effeithiau sain",
   "darkTheme": "Thema dywyll",
   "vibration": "Dirgrynu",
+  "calmMode": "Modd tawel",
+  "calmModeNote": "Mae'n cuddio amser a symudiadau mewn lefelau ac nid yw'n cadw recordiau.",
   "language": "Iaith",
   "languageSoon": "Yn fuan",
   "backToMenu": "Yn ôl i'r brif ddewislen",

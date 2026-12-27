@@ -373,6 +373,7 @@ class AppSettings {
     this.language,
     this.dailyReminder,
     this.challengeSeen = false,
+    this.calmMode = false,
   });
 
   /// Dark theme (the design's default) or light theme.
@@ -399,12 +400,17 @@ class AppSettings {
   /// challenges only show an icon by the level number.
   final bool challengeSeen;
 
+  /// Calm mode: levels show no time and moves and set no records. The daily
+  /// puzzle, ranked by time, stays as it is.
+  final bool calmMode;
+
   AppSettings copyWith({
     bool? darkMode,
     int? sfxVolume,
     bool? tutorialDone,
     bool? vibration,
     bool? challengeSeen,
+    bool? calmMode,
   }) => AppSettings(
     darkMode: darkMode ?? this.darkMode,
     sfxVolume: sfxVolume ?? this.sfxVolume,
@@ -413,6 +419,7 @@ class AppSettings {
     language: language,
     dailyReminder: dailyReminder,
     challengeSeen: challengeSeen ?? this.challengeSeen,
+    calmMode: calmMode ?? this.calmMode,
   );
 
   /// The same settings with [language] (`null`: the phone's language).
@@ -424,6 +431,7 @@ class AppSettings {
     language: language,
     dailyReminder: dailyReminder,
     challengeSeen: challengeSeen,
+    calmMode: calmMode,
   );
 
   /// The same settings with the daily reminder turned [on] (or off).
@@ -435,6 +443,7 @@ class AppSettings {
     language: language,
     dailyReminder: on,
     challengeSeen: challengeSeen,
+    calmMode: calmMode,
   );
 
   Map<String, Object?> toJson() => {
@@ -445,6 +454,7 @@ class AppSettings {
     if (language != null) 'language': language,
     if (dailyReminder != null) 'dailyReminder': dailyReminder,
     if (challengeSeen) 'challengeSeen': true,
+    if (calmMode) 'calmMode': true,
   };
 
   factory AppSettings.fromJson(Map<String, Object?> json) => AppSettings(
@@ -455,6 +465,7 @@ class AppSettings {
     language: json['language'] as String?,
     dailyReminder: json['dailyReminder'] as bool?,
     challengeSeen: json['challengeSeen'] as bool? ?? false,
+    calmMode: json['calmMode'] as bool? ?? false,
   );
 }
 

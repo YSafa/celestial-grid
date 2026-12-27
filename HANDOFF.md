@@ -39,19 +39,19 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **2.1.2 (28) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`), Play'e yüklenmedi, etiket yok. Telefonda
-  (USB) tamam: açılış, bulut kaydı geri gelmesi, hızlı sıralama, Paylaş düğmesi. DENENMEDİ: paylaşılan GÖRSEL (Sıralama → Bugün
-  sekmesindeki paylaş simgesiyle de denenir), geçiş reklamı (kullanıcının hesabı reklamsız). İçinde: güncelleme penceresi, günlük sonucunu paylaşma, Google yorum penceresi, son
-  görülen sıralamayı hemen gösterme + paralel istekler, "Sonraki"ye hızlı basınca kaçan reklam düzeltmesi
-  1. Paylaş görselini telefonda dene. Yayından sonra USB sürümü kaldırılıp Play'den kurulmalı
-     (imza farklı; Google Play'e bağlı, ilerleme geri gelir)
-  2. Mağaza metni + test listesi incelemesi bitince AAB'yi yükle (önce yüklenirse o inceleme baştan başlar)
-  - Güncelleme penceresi ilk kez 2.1.2'den SONRAKİ sürümde görülür; yorum penceresini Google her zaman göstermez
-  - `in_app_review` eski Kotlin eklentisi kullanıyor: derleme uyarısı, şimdilik zararsız, Flutter yükseltince bak
-- **2.1.3 (öneri):** sakin mod (kullanıcı beğendi; ayrı sekme değil Ayarlar'da aç/kapat: süre/hamle gizli, rekor yazılmaz;
-  bölüm, toz, sıralama, ipucu hakları, reklam aynı; sınırsız ipucu YOK, günlük etkilenmez) + normal bölümde "meydan oku"
-  paylaşımı (aynı `ShareCard`; karşı taraf o bölüme gelmemiş olabilir, çözülmeli)
-- **2.2.0 (öneri):** aylık takvim + geçmiş günlükler tek ekranda (güne dokun → oyna; seri/sıralama/ödül yok) + aylık rozet
+- **Yayın planı (kullanıcı kararı 27.12):** 2.1.2, 2.1.3 ve 2.2.0 Play'e ayrı ayrı gitmez, hepsi bitince TEK yayın; sürüm no,
+  changelog ve etiket yine her adımda ilerler. Yayından önce telefonda dene, mağaza metni incelemesi bitmiş olsun.
+  Güncelleme penceresi ancak ondan sonraki sürümde görülür
+- 2.1.2 (28) bitti, etiketli. Telefonda (USB) tamam: açılış, bulut kaydı, hızlı sıralama, paylaşılan görsel. Denenmedi:
+  geçiş reklamı (kullanıcının hesabı reklamsız), yorum penceresi. `in_app_review` eski Kotlin eklentisi: derleme uyarısı
+- 2.1.3 (29) bitti, etiketli: sakin mod. Telefonda denenmedi, APK derlenmedi
+- **2.2.0 planı (onay bekliyor):**
+  1. Meydan oku: bölüm kazanınca küçük paylaş simgesi → görsel + bağlantı (bölüm no, süre). Arkadaş o bölüme gelmemiş olsa da
+     "misafir" oynar: aynı no aynı bulmaca; toz/rekor/ilerleme yok, sonunda süreler karşılaştırılır. Bağlantı oyunu açar
+     (App Links, `ysafa.github.io`, Play imzasının SHA-256'sı gerekir), oyun yoksa Play sayfası. GBox için elle no girme
+  2. Takvim + geçmiş günlükler tek ekranda: güne dokun → oyna; seri/sıralama/ödül yok. Ayın hepsi → rozet
+- **Fikir (sadece fikir, UYGULAMA):** takımyıldız yolculuğu (Maze, Infinity Games'ten ilham): her bölüm bir yıldız yakar, 10
+  bölüm bir takımyıldız (mevcut 10 bölüm ödülüyle aynı an), geçişte yıldız yerine uçar, tamamlanınca tek cümlelik hikaye
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

@@ -469,6 +469,13 @@ class AppLocalizationsMk extends AppLocalizations {
   String get vibration => 'Вибрација';
 
   @override
+  String get calmMode => 'Мирен режим';
+
+  @override
+  String get calmModeNote =>
+      'Ги крие времето и потезите во нивоата и не чува рекорди.';
+
+  @override
   String get language => 'Јазик';
 
   @override

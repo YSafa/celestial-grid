@@ -469,6 +469,13 @@ class AppLocalizationsUz extends AppLocalizations {
   String get vibration => 'Tebranish';
 
   @override
+  String get calmMode => 'Sokin rejim';
+
+  @override
+  String get calmModeNote =>
+      'Bosqichlarda vaqt va yurishlarni yashiradi, rekord saqlamaydi.';
+
+  @override
   String get language => 'Til';
 
   @override

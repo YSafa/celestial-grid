@@ -88,6 +88,8 @@
   "sfxVolume": "Soinu-efektuak",
   "darkTheme": "Gai iluna",
   "vibration": "Bibrazioa",
+  "calmMode": "Modu lasaia",
+  "calmModeNote": "Denbora eta mugimenduak ezkutatzen ditu mailetan, eta ez du errekorrik gordetzen.",
   "language": "Hizkuntza",
   "languageSoon": "Laster",
   "backToMenu": "Itzuli menu nagusira",

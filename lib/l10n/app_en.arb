@@ -101,6 +101,8 @@
   "sfxVolume": "Sound effects",
   "darkTheme": "Dark theme",
   "vibration": "Vibration",
+  "calmMode": "Calm mode",
+  "calmModeNote": "Hides time and moves in levels and keeps no records.",
   "language": "Language",
   "languageSoon": "Coming soon",
   "backToMenu": "Back to main menu",

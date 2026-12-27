@@ -88,6 +88,8 @@
   "sfxVolume": "جلوه‌های صوتی",
   "darkTheme": "پوستهٔ تیره",
   "vibration": "لرزش",
+  "calmMode": "حالت آرام",
+  "calmModeNote": "زمان و حرکت‌ها را در مرحله‌ها پنهان می‌کند و رکوردی ثبت نمی‌کند.",
   "language": "زبان",
   "languageSoon": "به‌زودی",
   "backToMenu": "بازگشت به منوی اصلی",

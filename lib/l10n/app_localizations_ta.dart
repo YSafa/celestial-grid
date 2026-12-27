@@ -469,6 +469,13 @@ class AppLocalizationsTa extends AppLocalizations {
   String get vibration => 'அதிர்வு';
 
   @override
+  String get calmMode => 'அமைதி முறை';
+
+  @override
+  String get calmModeNote =>
+      'நிலைகளில் நேரத்தையும் நகர்வுகளையும் மறைக்கும், சாதனைகளைப் பதியாது.';
+
+  @override
   String get language => 'மொழி';
 
   @override

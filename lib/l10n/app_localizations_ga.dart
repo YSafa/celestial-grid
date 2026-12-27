@@ -469,6 +469,13 @@ class AppLocalizationsGa extends AppLocalizations {
   String get vibration => 'Crith';
 
   @override
+  String get calmMode => 'Mód ciúin';
+
+  @override
+  String get calmModeNote =>
+      'Folaíonn sé am agus beartanna sna leibhéil agus ní choinníonn sé curiarrachtaí.';
+
+  @override
   String get language => 'Teanga';
 
   @override

@@ -469,6 +469,13 @@ class AppLocalizationsHi extends AppLocalizations {
   String get vibration => 'कंपन';
 
   @override
+  String get calmMode => 'शांत मोड';
+
+  @override
+  String get calmModeNote =>
+      'लेवल में समय और चालें छिपाता है और कोई रिकॉर्ड नहीं रखता।';
+
+  @override
   String get language => 'भाषा';
 
   @override

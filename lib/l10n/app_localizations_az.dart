@@ -469,6 +469,13 @@ class AppLocalizationsAz extends AppLocalizations {
   String get vibration => 'Vibrasiya';
 
   @override
+  String get calmMode => 'Sakit rejim';
+
+  @override
+  String get calmModeNote =>
+      'Mərhələlərdə vaxt və gedişlər gizlədilir, rekord saxlanmır.';
+
+  @override
   String get language => 'Dil';
 
   @override

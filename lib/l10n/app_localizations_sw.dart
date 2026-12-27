@@ -469,6 +469,13 @@ class AppLocalizationsSw extends AppLocalizations {
   String get vibration => 'Mtetemo';
 
   @override
+  String get calmMode => 'Hali tulivu';
+
+  @override
+  String get calmModeNote =>
+      'Huficha muda na hatua katika viwango na haihifadhi rekodi.';
+
+  @override
   String get language => 'Lugha';
 
   @override

@@ -124,6 +124,8 @@
   "sfxVolume": "Efekt sesi",
   "darkTheme": "Karanlık tema",
   "vibration": "Titreşim",
+  "calmMode": "Sakin mod",
+  "calmModeNote": "Bölümlerde süre ve hamle gizlenir, rekor tutulmaz.",
   "language": "Dil",
   "languageSoon": "Yakında",
   "backToMenu": "Ana menüye dön",

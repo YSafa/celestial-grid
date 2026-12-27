@@ -15,23 +15,28 @@ class ProgressController extends Notifier<Progress> {
   Progress build() => ref.read(storageProvider).loadProgress();
 
   /// Records that [level] was solved in [time] with [moves] moves using
-  /// [hints] hints, and unlocks the following level.
+  /// [hints] hints, and unlocks the following level. Without [records]
+  /// (calm mode) the solve counts, but sets no best time or fewest moves.
   void levelCompleted(
     int level, {
     Duration time = Duration.zero,
     int hints = 0,
     int? moves,
+    bool records = true,
   }) {
     final p = state;
     final best = p.bestTime;
+    final fastest = records && (best == null || time < best);
     final record =
-        moves != null && (p.fewestMoves == null || moves < p.fewestMoves!);
+        records &&
+        moves != null &&
+        (p.fewestMoves == null || moves < p.fewestMoves!);
     state = Progress(
       currentLevel: level >= p.currentLevel ? level + 1 : p.currentLevel,
       solvedCount: p.solvedCount + 1,
       totalTime: p.totalTime + time,
-      bestTime: best == null || time < best ? time : best,
-      bestTimeLevel: best == null || time < best ? level : p.bestTimeLevel,
+      bestTime: fastest ? time : best,
+      bestTimeLevel: fastest ? level : p.bestTimeLevel,
       hintsUsed: p.hintsUsed + hints,
       solvedWithoutHints: p.solvedWithoutHints + (hints == 0 ? 1 : 0),
       fewestMoves: record ? moves : p.fewestMoves,

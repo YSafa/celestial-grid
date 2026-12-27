@@ -469,6 +469,13 @@ class AppLocalizationsCa extends AppLocalizations {
   String get vibration => 'Vibració';
 
   @override
+  String get calmMode => 'Mode tranquil';
+
+  @override
+  String get calmModeNote =>
+      'Amaga el temps i els moviments als nivells i no desa rècords.';
+
+  @override
   String get language => 'Llengua';
 
   @override

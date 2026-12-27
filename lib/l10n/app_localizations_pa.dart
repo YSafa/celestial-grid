@@ -469,6 +469,13 @@ class AppLocalizationsPa extends AppLocalizations {
   String get vibration => 'ਕੰਬਣੀ';
 
   @override
+  String get calmMode => 'ਸ਼ਾਂਤ ਮੋਡ';
+
+  @override
+  String get calmModeNote =>
+      'ਪੱਧਰਾਂ ਵਿੱਚ ਸਮਾਂ ਅਤੇ ਚਾਲਾਂ ਲੁਕਾਉਂਦਾ ਹੈ ਅਤੇ ਕੋਈ ਰਿਕਾਰਡ ਨਹੀਂ ਰੱਖਦਾ।';
+
+  @override
   String get language => 'ਭਾਸ਼ਾ';
 
   @override

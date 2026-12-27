@@ -88,6 +88,8 @@
   "sfxVolume": "効果音",
   "darkTheme": "ダークテーマ",
   "vibration": "バイブレーション",
+  "calmMode": "のんびりモード",
+  "calmModeNote": "レベルのタイムと手数を隠し、記録を残しません。",
   "language": "言語",
   "languageSoon": "近日公開",
   "backToMenu": "メインメニューに戻る",

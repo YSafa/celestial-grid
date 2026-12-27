@@ -88,6 +88,8 @@
   "sfxVolume": "Skaņas efekti",
   "darkTheme": "Tumšā tēma",
   "vibration": "Vibrācija",
+  "calmMode": "Mierīgais režīms",
+  "calmModeNote": "Līmeņos paslēpj laiku un gājienus un nesaglabā rekordus.",
   "language": "Valoda",
   "languageSoon": "Drīzumā",
   "backToMenu": "Atpakaļ uz galveno izvēlni",

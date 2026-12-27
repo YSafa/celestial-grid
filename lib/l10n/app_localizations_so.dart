@@ -470,6 +470,13 @@ class AppLocalizationsSo extends AppLocalizations {
   String get vibration => 'Gariir';
 
   @override
+  String get calmMode => 'Habka deggan';
+
+  @override
+  String get calmModeNote =>
+      'Waxay qarisaa waqtiga iyo tallaabooyinka heerarka, mana kaydiso rikoodhyo.';
+
+  @override
   String get language => 'Luqad';
 
   @override

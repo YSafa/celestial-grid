@@ -795,6 +795,18 @@ abstract class AppLocalizations {
   /// **'Titreşim'**
   String get vibration;
 
+  /// No description provided for @calmMode.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sakin mod'**
+  String get calmMode;
+
+  /// No description provided for @calmModeNote.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bölümlerde süre ve hamle gizlenir, rekor tutulmaz.'**
+  String get calmModeNote;
+
   /// No description provided for @language.
   ///
   /// In tr, this message translates to:

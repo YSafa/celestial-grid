@@ -6,6 +6,13 @@ Player-facing changes of Celestial Grid, newest first. Versions follow
 `+` in `pubspec.yaml` goes up by one for every APK/AAB that leaves the
 computer. Work that is not in a shared build yet goes under *Unreleased*.
 
+## 2.1.3 — 2026-12-27
+
+### Added
+- Calm mode in the settings: levels show no time and moves, neither while
+  playing nor after the win, and set no records. Levels, star dust, helpers
+  and the leaderboards go on as usual; the daily puzzle is not affected.
+
 ## 2.1.2 — 2026-12-27
 
 ### Added

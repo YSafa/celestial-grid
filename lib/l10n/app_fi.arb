@@ -88,6 +88,8 @@
   "sfxVolume": "Ääniefektit",
   "darkTheme": "Tumma teema",
   "vibration": "Värinä",
+  "calmMode": "Rauhallinen tila",
+  "calmModeNote": "Piilottaa ajan ja siirrot tasoissa eikä tallenna ennätyksiä.",
   "language": "Kieli",
   "languageSoon": "Tulossa",
   "backToMenu": "Takaisin päävalikkoon",

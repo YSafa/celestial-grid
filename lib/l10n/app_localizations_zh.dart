@@ -464,6 +464,12 @@ class AppLocalizationsZh extends AppLocalizations {
   String get vibration => '振动';
 
   @override
+  String get calmMode => '休闲模式';
+
+  @override
+  String get calmModeNote => '隐藏关卡中的时间和步数，不保存纪录。';
+
+  @override
   String get language => '语言';
 
   @override
@@ -1582,6 +1588,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get vibration => '震動';
+
+  @override
+  String get calmMode => '休閒模式';
+
+  @override
+  String get calmModeNote => '隱藏關卡中的時間和步數，不保存紀錄。';
 
   @override
   String get language => '語言';

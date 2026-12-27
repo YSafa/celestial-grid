@@ -469,6 +469,13 @@ class AppLocalizationsNe extends AppLocalizations {
   String get vibration => 'कम्पन';
 
   @override
+  String get calmMode => 'शान्त मोड';
+
+  @override
+  String get calmModeNote =>
+      'तहहरूमा समय र चालहरू लुकाउँछ र कीर्तिमान राख्दैन।';
+
+  @override
   String get language => 'भाषा';
 
   @override

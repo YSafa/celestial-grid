@@ -469,6 +469,13 @@ class AppLocalizationsSv extends AppLocalizations {
   String get vibration => 'Vibration';
 
   @override
+  String get calmMode => 'Lugnt läge';
+
+  @override
+  String get calmModeNote =>
+      'Döljer tid och drag i nivåerna och sparar inga rekord.';
+
+  @override
   String get language => 'Språk';
 
   @override

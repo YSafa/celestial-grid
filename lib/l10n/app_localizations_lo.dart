@@ -468,6 +468,13 @@ class AppLocalizationsLo extends AppLocalizations {
   String get vibration => 'ການສັ່ນ';
 
   @override
+  String get calmMode => 'ໂໝດສະຫງົບ';
+
+  @override
+  String get calmModeNote =>
+      'ເຊື່ອງເວລາ ແລະ ຈຳນວນການຍ້າຍໃນດ່ານ ແລະ ບໍ່ບັນທຶກສະຖິຕິ.';
+
+  @override
   String get language => 'ພາສາ';
 
   @override

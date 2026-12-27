@@ -88,6 +88,8 @@
   "sfxVolume": "Effets sonores",
   "darkTheme": "Thème sombre",
   "vibration": "Vibration",
+  "calmMode": "Mode calme",
+  "calmModeNote": "Masque le temps et les coups dans les niveaux, sans enregistrer de records.",
   "language": "Langue",
   "languageSoon": "Bientôt",
   "backToMenu": "Retour au menu principal",

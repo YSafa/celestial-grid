@@ -469,6 +469,13 @@ class AppLocalizationsBn extends AppLocalizations {
   String get vibration => 'কম্পন';
 
   @override
+  String get calmMode => 'শান্ত মোড';
+
+  @override
+  String get calmModeNote =>
+      'লেভেলে সময় ও চাল লুকিয়ে রাখে, কোনো রেকর্ড রাখে না।';
+
+  @override
   String get language => 'ভাষা';
 
   @override

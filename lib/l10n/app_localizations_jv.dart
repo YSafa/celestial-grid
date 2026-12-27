@@ -469,6 +469,13 @@ class AppLocalizationsJv extends AppLocalizations {
   String get vibration => 'Geter';
 
   @override
+  String get calmMode => 'Mode tentrem';
+
+  @override
+  String get calmModeNote =>
+      'Ndhelikake wektu lan langkah ing level lan ora nyimpen rekor.';
+
+  @override
   String get language => 'Basa';
 
   @override

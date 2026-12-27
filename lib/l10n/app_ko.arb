@@ -88,6 +88,8 @@
   "sfxVolume": "효과음",
   "darkTheme": "다크 테마",
   "vibration": "진동",
+  "calmMode": "차분한 모드",
+  "calmModeNote": "레벨에서 시간과 이동 횟수를 숨기고 기록을 남기지 않습니다.",
   "language": "언어",
   "languageSoon": "출시 예정",
   "backToMenu": "메인 메뉴로",

@@ -24,6 +24,9 @@ class SettingsController extends Notifier<AppSettings> {
   /// Turns vibration on or off.
   void setVibration(bool on) => _save(state.copyWith(vibration: on));
 
+  /// Turns calm mode (no time, moves and records in levels) on or off.
+  void setCalmMode(bool on) => _save(state.copyWith(calmMode: on));
+
   /// Picks the game's language by code, or `null` for the phone's language.
   void setLanguage(String? code) => _save(state.withLanguage(code));
 

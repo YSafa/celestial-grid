@@ -467,6 +467,12 @@ class AppLocalizationsTh extends AppLocalizations {
   String get vibration => 'การสั่น';
 
   @override
+  String get calmMode => 'โหมดสงบ';
+
+  @override
+  String get calmModeNote => 'ซ่อนเวลาและจำนวนการเดินในด่าน และไม่บันทึกสถิติ';
+
+  @override
   String get language => 'ภาษา';
 
   @override

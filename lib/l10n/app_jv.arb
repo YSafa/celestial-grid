@@ -88,6 +88,8 @@
   "sfxVolume": "Efek swara",
   "darkTheme": "Tema peteng",
   "vibration": "Geter",
+  "calmMode": "Mode tentrem",
+  "calmModeNote": "Ndhelikake wektu lan langkah ing level lan ora nyimpen rekor.",
   "language": "Basa",
   "languageSoon": "Enggal teka",
   "backToMenu": "Bali menyang menu utama",

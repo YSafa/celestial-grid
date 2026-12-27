@@ -469,6 +469,13 @@ class AppLocalizationsRu extends AppLocalizations {
   String get vibration => 'Вибрация';
 
   @override
+  String get calmMode => 'Спокойный режим';
+
+  @override
+  String get calmModeNote =>
+      'Скрывает время и ходы на уровнях и не сохраняет рекорды.';
+
+  @override
   String get language => 'Язык';
 
   @override

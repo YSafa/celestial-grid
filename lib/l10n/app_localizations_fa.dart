@@ -469,6 +469,13 @@ class AppLocalizationsFa extends AppLocalizations {
   String get vibration => 'لرزش';
 
   @override
+  String get calmMode => 'حالت آرام';
+
+  @override
+  String get calmModeNote =>
+      'زمان و حرکت‌ها را در مرحله‌ها پنهان می‌کند و رکوردی ثبت نمی‌کند.';
+
+  @override
   String get language => 'زبان';
 
   @override

@@ -469,6 +469,13 @@ class AppLocalizationsDa extends AppLocalizations {
   String get vibration => 'Vibration';
 
   @override
+  String get calmMode => 'Rolig tilstand';
+
+  @override
+  String get calmModeNote =>
+      'Skjuler tid og træk i banerne og gemmer ingen rekorder.';
+
+  @override
   String get language => 'Sprog';
 
   @override

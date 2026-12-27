@@ -88,6 +88,8 @@
   "sfxVolume": "Ovoz effektlari",
   "darkTheme": "Qorong'i mavzu",
   "vibration": "Tebranish",
+  "calmMode": "Sokin rejim",
+  "calmModeNote": "Bosqichlarda vaqt va yurishlarni yashiradi, rekord saqlamaydi.",
   "language": "Til",
   "languageSoon": "Tez orada",
   "backToMenu": "Bosh menyuga qaytish",

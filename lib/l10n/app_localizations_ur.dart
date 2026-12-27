@@ -469,6 +469,13 @@ class AppLocalizationsUr extends AppLocalizations {
   String get vibration => 'وائبریشن';
 
   @override
+  String get calmMode => 'پرسکون موڈ';
+
+  @override
+  String get calmModeNote =>
+      'لیولز میں وقت اور چالیں چھپاتا ہے اور کوئی ریکارڈ نہیں رکھتا۔';
+
+  @override
   String get language => 'زبان';
 
   @override

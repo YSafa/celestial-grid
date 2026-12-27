@@ -88,6 +88,8 @@
   "sfxVolume": "ધ્વનિ અસરો",
   "darkTheme": "ડાર્ક થીમ",
   "vibration": "કંપન",
+  "calmMode": "શાંત મોડ",
+  "calmModeNote": "લેવલમાં સમય અને ચાલ છુપાવે છે અને રેકોર્ડ રાખતું નથી.",
   "language": "ભાષા",
   "languageSoon": "ટૂંક સમયમાં",
   "backToMenu": "મુખ્ય મેનુ પર પાછા",

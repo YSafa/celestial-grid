@@ -88,6 +88,8 @@
   "sfxVolume": "ສຽງເອັບເຟັກ",
   "darkTheme": "ທີມມືດ",
   "vibration": "ການສັ່ນ",
+  "calmMode": "ໂໝດສະຫງົບ",
+  "calmModeNote": "ເຊື່ອງເວລາ ແລະ ຈຳນວນການຍ້າຍໃນດ່ານ ແລະ ບໍ່ບັນທຶກສະຖິຕິ.",
   "language": "ພາສາ",
   "languageSoon": "ໄວໆນີ້",
   "backToMenu": "ກັບໄປເມນູຫຼັກ",

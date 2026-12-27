@@ -88,6 +88,8 @@
   "sfxVolume": "የድምፅ ውጤቶች",
   "darkTheme": "ጨለማ ገጽታ",
   "vibration": "ንዝረት",
+  "calmMode": "የእርጋታ ሁነታ",
+  "calmModeNote": "በደረጃዎች ውስጥ ጊዜንና እንቅስቃሴዎችን ይደብቃል፤ ሪከርድ አይይዝም።",
   "language": "ቋንቋ",
   "languageSoon": "በቅርቡ",
   "backToMenu": "ወደ ዋና ምናሌ ተመለስ",

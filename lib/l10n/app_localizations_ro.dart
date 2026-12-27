@@ -469,6 +469,13 @@ class AppLocalizationsRo extends AppLocalizations {
   String get vibration => 'Vibrații';
 
   @override
+  String get calmMode => 'Mod liniștit';
+
+  @override
+  String get calmModeNote =>
+      'Ascunde timpul și mutările în niveluri și nu păstrează recorduri.';
+
+  @override
   String get language => 'Limbă';
 
   @override

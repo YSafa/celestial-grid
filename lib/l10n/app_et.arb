@@ -88,6 +88,8 @@
   "sfxVolume": "Heliefektid",
   "darkTheme": "Tume teema",
   "vibration": "Vibreerimine",
+  "calmMode": "Rahulik režiim",
+  "calmModeNote": "Peidab tasemetel aja ja käigud ega salvesta rekordeid.",
   "language": "Keel",
   "languageSoon": "Tulekul",
   "backToMenu": "Tagasi peamenüüsse",

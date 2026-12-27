@@ -469,6 +469,13 @@ class AppLocalizationsMt extends AppLocalizations {
   String get vibration => 'Vibrazzjoni';
 
   @override
+  String get calmMode => 'Modalità kalma';
+
+  @override
+  String get calmModeNote =>
+      'Taħbi l-ħin u l-mossi fil-livelli u ma żżommx rekords.';
+
+  @override
   String get language => 'Lingwa';
 
   @override

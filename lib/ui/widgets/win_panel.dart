@@ -22,6 +22,7 @@ class WinPanel extends StatefulWidget {
     this.newTimeRecord = false,
     this.newMoveRecord = false,
     this.reward = Reward.none,
+    this.showStats = true,
   });
 
   final Duration time;
@@ -30,6 +31,9 @@ class WinPanel extends StatefulWidget {
 
   /// Dust and tokens the solve earned (nothing for replays).
   final Reward reward;
+
+  /// Whether the time / moves / hints rows are shown (not in calm mode).
+  final bool showStats;
 
   /// The time beats an earlier solve of this level.
   final bool newTimeRecord;
@@ -70,30 +74,32 @@ class _WinPanelState extends State<WinPanel> with TickerProviderStateMixin {
   Widget build(BuildContext context) {
     final c = context.colors;
     final rows = [
-      (
-        Icons.timer_outlined,
-        context.s.time,
-        formatDuration(widget.time),
-        c.cyan,
-        widget.newTimeRecord,
-        'time-record',
-      ),
-      (
-        Icons.tag,
-        context.s.moves,
-        '${widget.moves}',
-        c.purple,
-        widget.newMoveRecord,
-        'move-record',
-      ),
-      (
-        Icons.lightbulb_outline,
-        context.s.hints,
-        '${widget.hints}',
-        c.amber,
-        false,
-        'hint-record',
-      ),
+      if (widget.showStats) ...[
+        (
+          Icons.timer_outlined,
+          context.s.time,
+          formatDuration(widget.time),
+          c.cyan,
+          widget.newTimeRecord,
+          'time-record',
+        ),
+        (
+          Icons.tag,
+          context.s.moves,
+          '${widget.moves}',
+          c.purple,
+          widget.newMoveRecord,
+          'move-record',
+        ),
+        (
+          Icons.lightbulb_outline,
+          context.s.hints,
+          '${widget.hints}',
+          c.amber,
+          false,
+          'hint-record',
+        ),
+      ],
     ];
     return AnimatedBuilder(
       animation: _enter,

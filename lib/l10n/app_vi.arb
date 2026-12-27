@@ -88,6 +88,8 @@
   "sfxVolume": "Hiệu ứng âm thanh",
   "darkTheme": "Giao diện tối",
   "vibration": "Rung",
+  "calmMode": "Chế độ thư giãn",
+  "calmModeNote": "Ẩn thời gian và số nước đi trong màn chơi, không lưu kỷ lục.",
   "language": "Ngôn ngữ",
   "languageSoon": "Sắp có",
   "backToMenu": "Về menu chính",

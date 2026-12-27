@@ -88,6 +88,8 @@
   "sfxVolume": "音效",
   "darkTheme": "深色主題",
   "vibration": "震動",
+  "calmMode": "休閒模式",
+  "calmModeNote": "隱藏關卡中的時間和步數，不保存紀錄。",
   "language": "語言",
   "languageSoon": "即將推出",
   "backToMenu": "返回主選單",

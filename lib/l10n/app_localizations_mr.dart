@@ -468,6 +468,13 @@ class AppLocalizationsMr extends AppLocalizations {
   String get vibration => 'कंपन';
 
   @override
+  String get calmMode => 'शांत मोड';
+
+  @override
+  String get calmModeNote =>
+      'स्तरांमध्ये वेळ आणि चाली लपवतो आणि विक्रम ठेवत नाही.';
+
+  @override
   String get language => 'भाषा';
 
   @override

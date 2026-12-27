@@ -469,6 +469,13 @@ class AppLocalizationsKn extends AppLocalizations {
   String get vibration => 'ಕಂಪನ';
 
   @override
+  String get calmMode => 'ಶಾಂತ ಮೋಡ್';
+
+  @override
+  String get calmModeNote =>
+      'ಹಂತಗಳಲ್ಲಿ ಸಮಯ ಮತ್ತು ನಡೆಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ, ದಾಖಲೆ ಇಡುವುದಿಲ್ಲ.';
+
+  @override
   String get language => 'ಭಾಷೆ';
 
   @override

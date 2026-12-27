@@ -469,6 +469,13 @@ class AppLocalizationsMl extends AppLocalizations {
   String get vibration => 'വൈബ്രേഷൻ';
 
   @override
+  String get calmMode => 'ശാന്ത മോഡ്';
+
+  @override
+  String get calmModeNote =>
+      'ലെവലുകളിൽ സമയവും നീക്കങ്ങളും മറയ്ക്കുന്നു, റെക്കോർഡ് സൂക്ഷിക്കില്ല.';
+
+  @override
   String get language => 'ഭാഷ';
 
   @override

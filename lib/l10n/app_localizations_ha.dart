@@ -469,6 +469,13 @@ class AppLocalizationsHa extends AppLocalizations {
   String get vibration => 'Girgiza';
 
   @override
+  String get calmMode => 'Yanayin natsuwa';
+
+  @override
+  String get calmModeNote =>
+      'Yana ɓoye lokaci da motsi a matakai kuma ba ya adana bajinta.';
+
+  @override
   String get language => 'Harshe';
 
   @override

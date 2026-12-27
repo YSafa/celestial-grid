@@ -470,6 +470,12 @@ class AppLocalizationsCs extends AppLocalizations {
   String get vibration => 'Vibrace';
 
   @override
+  String get calmMode => 'Klidný režim';
+
+  @override
+  String get calmModeNote => 'V úrovních skryje čas a tahy a neukládá rekordy.';
+
+  @override
   String get language => 'Jazyk';
 
   @override
