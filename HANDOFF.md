@@ -2,7 +2,7 @@
 _Son güncelleme: 2026-12-26_
 
 ## Şu anki hedef
-2.1.1 (24) yayında (26.12.2026, tam dağıtım).
+2.1.1 (24) yayında; 2.3.0 (32) incelemede (27.12.2026).
 
 ## Son oturumda yapılanlar
 - 26.12: AdMob ONAYLANDI ("Hazır"), telefonda ödüllü reklam açıldı (test cihazı: "Test Ad"). Gizlilik/hesap silme adresleri AdMob'da
@@ -37,9 +37,7 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **Yayın planı (kullanıcı kararı 27.12):** 2.1.2, 2.1.3, 2.2.0 ve 2.3.0 Play'e ayrı ayrı gitmez, hepsi bitince TEK yayın; sürüm no,
-  changelog ve etiket yine her adımda ilerler. Yayından önce telefonda dene, mağaza metni incelemesi bitmiş olsun.
-  Güncelleme penceresi ancak ondan sonraki sürümde görülür
+- Güncelleme penceresi ancak 2.3.0'dan SONRAKİ sürümde görülür; yorum penceresi 3 gün + 15 çözüm bekler
 - 2.1.2 (28) bitti, etiketli. Telefonda (USB) tamam: açılış, bulut kaydı, hızlı sıralama, paylaşılan görsel. Denenmedi:
   geçiş reklamı (kullanıcının hesabı reklamsız), yorum penceresi. `in_app_review` eski Kotlin eklentisi: derleme uyarısı
 - 2.1.3 (29) bitti, etiketli: sakin mod. Telefonda denenmedi, APK derlenmedi
@@ -48,8 +46,10 @@ _Son güncelleme: 2026-12-26_
   get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
 - 2.3.0 (32) yazıldı: takımyıldız yolculuğu. Telefonda (USB, 27.12) tamam: açılış, düello + bağlantı, takvim, gökyüzü, sakin mod.
   Kullanıcı isteğiyle yıldız uçuşu yavaşladı (1,8 sn) ve istatistiğe sakin mod sayısı eklendi: hızını onaylasın
-- **SIRADAKİ: tek yayın.** `v2.2.0` ve `v2.3.0` etiketle, `dist/CelestialGrid-2.3.0.aab` yüklenir (kullanıcı yükler),
-  sürüm notu `CHANGELOG` 2.1.2-2.3.0. İyi olur: yeni ekranlarla mağaza görselleri
+- **2.3.0 (32) 27.12'de üretim incelemesine gönderildi** (tam dağıtım; 2.1.2-2.2.0 içinde, etiketler `v2.1.2`-`v2.3.0` atıldı).
+  İnceleme bitmeden Play Console'da başka değişiklik gönderme (baştan başlar). Yayına girince: kullanıcı USB sürümünü
+  kaldırıp Play'den kursun (Google Play'e bağlı), bağlantı Play imzasıyla da `verified` mı bak
+- Sonra (öneri): mağaza açıklaması + ekran görüntülerine takvim, gökyüzü, düello (`docs/screenshots/`)
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 
