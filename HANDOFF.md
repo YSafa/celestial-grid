@@ -49,9 +49,9 @@ _Son güncelleme: 2026-12-26_
 - **2.3.0 (32) 27.12'de üretim incelemesine gönderildi** (tam dağıtım; 2.1.2-2.2.0 içinde, etiketler `v2.1.2`-`v2.3.0` atıldı).
   İnceleme bitmeden Play Console'da başka değişiklik gönderme (baştan başlar). Yayına girince: kullanıcı USB sürümünü
   kaldırıp Play'den kursun (Google Play'e bağlı), bağlantı Play imzasıyla da `verified` mı bak
-- 2.3.0 yayına girince mağaza sayfası (kullanıcı onayladı): yeni açıklama `store/listing-*.md`'de hazır (EN + TR), görseller
-  `dist/magaza-en` ve `dist/magaza-tr` (8'er, numara sırasıyla; kullanıcı yükler). Eski 7 görsel silinir. Yapay zeka beyanı:
-  "etiketleme" (kullanıcı kararı). Sonra incelemeye gönder
+- 2.3.0 yayına girince mağaza sayfası (kullanıcı onayladı): yeni açıklama ve 8'er görsel (EN + TR) Play Console'da
+  TASLAK kayıtlı. Yayına girince: varsayılan mağaza girişi → İleri → "Öğeleri etiketleme" (kullanıcı kararı) → Kaydet →
+  Yayın özeti'nden gönder
 - Dahili testteki "BEN" listesinin işareti 27.12'de kaldırıldı: hiçbir test kanalında test kullanıcısı yok
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
@@ -74,7 +74,8 @@ _Son güncelleme: 2026-12-26_
 - `run_in_terminal`: `$env:`, pipe, ASCII dışı karakter kabul etmez. Sandbox'ta ağ yok (git push çalışıyor)
 - Bash'te `node -e` içinde ters tırnak çalışır → heredoc'la betik dosyası. `python` yok, `py` var
 - Dosyalar CRLF: sed/JS ile çok satırlı değiştirme tutmayabilir → Edit aracı
-- Play Console: yazmak metni ikiler → `form_input`; dosya yükleme panelden yapılamaz → kullanıcı yükler;
+- Play Console: yazmak metni ikiler → `form_input`; 10 MB'a kadar dosya (görsel) `file_upload` ile
+  yüklenir (öğe kitaplığını aç → `type="file"` ara), AAB büyük → kullanıcı yükler;
   sayfa tıklamada panoya yazabiliyor (kullanıcıyı uyar). `.../main-store-listing` adresi yok → `store-listings/default/edit`
 - Ekran görüntüsünde kazanma panelindeki buton tembel listede çizilmez → menüden ilerle
 - `dart format lib test` ilgisiz dosyaları biçimler → sadece değişen dosyalar
