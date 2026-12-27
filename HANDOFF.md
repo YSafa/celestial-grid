@@ -39,22 +39,14 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **2.1.2 planı** (yazıldı, başlamak için onay bekliyor; acelesi yok):
-  1. Güncelleme penceresi: Play'de yeni sürüm varsa ana menüde "Güncelle / Sonra". İsteğe bağlı (in-app update, flexible):
-     arkada iner, oyun arka plandayken kurulur. Bölümde çıkmaz, "Sonra" diyene 3 gün sorulmaz. FCM yok
-  2. Sonucu paylaş: günlük kazanma ekranında düğme, telefonun paylaşım penceresi. Metin: tarih, süre, hamle, yardımcısız,
-     seri, Play linki. Tahta/çözüm yok (yıldız-ay ızgarası cevabın kendisi). Emojiler kodda, çeviride değil
-  3. Yorum penceresi: Google'ın kendisi (in-app review). En az 15 çözüm + ilk açılıştan 3 gün sonra, günlük kazanınca ya da
-     rekorda; reklam veya bildirim sorusuyla aynı anda değil, bir sürümde en fazla bir deneme. Önce "beğendin mi" sorulmaz
-  4. Sıralama açılışta yavaş (kullanıcı bildirdi, onay bekliyor): istekler sırayla gidiyor (günlük 4, bölüm 2; PC'de ~300 ms,
-     paralel ~80 ms), açılışta buna ilk bağlantı + oturum + App Check (Play Integrity) ekleniyor (telefonda ölçülmedi, asıl
-     payın bu olduğu tahmin). Çözüm: son görülen tabloyu hemen göster, arkada yenile; istekleri paralel yap
-  5. Reklam sıklığı aynı kalır (`AdRules`): yeni pencerelerde/günlükte reklam yok. YAPILDI (Unreleased): "Sonraki"ye hızlı
-     basınca yetişmeyen reklam sayacı sıfırlamıyor, sonraki kazanmada çıkıyor (telefonda denenmedi)
-  - Ortak: Play yoksa (GBox, Windows, USB kurulum) üçü de sessizce atlar; yeni kayıt anahtarı `allowList`'e; servisler
-    sahte sürümlü (test/Windows); metinler TR+EN, sonra 84 dil; R8 sonrası telefonda dene
-  - Bilinen sınır: güncelleme penceresi ilk kez 2.1.2'den SONRAKİ sürümde görünür; yorum penceresini Google her
-    seferinde göstermez, denemek için Play'den (iç test) kurulum gerekir
+- **2.1.2 (25) yazıldı ve derlendi** (`dist/CelestialGrid-2.1.2.aab` + `.apk`; 642 test geçti), TELEFONDA DENENMEDİ,
+  Play'e yüklenmedi, etiket yok. İçinde: güncelleme penceresi, günlük sonucunu paylaşma, Google yorum penceresi, son
+  görülen sıralamayı hemen gösterme + paralel istekler, "Sonraki"ye hızlı basınca kaçan reklam düzeltmesi
+  1. Telefonda dene (R8 + yeni Play paketleri): açılış, günlük → Paylaş, sıralama hızı, reklam. APK için Play sürümü
+     önce kaldırılmalı (imza farklı; kullanıcı Google Play'e bağlı, ilerleme geri gelir)
+  2. Mağaza metni + test listesi incelemesi bitince AAB'yi yükle (önce yüklenirse o inceleme baştan başlar)
+  - Güncelleme penceresi ilk kez 2.1.2'den SONRAKİ sürümde görülür; yorum penceresini Google her zaman göstermez
+  - `in_app_review` eski Kotlin eklentisi kullanıyor: derleme uyarısı, şimdilik zararsız, Flutter yükseltince bak
 - Sonraki sürümler (kullanıcı beğendi): arkadaşa meydan oku (karşı taraf o bölüme gelmemiş olabilir, çözülmeli), geçmiş
   günlükler (seri/sıralama yok), aylık takvim + rozet, sakin mod (süre gizli)
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
