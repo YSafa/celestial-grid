@@ -268,6 +268,20 @@ class FirebaseDailyService implements DailyService {
   );
 
   @override
+  Future<Set<DailyDay>> solvedDays() => _call(() async {
+    final uid = await _uid();
+    final rows = await _db
+        .collectionGroup('entries')
+        .where('uid', isEqualTo: uid)
+        .get(_server);
+    // dailyResults/{day}/entries/{uid}
+    return {
+      for (final row in rows.docs)
+        DailyDay.parse(row.reference.parent.parent!.id),
+    };
+  });
+
+  @override
   Future<String?> profileName() => _call(() async {
     final uid = await _uid();
     return (await _profileDoc(uid).get(_server)).data()?['name'] as String?;

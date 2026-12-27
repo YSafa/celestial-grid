@@ -799,6 +799,50 @@ class AppLocalizationsJa extends AppLocalizations {
   String get share => '共有';
 
   @override
+  String get duel => '対決';
+
+  @override
+  String duelInvite(int level, String time) {
+    return '友だちがレベル$levelを$timeでクリアしました。勝てますか？';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'レベル$levelを$timeでクリア！挑戦してみて！';
+  }
+
+  @override
+  String get duelBeatMe => '勝負しよう！';
+
+  @override
+  String duelWon(String time) {
+    return '友だちに勝ちました！相手のタイム：$time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return '友だちのほうが速かった：$time';
+  }
+
+  @override
+  String get freePlayNote => 'お楽しみ用です。星くず・記録・連続記録はつきません。';
+
+  @override
+  String get calendar => 'カレンダー';
+
+  @override
+  String get calendarNote => '逃した日をタップして遊べます。';
+
+  @override
+  String get calendarOnDay => '当日にクリア';
+
+  @override
+  String get calendarLate => 'あとでクリア';
+
+  @override
+  String get monthComplete => '今月コンプリート！';
+
+  @override
   String get leaderboardToday => '今日';
 
   @override

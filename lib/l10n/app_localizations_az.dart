@@ -880,6 +880,51 @@ class AppLocalizationsAz extends AppLocalizations {
   String get share => 'Paylaş';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Dostun $level-ci mərhələni $time vaxtda həll etdi. Onu keçə bilərsən?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level-ci mərhələni $time vaxtda həll etdim. Məni keç!';
+  }
+
+  @override
+  String get duelBeatMe => 'Məni keç!';
+
+  @override
+  String duelWon(String time) {
+    return 'Dostunu keçdin! Onun vaxtı: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Dostun daha sürətli idi: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Sadəcə əyləncə üçün: ulduz tozu, rekord və seriya yoxdur.';
+
+  @override
+  String get calendar => 'Təqvim';
+
+  @override
+  String get calendarNote => 'Buraxdığın günə toxunub oyna.';
+
+  @override
+  String get calendarOnDay => 'Günündə həll edilib';
+
+  @override
+  String get calendarLate => 'Sonradan həll edilib';
+
+  @override
+  String get monthComplete => 'Ay tamamlandı!';
+
+  @override
   String get leaderboardToday => 'Bu gün';
 
   @override

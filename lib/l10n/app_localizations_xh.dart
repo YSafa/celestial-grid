@@ -872,6 +872,51 @@ class AppLocalizationsXh extends AppLocalizations {
   String get share => 'Yabelana';
 
   @override
+  String get duel => 'Umlo';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Umhlobo wakho usombulule inqanaba $level nge-$time. Ungamoyisa?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Ndisombulule inqanaba $level nge-$time. Ndoyise!';
+  }
+
+  @override
+  String get duelBeatMe => 'Ndoyise!';
+
+  @override
+  String duelWon(String time) {
+    return 'Umoyisile umhlobo wakho! Ixesha lakhe: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Umhlobo wakho ebekhawuleza: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Yolonwabo kuphela: akukho luthuli lweenkwenkwezi, zirekhodi okanye uthotho.';
+
+  @override
+  String get calendar => 'Ikhalenda';
+
+  @override
+  String get calendarNote => 'Cofa usuku oluphosileyo uze uludlale.';
+
+  @override
+  String get calendarOnDay => 'Isonjululwe ngaloo mini';
+
+  @override
+  String get calendarLate => 'Isonjululwe kamva';
+
+  @override
+  String get monthComplete => 'Inyanga igqityiwe!';
+
+  @override
   String get leaderboardToday => 'Namhlanje';
 
   @override

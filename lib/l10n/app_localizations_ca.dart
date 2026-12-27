@@ -882,6 +882,51 @@ class AppLocalizationsCa extends AppLocalizations {
   String get share => 'Comparteix';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'El teu amic ha resolt el nivell $level en $time. El pots superar?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'He resolt el nivell $level en $time. Supera\'m!';
+  }
+
+  @override
+  String get duelBeatMe => 'Supera\'m!';
+
+  @override
+  String duelWon(String time) {
+    return 'Has superat el teu amic! El seu temps: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'El teu amic ha estat més ràpid: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Només per diversió: sense pols d\'estels, rècords ni ratxa.';
+
+  @override
+  String get calendar => 'Calendari';
+
+  @override
+  String get calendarNote => 'Toca un dia que t\'hagis perdut per jugar-lo.';
+
+  @override
+  String get calendarOnDay => 'Resolt el mateix dia';
+
+  @override
+  String get calendarLate => 'Resolt més tard';
+
+  @override
+  String get monthComplete => 'Mes completat!';
+
+  @override
   String get leaderboardToday => 'Avui';
 
   @override

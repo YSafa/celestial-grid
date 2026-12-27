@@ -58,7 +58,11 @@ class BinarioApp extends ConsumerWidget {
           child: CelestialBackground(child: child ?? const SizedBox()),
         );
       },
-      home: const HomeScreen(),
+      // The first route the system names is a duel link, not a page of the
+      // app (see IncomingDuel): always start on the menu.
+      onGenerateInitialRoutes: (_) => [fadeRoute<void>(const HomeScreen())],
+      // No named routes.
+      onGenerateRoute: (_) => null,
     );
   }
 }

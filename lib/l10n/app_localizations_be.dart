@@ -869,6 +869,51 @@ class AppLocalizationsBe extends AppLocalizations {
   String get share => 'Падзяліцца';
 
   @override
+  String get duel => 'Дуэль';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Твой сябар прайшоў узровень $level за $time. Зможаш хутчэй?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Узровень $level пройдзены за $time. Перамажы мяне!';
+  }
+
+  @override
+  String get duelBeatMe => 'Перамажы мяне!';
+
+  @override
+  String duelWon(String time) {
+    return 'Перамога над сябрам! Яго час: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Сябар быў хутчэйшы: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Проста для забавы: без зорнага пылу, рэкордаў і серыі.';
+
+  @override
+  String get calendar => 'Каляндар';
+
+  @override
+  String get calendarNote => 'Націсні на прапушчаны дзень, каб згуляць.';
+
+  @override
+  String get calendarOnDay => 'Вырашана ў свой дзень';
+
+  @override
+  String get calendarLate => 'Вырашана пазней';
+
+  @override
+  String get monthComplete => 'Месяц завершаны!';
+
+  @override
   String get leaderboardToday => 'Сёння';
 
   @override

@@ -868,6 +868,51 @@ class AppLocalizationsSw extends AppLocalizations {
   String get share => 'Shiriki';
 
   @override
+  String get duel => 'Pambano';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Rafiki yako alitatua kiwango cha $level kwa $time. Je, unaweza kumshinda?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Nimetatua kiwango cha $level kwa $time. Nishinde!';
+  }
+
+  @override
+  String get duelBeatMe => 'Nishinde!';
+
+  @override
+  String duelWon(String time) {
+    return 'Umemshinda rafiki yako! Muda wake: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Rafiki yako alikuwa na kasi zaidi: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Kwa burudani tu: hakuna vumbi la nyota, rekodi wala mfululizo.';
+
+  @override
+  String get calendar => 'Kalenda';
+
+  @override
+  String get calendarNote => 'Gusa siku uliyokosa ili uicheze.';
+
+  @override
+  String get calendarOnDay => 'Imetatuliwa siku hiyo';
+
+  @override
+  String get calendarLate => 'Imetatuliwa baadaye';
+
+  @override
+  String get monthComplete => 'Mwezi umekamilika!';
+
+  @override
   String get leaderboardToday => 'Leo';
 
   @override

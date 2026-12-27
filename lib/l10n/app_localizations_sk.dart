@@ -871,6 +871,51 @@ class AppLocalizationsSk extends AppLocalizations {
   String get share => 'Zdieľať';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Tvoj kamarát vyriešil úroveň $level za $time. Zvládneš to rýchlejšie?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Úroveň $level vyriešená za $time. Poraz ma!';
+  }
+
+  @override
+  String get duelBeatMe => 'Poraz ma!';
+
+  @override
+  String duelWon(String time) {
+    return 'Kamarát je porazený! Jeho čas: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Kamarát bol rýchlejší: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Len pre zábavu: bez hviezdneho prachu, rekordov a série.';
+
+  @override
+  String get calendar => 'Kalendár';
+
+  @override
+  String get calendarNote => 'Ťukni na zmeškaný deň a zahraj si ho.';
+
+  @override
+  String get calendarOnDay => 'Vyriešené v daný deň';
+
+  @override
+  String get calendarLate => 'Vyriešené neskôr';
+
+  @override
+  String get monthComplete => 'Mesiac dokončený!';
+
+  @override
   String get leaderboardToday => 'Dnes';
 
   @override

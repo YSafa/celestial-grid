@@ -867,6 +867,51 @@ class AppLocalizationsTh extends AppLocalizations {
   String get share => 'แชร์';
 
   @override
+  String get duel => 'ดวล';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'เพื่อนของคุณผ่านด่าน $level ใน $time คุณเอาชนะได้ไหม';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ฉันผ่านด่าน $level ใน $time มาเอาชนะฉันสิ!';
+  }
+
+  @override
+  String get duelBeatMe => 'มาเอาชนะฉันสิ!';
+
+  @override
+  String duelWon(String time) {
+    return 'คุณชนะเพื่อนแล้ว! เวลาของเพื่อน: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'เพื่อนของคุณเร็วกว่า: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'เล่นเพื่อความสนุกเท่านั้น: ไม่มีละอองดาว สถิติ หรือสตรีค';
+
+  @override
+  String get calendar => 'ปฏิทิน';
+
+  @override
+  String get calendarNote => 'แตะวันที่พลาดเพื่อเล่น';
+
+  @override
+  String get calendarOnDay => 'ผ่านในวันนั้น';
+
+  @override
+  String get calendarLate => 'ผ่านภายหลัง';
+
+  @override
+  String get monthComplete => 'ครบทั้งเดือนแล้ว!';
+
+  @override
   String get leaderboardToday => 'วันนี้';
 
   @override

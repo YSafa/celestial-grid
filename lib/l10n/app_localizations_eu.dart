@@ -870,6 +870,51 @@ class AppLocalizationsEu extends AppLocalizations {
   String get share => 'Partekatu';
 
   @override
+  String get duel => 'Duelua';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Zure lagunak $level. maila $time denboran ebatzi du. Gaindituko duzu?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level. maila $time denboran ebatzi dut. Gainditu nazazu!';
+  }
+
+  @override
+  String get duelBeatMe => 'Gainditu nazazu!';
+
+  @override
+  String duelWon(String time) {
+    return 'Zure laguna gainditu duzu! Haren denbora: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Zure laguna azkarragoa izan da: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Dibertitzeko bakarrik: izar-hautsik, errekorrik eta segidarik gabe.';
+
+  @override
+  String get calendar => 'Egutegia';
+
+  @override
+  String get calendarNote => 'Ukitu galdutako egun bat jokatzeko.';
+
+  @override
+  String get calendarOnDay => 'Egunean bertan ebatzia';
+
+  @override
+  String get calendarLate => 'Geroago ebatzia';
+
+  @override
+  String get monthComplete => 'Hilabetea osatuta!';
+
+  @override
   String get leaderboardToday => 'Gaur';
 
   @override

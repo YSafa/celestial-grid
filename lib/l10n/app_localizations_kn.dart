@@ -872,6 +872,51 @@ class AppLocalizationsKn extends AppLocalizations {
   String get share => 'ಹಂಚಿಕೊಳ್ಳಿ';
 
   @override
+  String get duel => 'ದ್ವಂದ್ವ';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'ನಿಮ್ಮ ಸ್ನೇಹಿತರು ಹಂತ $level ಅನ್ನು $time ಸಮಯದಲ್ಲಿ ಬಿಡಿಸಿದರು. ನೀವು ಅವರನ್ನು ಸೋಲಿಸಬಲ್ಲಿರಾ?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ನಾನು ಹಂತ $level ಅನ್ನು $time ಸಮಯದಲ್ಲಿ ಬಿಡಿಸಿದೆ. ನನ್ನನ್ನು ಸೋಲಿಸಿ!';
+  }
+
+  @override
+  String get duelBeatMe => 'ನನ್ನನ್ನು ಸೋಲಿಸಿ!';
+
+  @override
+  String duelWon(String time) {
+    return 'ನೀವು ಸ್ನೇಹಿತರನ್ನು ಸೋಲಿಸಿದಿರಿ! ಅವರ ಸಮಯ: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'ನಿಮ್ಮ ಸ್ನೇಹಿತರು ವೇಗವಾಗಿದ್ದರು: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'ಮೋಜಿಗಾಗಿ ಮಾತ್ರ: ನಕ್ಷತ್ರ ಧೂಳು, ದಾಖಲೆ ಅಥವಾ ಸರಣಿ ಇಲ್ಲ.';
+
+  @override
+  String get calendar => 'ಕ್ಯಾಲೆಂಡರ್';
+
+  @override
+  String get calendarNote => 'ತಪ್ಪಿಸಿಕೊಂಡ ದಿನವನ್ನು ಒತ್ತಿ ಆಡಿ.';
+
+  @override
+  String get calendarOnDay => 'ಅದೇ ದಿನ ಬಿಡಿಸಿದ್ದು';
+
+  @override
+  String get calendarLate => 'ನಂತರ ಬಿಡಿಸಿದ್ದು';
+
+  @override
+  String get monthComplete => 'ತಿಂಗಳು ಪೂರ್ಣ!';
+
+  @override
   String get leaderboardToday => 'ಇಂದು';
 
   @override

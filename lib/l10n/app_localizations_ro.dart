@@ -882,6 +882,51 @@ class AppLocalizationsRo extends AppLocalizations {
   String get share => 'Distribuie';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Prietenul tău a rezolvat nivelul $level în $time. Îl poți întrece?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Am rezolvat nivelul $level în $time. Întrece-mă!';
+  }
+
+  @override
+  String get duelBeatMe => 'Întrece-mă!';
+
+  @override
+  String duelWon(String time) {
+    return 'Ți-ai întrecut prietenul! Timpul lui: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Prietenul tău a fost mai rapid: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Doar de distracție: fără praf de stele, recorduri sau serie.';
+
+  @override
+  String get calendar => 'Calendar';
+
+  @override
+  String get calendarNote => 'Atinge o zi ratată ca să o joci.';
+
+  @override
+  String get calendarOnDay => 'Rezolvat în ziua respectivă';
+
+  @override
+  String get calendarLate => 'Rezolvat mai târziu';
+
+  @override
+  String get monthComplete => 'Lună completă!';
+
+  @override
   String get leaderboardToday => 'Azi';
 
   @override

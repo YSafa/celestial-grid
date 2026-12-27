@@ -5,8 +5,11 @@ import 'package:flutter_riverpod/misc.dart' show ProviderListenable;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/daily.dart';
+import '../core/daily_calendar.dart';
+import '../core/duel.dart';
 import '../core/model.dart';
 import '../game/daily_controller.dart';
+import '../game/free_game.dart';
 import '../game/economy.dart';
 import '../game/game_controller.dart';
 import '../game/game_state.dart';
@@ -18,7 +21,9 @@ import '../ads/ad_service.dart';
 import '../game/ads.dart';
 import '../game/wallet.dart';
 import 'app.dart';
+import 'calendar_screen.dart';
 import 'daily_ui.dart';
+import 'duel_ui.dart';
 import 'leaderboard_screen.dart';
 import 'loading_screen.dart';
 import 'haptics.dart';
@@ -47,11 +52,18 @@ import 'widgets/win_panel.dart';
 /// With [daily] it plays the daily puzzle of [dailyGameControllerProvider]
 /// instead: the day and difficulty in the header, only the day's free hint
 /// and undos, no "Hatasız", and the leaderboard on the win screen.
+///
+/// With [free] it plays the free game of [freeGameProvider], with the same
+/// helpers: a friend's duel (who was faster on the win screen) or a daily
+/// puzzle of an earlier day.
 class GameScreen extends ConsumerStatefulWidget {
-  const GameScreen({super.key, this.daily = false});
+  const GameScreen({super.key, this.daily = false, this.free = false});
 
   /// Plays the daily puzzle instead of the current level.
   final bool daily;
+
+  /// Plays the free game instead of the current level.
+  final bool free;
 
   @override
   ConsumerState<GameScreen> createState() => _GameScreenState();
@@ -59,11 +71,16 @@ class GameScreen extends ConsumerStatefulWidget {
 
 class _GameScreenState extends ConsumerState<GameScreen> {
   /// The game shown: the level or the daily puzzle.
-  ProviderListenable<GameState?> get _gameProvider =>
-      widget.daily ? dailyGameControllerProvider : gameControllerProvider;
+  ProviderListenable<GameState?> get _gameProvider => widget.free
+      ? freeGameProvider
+      : widget.daily
+      ? dailyGameControllerProvider
+      : gameControllerProvider;
 
   /// The controller of [_gameProvider].
-  GameController get _controller => widget.daily
+  GameController get _controller => widget.free
+      ? ref.read(freeGameProvider.notifier)
+      : widget.daily
       ? ref.read(dailyGameControllerProvider.notifier)
       : ref.read(gameControllerProvider.notifier);
 
@@ -130,6 +147,8 @@ class _GameScreenState extends ConsumerState<GameScreen> {
         after.isWon) {
       playSfx(ref, Sfx.win);
       buzz(ref, Buzz.win);
+      // A free game counts for nothing: no reminder, leaderboard or ad.
+      if (widget.free) return;
       if (after.isDaily) unawaited(_afterDailyWin());
       // The level leaderboard keeps the best solved level (progress moves
       // on with this win first).
@@ -263,13 +282,65 @@ class _GameScreenState extends ConsumerState<GameScreen> {
   }
 
   /// The difficulty of the daily puzzle shown, or `null` for a level.
-  DailyDifficulty? get _dailyDifficulty => widget.daily
+  DailyDifficulty? get _dailyDifficulty => widget.free
+      ? ref.read(freeGameProvider.notifier).difficulty
+      : widget.daily
       ? ref.read(dailyGameControllerProvider.notifier).difficulty
       : null;
+
+  /// Sends the solve of [game] to a friend as a duel.
+  Future<void> _sendDuel(GameState game) async {
+    if (_sharing) return;
+    _sharing = true;
+    playSfx(ref, Sfx.click);
+    await shareDuel(
+      context,
+      ref,
+      Duel(level: game.level, time: game.elapsedBefore, moves: game.moves),
+    );
+    _sharing = false;
+  }
 
   void _backToMenu() {
     _controller.pause();
     Navigator.of(context).popUntil((route) => route.isFirst);
+  }
+
+  /// What follows the win panel of a free game: who was faster in a [duel],
+  /// with a button to send the own time back; or, after an earlier day, the
+  /// way back to the calendar.
+  List<Widget> _freeWin(GameState game, Duel? duel) {
+    if (duel != null) {
+      return [
+        DuelResultBox(duel: duel, time: game.elapsedBefore),
+        const SizedBox(height: 16),
+        WinActions(
+          nextLabel: context.s.share,
+          onNext: () => _sendDuel(game),
+          onMenu: () {
+            playSfx(ref, Sfx.click);
+            _backToMenu();
+          },
+        ),
+      ];
+    }
+    final progress = ref.read(progressProvider);
+    final complete = DailyMonth.of(game.day!)
+        .isComplete({...progress.solvedDays, ...progress.lateDays});
+    return [
+      if (complete) ...[const MonthMedal(), const SizedBox(height: 16)],
+      WinActions(
+        nextLabel: context.s.calendar,
+        onNext: () {
+          playSfx(ref, Sfx.click);
+          Navigator.of(context).pop();
+        },
+        onMenu: () {
+          playSfx(ref, Sfx.click);
+          _backToMenu();
+        },
+      ),
+    ];
   }
 
   @override
@@ -290,8 +361,11 @@ class _GameScreenState extends ConsumerState<GameScreen> {
 
     final wallet = ref.watch(walletProvider);
     // The daily puzzle is ranked by time: it always shows it.
+    // Helpers are only the free ones, and there is nothing to pay with.
+    final limited = game.isDaily || widget.free;
+    final duel = widget.free ? ref.read(freeGameProvider.notifier).duel : null;
     final calm =
-        !game.isDaily && ref.watch(settingsProvider.select((s) => s.calmMode));
+        !limited && ref.watch(settingsProvider.select((s) => s.calmMode));
 
     /// Shows a short message at the bottom of the screen.
     void say(String message) => showGameSnackBar(context, message);
@@ -331,12 +405,14 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                   _Header(
                     label: game.isDaily
                         ? context.s.dailyLabel
+                        : duel != null
+                        ? context.s.duel
                         : context.s.levelLabel,
                     value: game.isDaily
                         ? MaterialLocalizations.of(context)
                               .formatShortMonthDay(game.day!.start)
                         : '${game.level}',
-                    showDust: !game.isDaily,
+                    showDust: !limited,
                     challenge: game.isChallenge,
                     tag: switch (_dailyDifficulty) {
                       final d? => difficultyName(context, d),
@@ -375,7 +451,9 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                         : null,
                   ),
                   const SizedBox(height: 24),
-                  if (game.isWon && game.isDaily) ...[
+                  if (game.isWon && widget.free)
+                    ..._freeWin(game, duel)
+                  else if (game.isWon && game.isDaily) ...[
                     ShareResultButton(onPressed: () => _shareDaily(game)),
                     const SizedBox(height: 20),
                     DailyWinBox(day: game.day!),
@@ -404,6 +482,8 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                         ),
                       ),
                       onMenu: () => _leaveWin(game, _backToMenu),
+                      // Calm mode knows no time to beat.
+                      onDuel: calm ? null : () => _sendDuel(game),
                       // Only where ads work, once per win, and only when
                       // the solve earned dust.
                       onWatchAd:
@@ -438,7 +518,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                             label: context.s.hint,
                             variant: ActionVariant.primary,
                             large: true,
-                            badge: game.isDaily
+                            badge: limited
                                 ? CostBadge(
                                     Cost.free,
                                     freeLeft:
@@ -465,7 +545,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                             icon: Icons.undo,
                             label: context.s.undo,
                             large: true,
-                            badge: game.isDaily
+                            badge: limited
                                 ? CostBadge(
                                     Cost.free,
                                     freeLeft:
@@ -494,7 +574,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                         // only when the board has a mistake, so the button
                         // does not give away whether the board is correct.
                         // The daily puzzle has no "Hatasız".
-                        if (!game.isDaily) ...[
+                        if (!limited) ...[
                           Expanded(
                             child: ActionButton(
                               key: const ValueKey('rewind-button'),

@@ -869,6 +869,51 @@ class AppLocalizationsMt extends AppLocalizations {
   String get share => 'Aqsam';
 
   @override
+  String get duel => 'Dwell';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Ħabibek solva livell $level f\'$time. Tista\' tegħlbu?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Solvejt livell $level f\'$time. Egħlibni!';
+  }
+
+  @override
+  String get duelBeatMe => 'Egħlibni!';
+
+  @override
+  String duelWon(String time) {
+    return 'Għelibt lil ħabibek! Il-ħin tiegħu: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Ħabibek kien aktar mgħaġġel: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Għall-gost biss: l-ebda trab tal-istilel, rekords jew sensiela.';
+
+  @override
+  String get calendar => 'Kalendarju';
+
+  @override
+  String get calendarNote => 'Agħfas jum li tlift biex tilagħbu.';
+
+  @override
+  String get calendarOnDay => 'Solvut dakinhar';
+
+  @override
+  String get calendarLate => 'Solvut wara';
+
+  @override
+  String get monthComplete => 'Ix-xahar tlesta!';
+
+  @override
   String get leaderboardToday => 'Illum';
 
   @override

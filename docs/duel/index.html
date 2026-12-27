@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!--
+  Where duel links (lib/core/duel.dart) land in a browser: when the game is not
+  installed, or the phone did not open it by itself. Shows the level and time
+  from the link and offers the game. The numbers are read as numbers only.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Celestial Grid</title>
+<meta property="og:title" content="Celestial Grid: Stars &amp; Moons">
+<meta property="og:description" content="Can you beat my time? A star and moon logic puzzle.">
+<meta property="og:image" content="https://ysafa.github.io/celestial-grid/screenshots/en/home_dark.png">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 20px; color: #e2e8f0; text-align: center;
+    font-family: Outfit, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at top, #1a1640, #0a0c1c 50%, #020308) #020308;
+  }
+  main {
+    width: 100%; max-width: 380px; padding: 32px 24px; border-radius: 24px;
+    background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.1);
+  }
+  h1 {
+    font-size: 24px; font-weight: 300; letter-spacing: .2em; line-height: 1.3;
+    background: linear-gradient(90deg, #cffafe, #fff, #e9d5ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .symbols { font-size: 44px; margin: 18px 0; }
+  .star { color: #f2c94c; } .moon { color: #b692f6; }
+  .time { font: 400 52px/1.2 "Space Mono", ui-monospace, monospace; color: #cffafe; }
+  p { margin: 12px 0; line-height: 1.5; }
+  a {
+    display: block; margin-top: 12px; padding: 14px; border-radius: 14px;
+    color: #fff; text-decoration: none; letter-spacing: .05em;
+    border: 1px solid rgba(34,211,238,.5); background: rgba(34,211,238,.1);
+  }
+  a.quiet { border-color: rgba(255,255,255,.12); background: none; color: #94a3b8; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>CELESTIAL GRID</h1>
+  <div class="symbols" aria-hidden="true"><span class="star">&#9733;</span> <span class="moon">&#9790;&#xFE0E;</span></div>
+  <p id="level"></p>
+  <div class="time" id="time"></div>
+  <p id="text">Can you beat your friend?</p>
+  <a id="open" hidden href="#">Open in the game</a>
+  <a id="store" href="https://play.google.com/store/apps/details?id=com.ysafa.binario">Get it on Google Play</a>
+</main>
+<script>
+  (function () {
+    var store = 'https://play.google.com/store/apps/details?id=com.ysafa.binario';
+    var turkish = (navigator.language || '').toLowerCase().indexOf('tr') === 0;
+    var byId = function (id) { return document.getElementById(id); };
+    if (turkish) {
+      document.documentElement.lang = 'tr';
+      byId('text').textContent = 'Arkadaşını geçebilir misin?';
+      byId('open').textContent = 'Oyunda aç';
+      byId('store').textContent = "Google Play'den indir";
+    }
+    var query = new URLSearchParams(location.search);
+    var number = function (key, max) {
+      var value = query.get(key) || '';
+      return /^[0-9]{1,6}$/.test(value) && +value >= 1 && +value <= max ? +value : null;
+    };
+    var level = number('l', 99999), seconds = number('t', 359999), moves = number('m', 9999);
+    if (level === null || seconds === null || moves === null) return;
+    var two = function (n) { return (n < 10 ? '0' : '') + n; };
+    var hours = Math.floor(seconds / 3600);
+    byId('level').textContent = turkish ? 'Bölüm ' + level : 'Level ' + level;
+    byId('time').textContent = (hours ? hours + ':' : '') +
+      two(Math.floor(seconds / 60) % 60) + ':' + two(seconds % 60);
+    if (/android/i.test(navigator.userAgent)) {
+      var open = byId('open');
+      open.hidden = false;
+      open.href = 'intent://ysafa.github.io/celestial-grid/duel/?l=' + level +
+        '&t=' + seconds + '&m=' + moves +
+        '#Intent;scheme=https;package=com.ysafa.binario;S.browser_fallback_url=' +
+        encodeURIComponent(store) + ';end';
+      byId('store').className = 'quiet';
+    }
+  })();
+</script>
+</body>
+</html>

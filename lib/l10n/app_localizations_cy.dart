@@ -871,6 +871,51 @@ class AppLocalizationsCy extends AppLocalizations {
   String get share => 'Rhannu';
 
   @override
+  String get duel => 'Gornest';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Datrysodd dy ffrind lefel $level mewn $time. Alli di wneud yn well?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Datrysais lefel $level mewn $time. Cura fi!';
+  }
+
+  @override
+  String get duelBeatMe => 'Cura fi!';
+
+  @override
+  String duelWon(String time) {
+    return 'Curaist dy ffrind! Eu hamser: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Roedd dy ffrind yn gyflymach: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Am hwyl yn unig: dim llwch sêr, recordiau na rhediad.';
+
+  @override
+  String get calendar => 'Calendr';
+
+  @override
+  String get calendarNote => 'Tapia ddiwrnod a gollaist i\'w chwarae.';
+
+  @override
+  String get calendarOnDay => 'Wedi\'i ddatrys ar y diwrnod';
+
+  @override
+  String get calendarLate => 'Wedi\'i ddatrys wedyn';
+
+  @override
+  String get monthComplete => 'Mis cyflawn!';
+
+  @override
   String get leaderboardToday => 'Heddiw';
 
   @override

@@ -29,6 +29,18 @@
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
+            <!-- Duel links (lib/core/duel.dart) open the game. Android checks
+                 https://ysafa.github.io/.well-known/assetlinks.json (in the
+                 YSafa.github.io repository) for the app's signature. -->
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="true" />
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"
+                    android:host="ysafa.github.io"
+                    android:pathPrefix="/celestial-grid/duel"/>
+            </intent-filter>
         </activity>
         <!-- AdMob app id: the app's own in release builds, Google's TEST id in
              debug builds (manifestPlaceholders in build.gradle.kts; the ad

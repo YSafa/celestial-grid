@@ -881,6 +881,51 @@ class AppLocalizationsNl extends AppLocalizations {
   String get share => 'Delen';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Je vriend loste level $level op in $time. Kun jij het sneller?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Ik heb level $level opgelost in $time. Versla me!';
+  }
+
+  @override
+  String get duelBeatMe => 'Versla me!';
+
+  @override
+  String duelWon(String time) {
+    return 'Je hebt je vriend verslagen! Diens tijd: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Je vriend was sneller: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Gewoon voor de lol: geen sterrenstof, records of reeks.';
+
+  @override
+  String get calendar => 'Kalender';
+
+  @override
+  String get calendarNote => 'Tik op een gemiste dag om die te spelen.';
+
+  @override
+  String get calendarOnDay => 'Op de dag zelf opgelost';
+
+  @override
+  String get calendarLate => 'Later opgelost';
+
+  @override
+  String get monthComplete => 'Maand voltooid!';
+
+  @override
   String get leaderboardToday => 'Vandaag';
 
   @override

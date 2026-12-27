@@ -870,6 +870,51 @@ class AppLocalizationsAr extends AppLocalizations {
   String get share => 'مشاركة';
 
   @override
+  String get duel => 'مبارزة';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'أكمل صديقك المستوى $level في $time. هل يمكنك التفوق عليه؟';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'أكملتُ المستوى $level في $time. تغلّب عليّ!';
+  }
+
+  @override
+  String get duelBeatMe => 'تغلّب عليّ!';
+
+  @override
+  String duelWon(String time) {
+    return 'تفوقت على صديقك! وقته: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'كان صديقك أسرع: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'للمتعة فقط: بلا غبار نجوم أو أرقام قياسية أو سلسلة.';
+
+  @override
+  String get calendar => 'التقويم';
+
+  @override
+  String get calendarNote => 'اضغط على يوم فاتك لتلعبه.';
+
+  @override
+  String get calendarOnDay => 'حُلّ في يومه';
+
+  @override
+  String get calendarLate => 'حُلّ لاحقًا';
+
+  @override
+  String get monthComplete => 'اكتمل الشهر!';
+
+  @override
   String get leaderboardToday => 'اليوم';
 
   @override

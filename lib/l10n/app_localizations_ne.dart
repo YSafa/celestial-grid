@@ -869,6 +869,51 @@ class AppLocalizationsNe extends AppLocalizations {
   String get share => 'सेयर गर्नुहोस्';
 
   @override
+  String get duel => 'द्वन्द्व';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'तपाईंको साथीले तह $level लाई $time मा हल गर्‍यो। के तपाईं उसलाई जित्न सक्नुहुन्छ?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'मैले तह $level लाई $time मा हल गरेँ। मलाई जित!';
+  }
+
+  @override
+  String get duelBeatMe => 'मलाई जित!';
+
+  @override
+  String duelWon(String time) {
+    return 'तपाईंले साथीलाई जित्नुभयो! उसको समय: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'तपाईंको साथी छिटो थियो: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'रमाइलोका लागि मात्र: ताराको धुलो, कीर्तिमान वा शृङ्खला छैन।';
+
+  @override
+  String get calendar => 'पात्रो';
+
+  @override
+  String get calendarNote => 'छुटेको दिनमा ट्याप गरेर खेल्नुहोस्।';
+
+  @override
+  String get calendarOnDay => 'त्यही दिन हल गरिएको';
+
+  @override
+  String get calendarLate => 'पछि हल गरिएको';
+
+  @override
+  String get monthComplete => 'महिना पूरा भयो!';
+
+  @override
   String get leaderboardToday => 'आज';
 
   @override

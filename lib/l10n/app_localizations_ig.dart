@@ -870,6 +870,51 @@ class AppLocalizationsIg extends AppLocalizations {
   String get share => 'Kekọrịta';
 
   @override
+  String get duel => 'Asọmpi';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Enyi gị doziri ọkwa $level na $time. Ị nwere ike imeri ya?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Edoziri m ọkwa $level na $time. Merie m!';
+  }
+
+  @override
+  String get duelBeatMe => 'Merie m!';
+
+  @override
+  String duelWon(String time) {
+    return 'I meriri enyi gị! Oge ya: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Enyi gị ka ngwa: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Naanị maka ntụrụndụ: enweghị ájá kpakpando, ihe ndekọ ma ọ bụ usoro.';
+
+  @override
+  String get calendar => 'Kalenda';
+
+  @override
+  String get calendarNote => 'Pịa ụbọchị ị tụfuru ka ị gwuo ya.';
+
+  @override
+  String get calendarOnDay => 'Edoziri n\'ụbọchị ahụ';
+
+  @override
+  String get calendarLate => 'Edoziri ma emechaa';
+
+  @override
+  String get monthComplete => 'Ọnwa zuru ezu!';
+
+  @override
   String get leaderboardToday => 'Taa';
 
   @override

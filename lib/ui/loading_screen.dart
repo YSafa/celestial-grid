@@ -3,7 +3,9 @@ import 'dart:math' as math;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../core/duel.dart';
 import '../core/model.dart';
+import '../game/free_game.dart';
 import '../game/game_controller.dart';
 import 'app.dart';
 import 'game_screen.dart';
@@ -28,9 +30,15 @@ void openLevel(NavigatorState navigator, int level, {bool replace = false}) {
 /// It stays at least [minimumTime] so it reads as a calm pause rather than a
 /// flicker, then starts the level and replaces itself with the game screen.
 class LoadingScreen extends ConsumerStatefulWidget {
-  const LoadingScreen({super.key, required this.level});
+  const LoadingScreen({super.key, required this.level}) : duel = null;
+
+  /// Opens the level of a friend's [duel] as a free game.
+  LoadingScreen.duel(Duel this.duel, {super.key}) : level = duel.level;
 
   final int level;
+
+  /// The duel to play, or `null` for a level.
+  final Duel? duel;
 
   static const minimumTime = Duration(milliseconds: 400);
 
@@ -56,6 +64,12 @@ class _LoadingScreenState extends ConsumerState<LoadingScreen>
     await Future.wait([load, Future<void>.delayed(LoadingScreen.minimumTime)]);
     final generated = await load;
     if (!mounted) return;
+    if (widget.duel case final duel?) {
+      ref.read(freeGameProvider.notifier).beginDuel(duel, generated);
+      Navigator.of(context)
+          .pushReplacement(fadeRoute<void>(const GameScreen(free: true)));
+      return;
+    }
     ref
         .read(gameControllerProvider.notifier)
         .startLevel(widget.level, generated: generated);

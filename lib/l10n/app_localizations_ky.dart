@@ -873,6 +873,51 @@ class AppLocalizationsKy extends AppLocalizations {
   String get share => 'Бөлүшүү';
 
   @override
+  String get duel => 'Дуэль';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Досуң $level-деңгээлди $time убакытта чечти. Андан оза аласыңбы?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level-деңгээлди $time убакытта чечтим. Мени жең!';
+  }
+
+  @override
+  String get duelBeatMe => 'Мени жең!';
+
+  @override
+  String duelWon(String time) {
+    return 'Досуңду жеңдиң! Анын убактысы: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Досуң тезирээк болду: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Көңүл ачуу үчүн гана: жылдыз чаңы, рекорд жана серия жок.';
+
+  @override
+  String get calendar => 'Календарь';
+
+  @override
+  String get calendarNote => 'Өткөрүп жиберген күндү басып ойно.';
+
+  @override
+  String get calendarOnDay => 'Ошол күнү чечилген';
+
+  @override
+  String get calendarLate => 'Кийин чечилген';
+
+  @override
+  String get monthComplete => 'Ай аяктады!';
+
+  @override
   String get leaderboardToday => 'Бүгүн';
 
   @override

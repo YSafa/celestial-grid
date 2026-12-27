@@ -110,26 +110,39 @@ class DailyShare {
   }
 }
 
-/// Shares [result] as a picture with a caption, or only as text if the
-/// picture cannot be made.
+/// Shares [result] as a picture with a caption (see [shareCard]).
 Future<void> shareDaily(
   BuildContext context,
   WidgetRef ref,
   DailyShare result,
-) async {
+) => shareCard(
+  context,
+  ref,
+  card: result.card(context),
+  caption: result.caption(context),
+  fullText: result.fullText(context),
+);
+
+/// Shares [card] as a picture with [caption], or only [fullText] if the
+/// picture cannot be made.
+Future<void> shareCard(
+  BuildContext context,
+  WidgetRef ref, {
+  required ShareCard card,
+  required String caption,
+  required String fullText,
+}) async {
   final share = ref.read(shareSheetProvider);
-  final caption = result.caption(context);
-  final fullText = result.fullText(context);
   Uint8List? image;
   try {
-    image = await ref.read(shareImageProvider)(context, result.card(context));
+    image = await ref.read(shareImageProvider)(context, card);
   } on Object catch (e) {
     debugPrint('Share picture failed: $e');
   }
   await share(image == null ? fullText : caption, image: image);
 }
 
-/// The square picture of a daily result, in the player's own colours and
+/// The square picture of a daily result or a duel, in the player's own colours and
 /// star and moon shapes.
 class ShareCard extends StatelessWidget {
   const ShareCard({
@@ -140,6 +153,7 @@ class ShareCard extends StatelessWidget {
     required this.moves,
     this.badge,
     this.streak,
+    this.callout,
   });
 
   /// Drawn at three times this size: 1080 x 1080 pixels.
@@ -151,6 +165,9 @@ class ShareCard extends StatelessWidget {
   final String moves;
   final String? badge;
   final String? streak;
+
+  /// A last line that stands out ("Beat me!").
+  final String? callout;
 
   @override
   Widget build(BuildContext context) {
@@ -262,6 +279,17 @@ class ShareCard extends StatelessWidget {
                           ],
                         ),
                       ),
+                      if (callout != null)
+                        line(
+                          Text(
+                            callout!,
+                            style: AppTheme.text(
+                              size: 18,
+                              weight: 500,
+                              color: c.amber,
+                            ),
+                          ),
+                        ),
                       if (streak != null)
                         line(
                           Row(

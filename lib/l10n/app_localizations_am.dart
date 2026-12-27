@@ -852,6 +852,50 @@ class AppLocalizationsAm extends AppLocalizations {
   String get share => 'አጋራ';
 
   @override
+  String get duel => 'ፍልሚያ';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'ጓደኛዎ ደረጃ $levelን በ$time ፈታ። ሊበልጡት ይችላሉ?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ደረጃ $levelን በ$time ፈታሁ። ብለጡኝ!';
+  }
+
+  @override
+  String get duelBeatMe => 'ብለጡኝ!';
+
+  @override
+  String duelWon(String time) {
+    return 'ጓደኛዎን በልጠዋል! የእነሱ ጊዜ፦ $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'ጓደኛዎ ፈጣን ነበር፦ $time';
+  }
+
+  @override
+  String get freePlayNote => 'ለመዝናናት ብቻ፦ የኮከብ አቧራ፣ ሪከርድ ወይም ተከታታይ የለም።';
+
+  @override
+  String get calendar => 'ቀን መቁጠሪያ';
+
+  @override
+  String get calendarNote => 'ያመለጠዎትን ቀን ነክተው ይጫወቱ።';
+
+  @override
+  String get calendarOnDay => 'በቀኑ የተፈታ';
+
+  @override
+  String get calendarLate => 'በኋላ የተፈታ';
+
+  @override
+  String get monthComplete => 'ወሩ ተጠናቋል!';
+
+  @override
   String get leaderboardToday => 'ዛሬ';
 
   @override

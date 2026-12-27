@@ -873,6 +873,51 @@ class AppLocalizationsHu extends AppLocalizations {
   String get share => 'Megosztás';
 
   @override
+  String get duel => 'Párbaj';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'A barátod $time alatt oldotta meg a(z) $level. pályát. Le tudod győzni?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$time alatt oldottam meg a(z) $level. pályát. Győzz le!';
+  }
+
+  @override
+  String get duelBeatMe => 'Győzz le!';
+
+  @override
+  String duelWon(String time) {
+    return 'Legyőzted a barátodat! Az ideje: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'A barátod gyorsabb volt: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Csak a móka kedvéért: nincs csillagpor, rekord vagy sorozat.';
+
+  @override
+  String get calendar => 'Naptár';
+
+  @override
+  String get calendarNote => 'Koppints egy kihagyott napra, és játszd le.';
+
+  @override
+  String get calendarOnDay => 'Aznap megoldva';
+
+  @override
+  String get calendarLate => 'Később megoldva';
+
+  @override
+  String get monthComplete => 'Kész a hónap!';
+
+  @override
   String get leaderboardToday => 'Ma';
 
   @override

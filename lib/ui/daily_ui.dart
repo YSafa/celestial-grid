@@ -325,7 +325,7 @@ Future<void> openDaily(BuildContext context, WidgetRef ref) async {
   try {
     // The menu may not have heard back from the server yet (just opened,
     // slow internet): ask whether today is solved before showing the rules.
-    final (solved, name) = await _withProgress(
+    final (solved, name) = await withProgress(
       context,
       () async => (await daily.checkToday(), await daily.profileName()),
     );
@@ -354,7 +354,7 @@ Future<void> openDaily(BuildContext context, WidgetRef ref) async {
 
 /// Runs [work], covering the screen with a spinner if it takes longer than a
 /// moment (so a quick answer shows nothing).
-Future<T> _withProgress<T>(
+Future<T> withProgress<T>(
   BuildContext context,
   Future<T> Function() work,
 ) async {

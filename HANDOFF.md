@@ -39,19 +39,16 @@ _Son güncelleme: 2026-12-26_
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
 6. Kullanıcı: IBAN deneme ödemesi gelince Ödeme profili'nde tutarı gir
-- **Yayın planı (kullanıcı kararı 27.12):** 2.1.2, 2.1.3 ve 2.2.0 Play'e ayrı ayrı gitmez, hepsi bitince TEK yayın; sürüm no,
+- **Yayın planı (kullanıcı kararı 27.12):** 2.1.2, 2.1.3, 2.2.0 ve 2.3.0 Play'e ayrı ayrı gitmez, hepsi bitince TEK yayın; sürüm no,
   changelog ve etiket yine her adımda ilerler. Yayından önce telefonda dene, mağaza metni incelemesi bitmiş olsun.
   Güncelleme penceresi ancak ondan sonraki sürümde görülür
 - 2.1.2 (28) bitti, etiketli. Telefonda (USB) tamam: açılış, bulut kaydı, hızlı sıralama, paylaşılan görsel. Denenmedi:
   geçiş reklamı (kullanıcının hesabı reklamsız), yorum penceresi. `in_app_review` eski Kotlin eklentisi: derleme uyarısı
 - 2.1.3 (29) bitti, etiketli: sakin mod. Telefonda denenmedi, APK derlenmedi
-- **2.2.0 planı (onay bekliyor):**
-  1. Meydan oku: bölüm kazanınca küçük paylaş simgesi → görsel + bağlantı (bölüm no, süre). Arkadaş o bölüme gelmemiş olsa da
-     "misafir" oynar: aynı no aynı bulmaca; toz/rekor/ilerleme yok, sonunda süreler karşılaştırılır. Bağlantı oyunu açar
-     (App Links, `ysafa.github.io`, Play imzasının SHA-256'sı gerekir), oyun yoksa Play sayfası. GBox için elle no girme
-  2. Takvim + geçmiş günlükler tek ekranda: güne dokun → oyna; seri/sıralama/ödül yok. Ayın hepsi → rozet
-- **Fikir (sadece fikir, UYGULAMA):** takımyıldız yolculuğu (Maze, Infinity Games'ten ilham): her bölüm bir yıldız yakar, 10
-  bölüm bir takımyıldız (mevcut 10 bölüm ödülüyle aynı an), geçişte yıldız yerine uçar, tamamlanınca tek cümlelik hikaye
+- 2.2.0 (30) yazıldı: düello + takvim. GBox için ayrı çözüm yok (kullanıcı kararı)
+- **SIRADAKİ 2.3.0 (kullanıcı onayladı, önce ayrıntılı planı anlat):** takımyıldız yolculuğu (Maze, Infinity Games'ten ilham): her
+  bölüm bir yıldız yakar, 10 bölüm bir takımyıldız (10 bölüm ödülüyle aynı an), geçişte yıldız yerine uçar (en fazla 1 sn,
+  dokununca geçilir), gökyüzü haritası, takımyıldız başına tek cümle hikaye. Sonra hepsi birden yayın
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

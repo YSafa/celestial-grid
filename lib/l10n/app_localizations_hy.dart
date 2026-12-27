@@ -873,6 +873,51 @@ class AppLocalizationsHy extends AppLocalizations {
   String get share => 'Կիսվել';
 
   @override
+  String get duel => 'Մենամարտ';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Ընկերդ $level մակարդակը լուծեց $time-ում։ Կարո՞ղ ես հաղթել նրան։';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level մակարդակը լուծեցի $time-ում։ Հաղթի՛ր ինձ։';
+  }
+
+  @override
+  String get duelBeatMe => 'Հաղթի՛ր ինձ';
+
+  @override
+  String duelWon(String time) {
+    return 'Հաղթեցիր ընկերոջդ։ Նրա ժամանակը՝ $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Ընկերդ ավելի արագ էր՝ $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Միայն զվարճանքի համար՝ առանց աստղափոշու, ռեկորդների և շարքի։';
+
+  @override
+  String get calendar => 'Օրացույց';
+
+  @override
+  String get calendarNote => 'Հպիր բաց թողած օրվան և խաղա։';
+
+  @override
+  String get calendarOnDay => 'Լուծված նույն օրը';
+
+  @override
+  String get calendarLate => 'Լուծված ավելի ուշ';
+
+  @override
+  String get monthComplete => 'Ամիսն ավարտված է';
+
+  @override
   String get leaderboardToday => 'Այսօր';
 
   @override

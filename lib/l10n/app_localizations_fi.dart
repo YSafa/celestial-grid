@@ -871,6 +871,51 @@ class AppLocalizationsFi extends AppLocalizations {
   String get share => 'Jaa';
 
   @override
+  String get duel => 'Kaksintaistelu';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Kaverisi ratkaisi tason $level ajassa $time. Pystytkö parempaan?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Ratkaisin tason $level ajassa $time. Voita minut!';
+  }
+
+  @override
+  String get duelBeatMe => 'Voita minut!';
+
+  @override
+  String duelWon(String time) {
+    return 'Voitit kaverisi! Hänen aikansa: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Kaverisi oli nopeampi: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Vain huvin vuoksi: ei tähtipölyä, ennätyksiä tai putkea.';
+
+  @override
+  String get calendar => 'Kalenteri';
+
+  @override
+  String get calendarNote => 'Napauta väliin jäänyttä päivää ja pelaa se.';
+
+  @override
+  String get calendarOnDay => 'Ratkaistu samana päivänä';
+
+  @override
+  String get calendarLate => 'Ratkaistu myöhemmin';
+
+  @override
+  String get monthComplete => 'Kuukausi valmis!';
+
+  @override
   String get leaderboardToday => 'Tänään';
 
   @override

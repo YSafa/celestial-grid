@@ -869,6 +869,51 @@ class AppLocalizationsCs extends AppLocalizations {
   String get share => 'Sdílet';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Tvůj kamarád vyřešil úroveň $level za $time. Dokážeš to rychleji?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Úroveň $level vyřešena za $time. Poraz mě!';
+  }
+
+  @override
+  String get duelBeatMe => 'Poraz mě!';
+
+  @override
+  String duelWon(String time) {
+    return 'Kamarád je poražen! Jeho čas: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Kamarád byl rychlejší: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Jen pro zábavu: bez hvězdného prachu, rekordů a série.';
+
+  @override
+  String get calendar => 'Kalendář';
+
+  @override
+  String get calendarNote => 'Klepni na zmeškaný den a zahraj si ho.';
+
+  @override
+  String get calendarOnDay => 'Vyřešeno v daný den';
+
+  @override
+  String get calendarLate => 'Vyřešeno později';
+
+  @override
+  String get monthComplete => 'Měsíc dokončen!';
+
+  @override
   String get leaderboardToday => 'Dnes';
 
   @override

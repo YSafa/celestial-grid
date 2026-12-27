@@ -802,6 +802,50 @@ class AppLocalizationsKo extends AppLocalizations {
   String get share => '공유';
 
   @override
+  String get duel => '대결';
+
+  @override
+  String duelInvite(int level, String time) {
+    return '친구가 레벨 $level을(를) $time 만에 풀었어요. 이길 수 있나요?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '레벨 $level을(를) $time 만에 풀었어요. 나를 이겨 봐요!';
+  }
+
+  @override
+  String get duelBeatMe => '나를 이겨 봐요!';
+
+  @override
+  String duelWon(String time) {
+    return '친구를 이겼어요! 친구 시간: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return '친구가 더 빨랐어요: $time';
+  }
+
+  @override
+  String get freePlayNote => '재미로만 즐겨요: 별가루, 기록, 연속 기록은 없어요.';
+
+  @override
+  String get calendar => '달력';
+
+  @override
+  String get calendarNote => '놓친 날을 눌러 플레이하세요.';
+
+  @override
+  String get calendarOnDay => '당일에 완료';
+
+  @override
+  String get calendarLate => '나중에 완료';
+
+  @override
+  String get monthComplete => '이번 달 완성!';
+
+  @override
   String get leaderboardToday => '오늘';
 
   @override

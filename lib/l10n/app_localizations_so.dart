@@ -872,6 +872,51 @@ class AppLocalizationsSo extends AppLocalizations {
   String get share => 'La wadaag';
 
   @override
+  String get duel => 'Tartan';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Saaxiibkaa wuxuu xalliyay heerka $level muddo $time. Ma ka adkaan kartaa?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Waxaan xalliyay heerka $level muddo $time. Iga adkow!';
+  }
+
+  @override
+  String get duelBeatMe => 'Iga adkow!';
+
+  @override
+  String duelWon(String time) {
+    return 'Waad ka adkaatay saaxiibkaa! Waqtigiisa: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Saaxiibkaa ayaa ka dheereeyay: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Madadaalo kaliya: ma jiraan boodhka xiddigaha, rikoodh ama taxane.';
+
+  @override
+  String get calendar => 'Jadwalka taariikhda';
+
+  @override
+  String get calendarNote => 'Taabo maalin ku dhaaftay si aad u ciyaarto.';
+
+  @override
+  String get calendarOnDay => 'La xalliyay maalintii';
+
+  @override
+  String get calendarLate => 'Dib laga xalliyay';
+
+  @override
+  String get monthComplete => 'Bishu waa dhammaatay!';
+
+  @override
   String get leaderboardToday => 'Maanta';
 
   @override

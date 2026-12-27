@@ -870,6 +870,51 @@ class AppLocalizationsLt extends AppLocalizations {
   String get share => 'Bendrinti';
 
   @override
+  String get duel => 'Dvikova';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Tavo draugas įveikė lygį $level per $time. Ar gali greičiau?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Lygis $level įveiktas per $time. Nugalėk mane!';
+  }
+
+  @override
+  String get duelBeatMe => 'Nugalėk mane!';
+
+  @override
+  String duelWon(String time) {
+    return 'Draugas nugalėtas! Jo laikas: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Draugas buvo greitesnis: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Tik pramogai: be žvaigždžių dulkių, rekordų ir serijos.';
+
+  @override
+  String get calendar => 'Kalendorius';
+
+  @override
+  String get calendarNote => 'Paliesk praleistą dieną ir žaisk.';
+
+  @override
+  String get calendarOnDay => 'Išspręsta tą dieną';
+
+  @override
+  String get calendarLate => 'Išspręsta vėliau';
+
+  @override
+  String get monthComplete => 'Mėnuo užbaigtas!';
+
+  @override
   String get leaderboardToday => 'Šiandien';
 
   @override

@@ -873,6 +873,51 @@ class AppLocalizationsTk extends AppLocalizations {
   String get share => 'Paýlaş';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Dostuň $level-nji tapgyry $time wagtda çözdi. Ondan geçip bilermiň?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level-nji tapgyry $time wagtda çözdüm. Menden geç!';
+  }
+
+  @override
+  String get duelBeatMe => 'Menden geç!';
+
+  @override
+  String duelWon(String time) {
+    return 'Dostuňdan geçdiň! Onuň wagty: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Dostuň has çalt boldy: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Diňe güýmenje üçin: ýyldyz tozy, rekord we yzygiderlilik ýok.';
+
+  @override
+  String get calendar => 'Senenama';
+
+  @override
+  String get calendarNote => 'Sypdyran günüňe basyp oýna.';
+
+  @override
+  String get calendarOnDay => 'Şol gün çözüldi';
+
+  @override
+  String get calendarLate => 'Soň çözüldi';
+
+  @override
+  String get monthComplete => 'Aý tamamlandy!';
+
+  @override
   String get leaderboardToday => 'Şu gün';
 
   @override

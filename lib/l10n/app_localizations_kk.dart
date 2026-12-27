@@ -873,6 +873,51 @@ class AppLocalizationsKk extends AppLocalizations {
   String get share => 'Бөлісу';
 
   @override
+  String get duel => 'Дуэль';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Досың $level-деңгейді $time уақытта шешті. Одан оза аласың ба?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '$level-деңгейді $time уақытта шештім. Мені жең!';
+  }
+
+  @override
+  String get duelBeatMe => 'Мені жең!';
+
+  @override
+  String duelWon(String time) {
+    return 'Досыңды жеңдің! Оның уақыты: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Досың жылдамырақ болды: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Тек көңіл көтеру үшін: жұлдыз шаңы, рекорд және серия жоқ.';
+
+  @override
+  String get calendar => 'Күнтізбе';
+
+  @override
+  String get calendarNote => 'Өткізіп алған күнді түртіп ойна.';
+
+  @override
+  String get calendarOnDay => 'Сол күні шешілген';
+
+  @override
+  String get calendarLate => 'Кейін шешілген';
+
+  @override
+  String get monthComplete => 'Ай аяқталды!';
+
+  @override
   String get leaderboardToday => 'Бүгін';
 
   @override

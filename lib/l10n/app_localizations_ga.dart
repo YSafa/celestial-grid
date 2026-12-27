@@ -871,6 +871,51 @@ class AppLocalizationsGa extends AppLocalizations {
   String get share => 'Comhroinn';
 
   @override
+  String get duel => 'Comhrac';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Réitigh do chara leibhéal $level in $time. An féidir leat an ceann is fearr a fháil orthu?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Réitigh mé leibhéal $level in $time. Buaigh orm!';
+  }
+
+  @override
+  String get duelBeatMe => 'Buaigh orm!';
+
+  @override
+  String duelWon(String time) {
+    return 'Bhuaigh tú ar do chara! A n-am: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Bhí do chara níos tapúla: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Mar spraoi amháin: gan deannach réaltaí, curiarrachtaí ná sraith.';
+
+  @override
+  String get calendar => 'Féilire';
+
+  @override
+  String get calendarNote => 'Tapáil lá a chaill tú chun é a imirt.';
+
+  @override
+  String get calendarOnDay => 'Réitithe ar an lá';
+
+  @override
+  String get calendarLate => 'Réitithe níos déanaí';
+
+  @override
+  String get monthComplete => 'Mí críochnaithe!';
+
+  @override
   String get leaderboardToday => 'Inniu';
 
   @override

@@ -870,6 +870,51 @@ class AppLocalizationsSr extends AppLocalizations {
   String get share => 'Подели';
 
   @override
+  String get duel => 'Двобој';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Твој пријатељ је решио ниво $level за $time. Можеш ли брже?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Ниво $level решен за $time. Победи ме!';
+  }
+
+  @override
+  String get duelBeatMe => 'Победи ме!';
+
+  @override
+  String duelWon(String time) {
+    return 'Пријатељ је побеђен! Његово време: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Пријатељ је био бржи: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Само за забаву: без звездане прашине, рекорда и низа.';
+
+  @override
+  String get calendar => 'Календар';
+
+  @override
+  String get calendarNote => 'Додирни пропуштени дан да га одиграш.';
+
+  @override
+  String get calendarOnDay => 'Решено тог дана';
+
+  @override
+  String get calendarLate => 'Решено касније';
+
+  @override
+  String get monthComplete => 'Месец завршен!';
+
+  @override
   String get leaderboardToday => 'Данас';
 
   @override

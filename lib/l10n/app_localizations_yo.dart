@@ -872,6 +872,51 @@ class AppLocalizationsYo extends AppLocalizations {
   String get share => 'Pín';
 
   @override
+  String get duel => 'Ìdíje';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Ọ̀rẹ́ rẹ yanjú ìpele $level ní $time. Ṣé o lè borí rẹ̀?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Mo yanjú ìpele $level ní $time. Borí mi!';
+  }
+
+  @override
+  String get duelBeatMe => 'Borí mi!';
+
+  @override
+  String duelWon(String time) {
+    return 'O borí ọ̀rẹ́ rẹ! Àkókò rẹ̀: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Ọ̀rẹ́ rẹ yára jù: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Fún ìgbádùn nìkan: kò sí eruku ìràwọ̀, àkọsílẹ̀ tàbí ọ̀wọ́.';
+
+  @override
+  String get calendar => 'Kàlẹ́ńdà';
+
+  @override
+  String get calendarNote => 'Fọwọ́ kan ọjọ́ tí o pàdánù láti ṣeré.';
+
+  @override
+  String get calendarOnDay => 'A yanjú rẹ̀ lọ́jọ́ náà';
+
+  @override
+  String get calendarLate => 'A yanjú rẹ̀ lẹ́yìn náà';
+
+  @override
+  String get monthComplete => 'Oṣù ti parí!';
+
+  @override
   String get leaderboardToday => 'Òní';
 
   @override

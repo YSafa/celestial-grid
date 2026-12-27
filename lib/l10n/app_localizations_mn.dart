@@ -873,6 +873,51 @@ class AppLocalizationsMn extends AppLocalizations {
   String get share => 'Хуваалцах';
 
   @override
+  String get duel => 'Тулаан';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Найз чинь $level-р түвшинг $time хугацаанд тайлсан. Чи түүнийг ялж чадах уу?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Би $level-р түвшинг $time хугацаанд тайллаа. Намайг ял!';
+  }
+
+  @override
+  String get duelBeatMe => 'Намайг ял!';
+
+  @override
+  String duelWon(String time) {
+    return 'Чи найзаа яллаа! Түүний хугацаа: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Найз чинь илүү хурдан байлаа: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Зөвхөн зугаа: одны тоос, дээд амжилт, цуваа байхгүй.';
+
+  @override
+  String get calendar => 'Хуанли';
+
+  @override
+  String get calendarNote => 'Алдсан өдрөө дарж тоглоорой.';
+
+  @override
+  String get calendarOnDay => 'Тухайн өдөр тайлсан';
+
+  @override
+  String get calendarLate => 'Дараа нь тайлсан';
+
+  @override
+  String get monthComplete => 'Сар бүрэн боллоо!';
+
+  @override
   String get leaderboardToday => 'Өнөөдөр';
 
   @override

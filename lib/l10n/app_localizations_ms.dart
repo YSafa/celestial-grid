@@ -879,6 +879,51 @@ class AppLocalizationsMs extends AppLocalizations {
   String get share => 'Kongsi';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Rakan anda menyelesaikan tahap $level dalam $time. Bolehkah anda mengalahkannya?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Saya menyelesaikan tahap $level dalam $time. Kalahkan saya!';
+  }
+
+  @override
+  String get duelBeatMe => 'Kalahkan saya!';
+
+  @override
+  String duelWon(String time) {
+    return 'Anda mengalahkan rakan anda! Masanya: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Rakan anda lebih pantas: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Sekadar suka-suka: tiada debu bintang, rekod atau rentetan.';
+
+  @override
+  String get calendar => 'Kalendar';
+
+  @override
+  String get calendarNote => 'Ketik hari yang terlepas untuk memainkannya.';
+
+  @override
+  String get calendarOnDay => 'Selesai pada hari itu';
+
+  @override
+  String get calendarLate => 'Selesai kemudian';
+
+  @override
+  String get monthComplete => 'Bulan lengkap!';
+
+  @override
   String get leaderboardToday => 'Hari ini';
 
   @override

@@ -857,6 +857,51 @@ class AppLocalizationsLo extends AppLocalizations {
   String get share => 'ແບ່ງປັນ';
 
   @override
+  String get duel => 'ດວນ';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'ໝູ່ຂອງເຈົ້າແກ້ດ່ານ $level ໃນ $time. ເຈົ້າຊະນະໄດ້ບໍ?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ຂ້ອຍແກ້ດ່ານ $level ໃນ $time. ມາຊະນະຂ້ອຍ!';
+  }
+
+  @override
+  String get duelBeatMe => 'ມາຊະນະຂ້ອຍ!';
+
+  @override
+  String duelWon(String time) {
+    return 'ເຈົ້າຊະນະໝູ່ແລ້ວ! ເວລາຂອງລາວ: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'ໝູ່ຂອງເຈົ້າໄວກວ່າ: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'ເພື່ອຄວາມມ່ວນເທົ່ານັ້ນ: ບໍ່ມີຝຸ່ນດາວ, ສະຖິຕິ ຫຼື ສະຕຣີກ.';
+
+  @override
+  String get calendar => 'ປະຕິທິນ';
+
+  @override
+  String get calendarNote => 'ແຕະມື້ທີ່ພາດເພື່ອຫຼິ້ນ.';
+
+  @override
+  String get calendarOnDay => 'ແກ້ໃນມື້ນັ້ນ';
+
+  @override
+  String get calendarLate => 'ແກ້ພາຍຫຼັງ';
+
+  @override
+  String get monthComplete => 'ເດືອນນີ້ຄົບແລ້ວ!';
+
+  @override
   String get leaderboardToday => 'ມື້ນີ້';
 
   @override

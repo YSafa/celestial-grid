@@ -872,6 +872,50 @@ class AppLocalizationsMy extends AppLocalizations {
   String get share => 'မျှဝေရန်';
 
   @override
+  String get duel => 'ယှဉ်ပြိုင်ပွဲ';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'သင့်သူငယ်ချင်းက အဆင့် $level ကို $time ဖြင့် ဖြေရှင်းခဲ့သည်။ သင် အနိုင်ယူနိုင်မလား။';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'အဆင့် $level ကို $time ဖြင့် ဖြေရှင်းခဲ့တယ်။ ငါ့ကို အနိုင်ယူလိုက်ပါ။';
+  }
+
+  @override
+  String get duelBeatMe => 'ငါ့ကို အနိုင်ယူလိုက်ပါ';
+
+  @override
+  String duelWon(String time) {
+    return 'သူငယ်ချင်းကို အနိုင်ရပြီ။ သူ့အချိန် - $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'သူငယ်ချင်းက ပိုမြန်ခဲ့သည် - $time';
+  }
+
+  @override
+  String get freePlayNote => 'ပျော်ရုံသာ - ကြယ်မှုန်၊ စံချိန်၊ ဆက်တိုက် မရပါ။';
+
+  @override
+  String get calendar => 'ပြက္ခဒိန်';
+
+  @override
+  String get calendarNote => 'လွတ်သွားသောနေ့ကို နှိပ်၍ ကစားပါ။';
+
+  @override
+  String get calendarOnDay => 'ထိုနေ့တွင် ဖြေရှင်းပြီး';
+
+  @override
+  String get calendarLate => 'နောက်မှ ဖြေရှင်းပြီး';
+
+  @override
+  String get monthComplete => 'လပြည့်သွားပြီ။';
+
+  @override
   String get leaderboardToday => 'ယနေ့';
 
   @override

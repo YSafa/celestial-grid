@@ -146,6 +146,9 @@ abstract interface class DailyService {
   /// Cheaper than [leaderboard] (no top rows): for the menu and prizes.
   Future<DailyEntry?> myEntry(DailyDay day);
 
+  /// Every day the player has a result for.
+  Future<Set<DailyDay>> solvedDays();
+
   /// The player's profile name, or `null` before one was chosen.
   Future<String?> profileName();
 
@@ -325,6 +328,12 @@ class FakeDailyService implements DailyService {
   Future<DailyEntry?> myEntry(DailyDay day) async {
     _checkOnline();
     return _ranked(day).where((r) => r.isMe).firstOrNull;
+  }
+
+  @override
+  Future<Set<DailyDay>> solvedDays() async {
+    _checkOnline();
+    return _results.keys.toSet();
   }
 
   @override

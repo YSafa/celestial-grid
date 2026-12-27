@@ -873,6 +873,51 @@ class AppLocalizationsEl extends AppLocalizations {
   String get share => 'Κοινοποίηση';
 
   @override
+  String get duel => 'Μονομαχία';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Ο φίλος σου έλυσε το επίπεδο $level σε $time. Μπορείς να τον ξεπεράσεις;';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Έλυσα το επίπεδο $level σε $time. Νίκησέ με!';
+  }
+
+  @override
+  String get duelBeatMe => 'Νίκησέ με!';
+
+  @override
+  String duelWon(String time) {
+    return 'Νίκησες τον φίλο σου! Ο χρόνος του: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Ο φίλος σου ήταν πιο γρήγορος: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Μόνο για διασκέδαση: χωρίς αστερόσκονη, ρεκόρ ή σερί.';
+
+  @override
+  String get calendar => 'Ημερολόγιο';
+
+  @override
+  String get calendarNote => 'Πάτησε μια μέρα που έχασες για να την παίξεις.';
+
+  @override
+  String get calendarOnDay => 'Λύθηκε την ίδια μέρα';
+
+  @override
+  String get calendarLate => 'Λύθηκε αργότερα';
+
+  @override
+  String get monthComplete => 'Ο μήνας ολοκληρώθηκε!';
+
+  @override
   String get leaderboardToday => 'Σήμερα';
 
   @override

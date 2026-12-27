@@ -872,6 +872,51 @@ class AppLocalizationsJv extends AppLocalizations {
   String get share => 'Bagekake';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Kancamu ngrampungake level $level sajrone $time. Bisa ngalahake?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Aku ngrampungake level $level sajrone $time. Kalahna aku!';
+  }
+
+  @override
+  String get duelBeatMe => 'Kalahna aku!';
+
+  @override
+  String duelWon(String time) {
+    return 'Kowe ngalahake kancamu! Wektune: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Kancamu luwih cepet: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Mung kanggo seneng-seneng: tanpa bledug lintang, rekor, utawa runtutan.';
+
+  @override
+  String get calendar => 'Tanggalan';
+
+  @override
+  String get calendarNote => 'Tutul dina sing kliwat kanggo dolanan.';
+
+  @override
+  String get calendarOnDay => 'Rampung ing dinane';
+
+  @override
+  String get calendarLate => 'Rampung sawise';
+
+  @override
+  String get monthComplete => 'Sasi rampung!';
+
+  @override
   String get leaderboardToday => 'Dina iki';
 
   @override

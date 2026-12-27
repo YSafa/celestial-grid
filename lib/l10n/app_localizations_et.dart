@@ -870,6 +870,51 @@ class AppLocalizationsEt extends AppLocalizations {
   String get share => 'Jaga';
 
   @override
+  String get duel => 'Duell';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Sinu sõber lahendas taseme $level ajaga $time. Kas suudad kiiremini?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Lahendasin taseme $level ajaga $time. Võida mind!';
+  }
+
+  @override
+  String get duelBeatMe => 'Võida mind!';
+
+  @override
+  String duelWon(String time) {
+    return 'Võitsid sõpra! Tema aeg: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Sõber oli kiirem: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Ainult lõbu pärast: ei tähetolmu, rekordeid ega seeriat.';
+
+  @override
+  String get calendar => 'Kalender';
+
+  @override
+  String get calendarNote => 'Puuduta vahele jäänud päeva, et seda mängida.';
+
+  @override
+  String get calendarOnDay => 'Lahendatud samal päeval';
+
+  @override
+  String get calendarLate => 'Lahendatud hiljem';
+
+  @override
+  String get monthComplete => 'Kuu on täis!';
+
+  @override
   String get leaderboardToday => 'Täna';
 
   @override

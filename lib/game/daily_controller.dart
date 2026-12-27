@@ -289,6 +289,7 @@ class DailyController extends Notifier<DailyStatus> {
   /// and, when it completes a streak week, the week bonus). A day already
   /// solved earns nothing.
   Reward recordSolve(DailyDay day) {
+    ref.read(progressProvider.notifier).dailySolved(day);
     final solve = state.data.streak.solve(day);
     if (solve.repeated) return Reward.none;
     final reward = Reward(
@@ -400,6 +401,21 @@ class DailyController extends Notifier<DailyStatus> {
     int top = DailyRules.leaderboardTop,
   }) => _service.leaderboard(day, top: top);
 
+  /// The puzzle of an earlier [day], to play for fun (see
+  /// `FreeGameController`). Throws [DailyException].
+  Future<DailyPuzzle> pastPuzzle(DailyDay day) => _service.puzzle(day);
+
+  /// Marks the days the server has a result for on the calendar (solved
+  /// before the calendar existed, or on another phone). Best effort.
+  Future<void> syncCalendar() async {
+    try {
+      final days = await _service.solvedDays();
+      ref.read(progressProvider.notifier).mergeSolvedDays(days);
+    } on Object {
+      // Offline: the calendar shows what the phone knows.
+    }
+  }
+
   /// The day of a saved daily, or `null` if it is corrupt.
   static DailyDay? _dayOf(SavedDaily saved) {
     try {
@@ -408,6 +424,39 @@ class DailyController extends Notifier<DailyStatus> {
       return null;
     }
   }
+}
+
+/// The helpers of a daily puzzle: only the free ones ([Economy.dailyFreeHints]
+/// hints and [Economy.dailyFreeUndos] undos); no tokens, no dust, no
+/// "Hatasız", and no rewarded ad on the win screen.
+mixin DailyHelpers on GameController {
+  @override
+  Cost? helperCost(Helper helper, GameState game) => switch (helper) {
+    Helper.hint when game.hintsUsed < Economy.dailyFreeHints => Cost.free,
+    Helper.undo when game.undosUsed < Economy.dailyFreeUndos => Cost.free,
+    _ => null,
+  };
+
+  @override
+  bool pay(Cost cost, Helper helper) => cost.kind == CostKind.free;
+
+  @override
+  int doubleReward() => 0;
+}
+
+/// [daily] with its solution, which the solver finds (every daily has
+/// exactly one, reachable by logic), for hints and the win check.
+GeneratedPuzzle solvedDaily(DailyPuzzle daily) {
+  final solved = solve(daily.puzzle);
+  if (solved.status != SolveStatus.solved) {
+    throw StateError('Daily ${daily.day} cannot be solved by logic');
+  }
+  return GeneratedPuzzle(
+    seed: 0,
+    puzzle: daily.puzzle,
+    solution: solved.board,
+    difficulty: DifficultyScore.fromSolve(solved),
+  );
 }
 
 /// Plays a daily puzzle with the daily rules on top of [GameController]:
@@ -422,7 +471,7 @@ class DailyController extends Notifier<DailyStatus> {
 /// * a win pays the daily reward, updates the streak and sends the result;
 ///   level progress, records and ads are not touched;
 /// * it is saved apart from the unfinished level, so both can wait.
-class DailyGameController extends GameController {
+class DailyGameController extends GameController with DailyHelpers {
   DailyPuzzle? _daily;
 
   /// When the server started the attempt (saved with the game).
@@ -466,7 +515,7 @@ class DailyGameController extends GameController {
       GameState(
         level: 0,
         isChallenge: false,
-        generated: _generated(attempt.puzzle),
+        generated: solvedDaily(attempt.puzzle),
         board: attempt.puzzle.puzzle.initialBoard(),
         runningSince: now(),
         day: attempt.puzzle.day,
@@ -479,21 +528,7 @@ class DailyGameController extends GameController {
       throw UnsupportedError('Daily puzzles start with begin()');
 
   @override
-  Cost? helperCost(Helper helper, GameState game) => switch (helper) {
-    Helper.hint when game.hintsUsed < Economy.dailyFreeHints => Cost.free,
-    Helper.undo when game.undosUsed < Economy.dailyFreeUndos => Cost.free,
-    _ => null,
-  };
-
-  @override
-  bool pay(Cost cost, Helper helper) => cost.kind == CostKind.free;
-
-  @override
   bool get restartResetsMoves => false;
-
-  /// No rewarded ad on the daily win screen.
-  @override
-  int doubleReward() => 0;
 
   @override
   GameState onWin(GameState won, CellPosition? tappedCell) {
@@ -553,7 +588,7 @@ class DailyGameController extends GameController {
     return GameState(
       level: 0,
       isChallenge: false,
-      generated: _generated(daily),
+      generated: solvedDaily(daily),
       board: parse(saved.board),
       history: [for (final b in saved.history) parse(b)],
       hintsUsed: saved.hintsUsed,
@@ -561,21 +596,6 @@ class DailyGameController extends GameController {
       moves: saved.moves,
       elapsedBefore: saved.elapsed,
       day: daily.day,
-    );
-  }
-
-  /// The puzzle with its solution, which the solver finds (every daily has
-  /// exactly one, reachable by logic), for hints and the win check.
-  static GeneratedPuzzle _generated(DailyPuzzle daily) {
-    final solved = solve(daily.puzzle);
-    if (solved.status != SolveStatus.solved) {
-      throw StateError('Daily ${daily.day} cannot be solved by logic');
-    }
-    return GeneratedPuzzle(
-      seed: 0,
-      puzzle: daily.puzzle,
-      solution: solved.board,
-      difficulty: DifficultyScore.fromSolve(solved),
     );
   }
 }

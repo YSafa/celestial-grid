@@ -927,6 +927,50 @@ class AppLocalizationsEn extends AppLocalizations {
   String get share => 'Share';
 
   @override
+  String get duel => 'Duel';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Your friend solved level $level in $time. Can you beat them?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'I solved level $level in $time. Beat me!';
+  }
+
+  @override
+  String get duelBeatMe => 'Beat me!';
+
+  @override
+  String duelWon(String time) {
+    return 'You beat your friend! Their time: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Your friend was faster: $time';
+  }
+
+  @override
+  String get freePlayNote => 'Just for fun: no star dust, records or streak.';
+
+  @override
+  String get calendar => 'Calendar';
+
+  @override
+  String get calendarNote => 'Tap a day you missed to play it.';
+
+  @override
+  String get calendarOnDay => 'Solved on the day';
+
+  @override
+  String get calendarLate => 'Solved later';
+
+  @override
+  String get monthComplete => 'Month complete!';
+
+  @override
   String get leaderboardToday => 'Today';
 
   @override

@@ -6,11 +6,13 @@
 import 'dart:io';
 import 'dart:ui' as ui;
 
+import 'package:binario/core/daily.dart';
 import 'package:binario/core/levels.dart';
 import 'package:binario/core/model.dart';
 import 'package:binario/game/daily_controller.dart';
 import 'package:binario/game/daily_service.dart';
 import 'package:binario/game/game_controller.dart';
+import 'package:binario/game/progress.dart';
 import 'package:binario/storage/game_storage.dart';
 import 'package:binario/ui/app.dart';
 import 'package:flutter/rendering.dart';
@@ -203,6 +205,25 @@ Future<void> _captureDaily(WidgetTester tester, {String lang = 'tr'}) async {
   container.dispose();
 }
 
+/// The calendar in a month with days solved on time and later.
+Future<void> _captureCalendar(WidgetTester tester, {String lang = 'tr'}) async {
+  final now = DateTime.utc(2027, 1, 24, 12);
+  final container = _container(dark: true, lang: lang, clock: () => now);
+  final progress = container.read(progressProvider.notifier);
+  for (var d = 1; d <= 23; d++) {
+    if (d % 9 == 0 || d == 14) continue;
+    progress.dailySolved(DailyDay(2027, 1, d), late: d % 5 == 0);
+  }
+  final key = GlobalKey();
+  await _pumpApp(tester, container, key);
+  await tester.pump(const Duration(seconds: 1));
+  await tester.tap(find.byKey(const ValueKey('calendar-button')));
+  await _shot(tester, key, 'calendar', lang: lang);
+
+  await tester.pumpWidget(const SizedBox());
+  container.dispose();
+}
+
 void main() {
   setUpAll(() async {
     Directory(_out).createSync(recursive: true);
@@ -254,6 +275,10 @@ void main() {
     testWidgets(
       '$lang daily and shop',
       (tester) => _captureDaily(tester, lang: lang),
+    );
+    testWidgets(
+      'calendar ($lang)',
+      (tester) => _captureCalendar(tester, lang: lang),
     );
   }
 }

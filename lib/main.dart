@@ -22,6 +22,7 @@ import 'game/reminders.dart';
 import 'game/store_prompts.dart';
 import 'storage/game_storage.dart';
 import 'ui/app.dart';
+import 'ui/duel_ui.dart';
 import 'ui/haptics.dart';
 import 'ui/sound.dart';
 
@@ -41,6 +42,7 @@ import 'ui/sound.dart';
 /// Google Play's, on Android only.
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  IncomingDuel.listen();
   final storage = await SharedPreferencesStorage.open();
   final android = Platform.isAndroid;
   if (android) await _startFirebase();

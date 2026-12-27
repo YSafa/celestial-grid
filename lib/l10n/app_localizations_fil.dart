@@ -874,6 +874,51 @@ class AppLocalizationsFil extends AppLocalizations {
   String get share => 'Ibahagi';
 
   @override
+  String get duel => 'Duwelo';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Nalutas ng kaibigan mo ang level $level sa $time. Matatalo mo ba siya?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Nalutas ko ang level $level sa $time. Talunin mo ako!';
+  }
+
+  @override
+  String get duelBeatMe => 'Talunin mo ako!';
+
+  @override
+  String duelWon(String time) {
+    return 'Natalo mo ang kaibigan mo! Oras niya: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Mas mabilis ang kaibigan mo: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Pampasaya lang: walang alikabok ng bituin, rekord, o streak.';
+
+  @override
+  String get calendar => 'Kalendaryo';
+
+  @override
+  String get calendarNote => 'I-tap ang araw na nakaligtaan mo para laruin.';
+
+  @override
+  String get calendarOnDay => 'Nalutas sa mismong araw';
+
+  @override
+  String get calendarLate => 'Nalutas pagkatapos';
+
+  @override
+  String get monthComplete => 'Kumpleto ang buwan!';
+
+  @override
   String get leaderboardToday => 'Ngayon';
 
   @override

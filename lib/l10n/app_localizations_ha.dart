@@ -873,6 +873,51 @@ class AppLocalizationsHa extends AppLocalizations {
   String get share => 'Raba';
 
   @override
+  String get duel => 'Karawa';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Abokinka ya warware mataki $level cikin $time. Za ka iya doke shi?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Na warware mataki $level cikin $time. Ka doke ni!';
+  }
+
+  @override
+  String get duelBeatMe => 'Ka doke ni!';
+
+  @override
+  String duelWon(String time) {
+    return 'Ka doke abokinka! Lokacinsa: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Abokinka ya fi sauri: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Don nishaɗi kawai: babu ƙurar taurari, bajinta ko jeri.';
+
+  @override
+  String get calendar => 'Kalanda';
+
+  @override
+  String get calendarNote => 'Taɓa ranar da ka rasa don ka buga ta.';
+
+  @override
+  String get calendarOnDay => 'An warware a ranar';
+
+  @override
+  String get calendarLate => 'An warware daga baya';
+
+  @override
+  String get monthComplete => 'Wata ya cika!';
+
+  @override
   String get leaderboardToday => 'Yau';
 
   @override

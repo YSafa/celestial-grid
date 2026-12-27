@@ -69,6 +69,12 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
   da uygulamayı "arka plana" atar, kurulum oyunu kapatır). Yorum: günlük kazanma/rekor, 15 çözüm + 3 gün, sürümde bir kez
 - Sakin mod (Ayarlar, `AppSettings.calmMode`): bölümde süre/hamle görünmez, rekor yazılmaz; bölüm, toz, ipucu hakları, reklam
   ve sıralama aynı; sınırsız ipucu yok; günlük etkilenmez
+- Serbest oyun (`game/free_game.dart`): düello ve geçmiş günlük; toz/rekor/ilerleme/seri/reklam yok, kaydedilmez, günlüğün
+  ücretsiz hakları. Düello (`core/duel.dart`; "Meydan okuma" zor bölümün adı, karıştırma): bağlantı
+  `ysafa.github.io/celestial-grid/duel/?l=&t=&m=`, sayfası `docs/duel/`; Android'in açması için `YSafa.github.io` deposunda
+  `.well-known/assetlinks.json` (Play + yükleme imzası; imza dönerse ekle). Adlı rota yok: ilk rota hep ana menü
+- Takvim (`core/daily_calendar.dart`, `ui/calendar_screen.dart`): gününde çözülen yıldız, sonradan ay, tam ay madalya. Günler
+  `Progress.solvedDays/lateDays` (bulut kaydıyla gider), gününde çözülenler sunucudan da tamamlanır. İlk gün 2026-12-06
 - Paylaşma `ui/share_result.dart`: 1080x1080 görsel (kullanıcının seçtiği tasarım: yıldız + ay, büyük süre; `ShareCard`, ekran dışında `ui/widget_image.dart` çizer) + kısa not ve
   Play linki; görsel olmazsa düz metin. Tahta asla paylaşılmaz (cevap olur). Sıralamalar önce son görüleni gösterir
   (`game/board_cache.dart`), profil değişince silinir

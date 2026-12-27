@@ -868,6 +868,51 @@ class AppLocalizationsKa extends AppLocalizations {
   String get share => 'გაზიარება';
 
   @override
+  String get duel => 'დუელი';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'შენმა მეგობარმა დონე $level $time-ში ამოხსნა. შეძლებ აჯობო?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'დონე $level $time-ში ამოვხსენი. მაჯობე!';
+  }
+
+  @override
+  String get duelBeatMe => 'მაჯობე!';
+
+  @override
+  String duelWon(String time) {
+    return 'მეგობარს აჯობე! მისი დრო: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'მეგობარი უფრო სწრაფი იყო: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'მხოლოდ გასართობად: ვარსკვლავის მტვრის, რეკორდისა და სერიის გარეშე.';
+
+  @override
+  String get calendar => 'კალენდარი';
+
+  @override
+  String get calendarNote => 'შეეხე გამოტოვებულ დღეს და ითამაშე.';
+
+  @override
+  String get calendarOnDay => 'ამოხსნილია იმავე დღეს';
+
+  @override
+  String get calendarLate => 'ამოხსნილია მოგვიანებით';
+
+  @override
+  String get monthComplete => 'თვე დასრულებულია!';
+
+  @override
   String get leaderboardToday => 'დღეს';
 
   @override

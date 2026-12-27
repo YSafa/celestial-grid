@@ -877,6 +877,51 @@ class AppLocalizationsVi extends AppLocalizations {
   String get share => 'Chia sẻ';
 
   @override
+  String get duel => 'Thách đấu';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Bạn của bạn đã giải màn $level trong $time. Bạn có thể vượt qua không?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Mình đã giải màn $level trong $time. Hãy vượt qua mình!';
+  }
+
+  @override
+  String get duelBeatMe => 'Hãy vượt qua mình!';
+
+  @override
+  String duelWon(String time) {
+    return 'Bạn đã thắng! Thời gian của bạn kia: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Bạn của bạn nhanh hơn: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Chỉ để giải trí: không có bụi sao, kỷ lục hay chuỗi ngày.';
+
+  @override
+  String get calendar => 'Lịch';
+
+  @override
+  String get calendarNote => 'Chạm vào ngày bạn đã lỡ để chơi.';
+
+  @override
+  String get calendarOnDay => 'Giải đúng ngày';
+
+  @override
+  String get calendarLate => 'Giải sau đó';
+
+  @override
+  String get monthComplete => 'Hoàn thành cả tháng!';
+
+  @override
   String get leaderboardToday => 'Hôm nay';
 
   @override

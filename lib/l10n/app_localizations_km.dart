@@ -872,6 +872,51 @@ class AppLocalizationsKm extends AppLocalizations {
   String get share => 'ចែករំលែក';
 
   @override
+  String get duel => 'ការប្រកួត';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'មិត្តរបស់អ្នកបានដោះស្រាយកម្រិត $level ក្នុង $time។ តើអ្នកអាចឈ្នះបានទេ?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ខ្ញុំបានដោះស្រាយកម្រិត $level ក្នុង $time។ ឈ្នះខ្ញុំទៅ!';
+  }
+
+  @override
+  String get duelBeatMe => 'ឈ្នះខ្ញុំទៅ!';
+
+  @override
+  String duelWon(String time) {
+    return 'អ្នកឈ្នះមិត្តហើយ! ពេលវេលារបស់គេ៖ $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'មិត្តរបស់អ្នកលឿនជាង៖ $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'សម្រាប់កម្សាន្តប៉ុណ្ណោះ៖ គ្មានធូលីផ្កាយ កំណត់ត្រា ឬស៊េរីទេ។';
+
+  @override
+  String get calendar => 'ប្រតិទិន';
+
+  @override
+  String get calendarNote => 'ចុចថ្ងៃដែលអ្នកខកខាន ដើម្បីលេង។';
+
+  @override
+  String get calendarOnDay => 'ដោះស្រាយក្នុងថ្ងៃនោះ';
+
+  @override
+  String get calendarLate => 'ដោះស្រាយពេលក្រោយ';
+
+  @override
+  String get monthComplete => 'ខែនេះបានបញ្ចប់!';
+
+  @override
   String get leaderboardToday => 'ថ្ងៃនេះ';
 
   @override

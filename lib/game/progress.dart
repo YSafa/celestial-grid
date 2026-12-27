@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../core/daily.dart';
 import '../storage/game_storage.dart';
 
 export '../storage/game_storage.dart' show Progress;
@@ -43,7 +44,35 @@ class ProgressController extends Notifier<Progress> {
       fewestMovesLevel: record ? level : p.fewestMovesLevel,
       totalMoves: p.totalMoves + (moves ?? 0),
       movesRecorded: p.movesRecorded + (moves == null ? 0 : 1),
+      solvedDays: p.solvedDays,
+      lateDays: p.lateDays,
     );
+    ref.read(storageProvider).saveProgress(state);
+  }
+
+  /// Marks the daily puzzle of [day] on the calendar as solved on its day,
+  /// or [late]: from the calendar afterwards.
+  void dailySolved(DailyDay day, {bool late = false}) => late
+      ? _saveDays(lateDays: {...state.lateDays, day.key})
+      : _saveDays(solvedDays: {...state.solvedDays, day.key});
+
+  /// Adds [days] that the server knows were solved on their day.
+  void mergeSolvedDays(Set<DailyDay> days) =>
+      _saveDays(solvedDays: {...state.solvedDays, for (final d in days) d.key});
+
+  /// Saves the calendar if it gained a day (days are never taken away).
+  void _saveDays({Set<String>? solvedDays, Set<String>? lateDays}) {
+    final solved = solvedDays ?? state.solvedDays;
+    final late = lateDays ?? state.lateDays;
+    if (solved.length == state.solvedDays.length &&
+        late.length == state.lateDays.length) {
+      return;
+    }
+    state = Progress.fromJson({
+      ...state.toJson(),
+      'solvedDays': solved.toList(),
+      'lateDays': late.toList(),
+    });
     ref.read(storageProvider).saveProgress(state);
   }
 

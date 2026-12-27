@@ -879,6 +879,52 @@ class AppLocalizationsNb extends AppLocalizations {
   String get share => 'Del';
 
   @override
+  String get duel => 'Duell';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Vennen din løste brett $level på $time. Klarer du å slå det?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Jeg løste brett $level på $time. Slå meg!';
+  }
+
+  @override
+  String get duelBeatMe => 'Slå meg!';
+
+  @override
+  String duelWon(String time) {
+    return 'Du slo vennen din! Tiden deres: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Vennen din var raskere: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Bare for moro skyld: ingen stjernestøv, rekorder eller rekke.';
+
+  @override
+  String get calendar => 'Kalender';
+
+  @override
+  String get calendarNote =>
+      'Trykk på en dag du gikk glipp av, for å spille den.';
+
+  @override
+  String get calendarOnDay => 'Løst på dagen';
+
+  @override
+  String get calendarLate => 'Løst senere';
+
+  @override
+  String get monthComplete => 'Måneden er fullført!';
+
+  @override
   String get leaderboardToday => 'I dag';
 
   @override

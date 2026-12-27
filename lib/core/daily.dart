@@ -85,6 +85,9 @@ class DailyDay implements Comparable<DailyDay> {
 /// The fixed numbers of the daily rules (dust amounts live in
 /// `game/economy.dart`).
 abstract final class DailyRules {
+  /// The first day that had a puzzle.
+  static final firstDay = DailyDay(2026, 12, 6);
+
   /// After a day ends, results of that day are still accepted this long.
   static const lateWindow = Duration(hours: 1);
 

@@ -1293,6 +1293,78 @@ abstract class AppLocalizations {
   /// **'Paylaş'**
   String get share;
 
+  /// No description provided for @duel.
+  ///
+  /// In tr, this message translates to:
+  /// **'Düello'**
+  String get duel;
+
+  /// No description provided for @duelInvite.
+  ///
+  /// In tr, this message translates to:
+  /// **'Arkadaşın {level}. bölümü {time} sürede çözdü. Onu geçebilir misin?'**
+  String duelInvite(int level, String time);
+
+  /// No description provided for @duelShare.
+  ///
+  /// In tr, this message translates to:
+  /// **'{level}. bölümü {time} sürede çözdüm. Geç beni!'**
+  String duelShare(int level, String time);
+
+  /// No description provided for @duelBeatMe.
+  ///
+  /// In tr, this message translates to:
+  /// **'Geç beni!'**
+  String get duelBeatMe;
+
+  /// No description provided for @duelWon.
+  ///
+  /// In tr, this message translates to:
+  /// **'Arkadaşını geçtin! Onun süresi: {time}'**
+  String duelWon(String time);
+
+  /// No description provided for @duelLost.
+  ///
+  /// In tr, this message translates to:
+  /// **'Arkadaşın daha hızlıydı: {time}'**
+  String duelLost(String time);
+
+  /// No description provided for @freePlayNote.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sadece eğlencesine: yıldız tozu, rekor ve seri kazandırmaz.'**
+  String get freePlayNote;
+
+  /// No description provided for @calendar.
+  ///
+  /// In tr, this message translates to:
+  /// **'Takvim'**
+  String get calendar;
+
+  /// No description provided for @calendarNote.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kaçırdığın bir güne dokunup oyna.'**
+  String get calendarNote;
+
+  /// No description provided for @calendarOnDay.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gününde çözüldü'**
+  String get calendarOnDay;
+
+  /// No description provided for @calendarLate.
+  ///
+  /// In tr, this message translates to:
+  /// **'Sonradan çözüldü'**
+  String get calendarLate;
+
+  /// No description provided for @monthComplete.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ay tamamlandı!'**
+  String get monthComplete;
+
   /// No description provided for @leaderboardToday.
   ///
   /// In tr, this message translates to:

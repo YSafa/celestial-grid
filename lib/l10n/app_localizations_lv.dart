@@ -868,6 +868,51 @@ class AppLocalizationsLv extends AppLocalizations {
   String get share => 'Kopīgot';
 
   @override
+  String get duel => 'Duelis';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'Tavs draugs atrisināja līmeni $level $time laikā. Vai vari ātrāk?';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'Es atrisināju līmeni $level $time laikā. Uzvari mani!';
+  }
+
+  @override
+  String get duelBeatMe => 'Uzvari mani!';
+
+  @override
+  String duelWon(String time) {
+    return 'Tu uzvarēji draugu! Viņa laiks: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'Draugs bija ātrāks: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'Tikai priekam: bez zvaigžņu putekļiem, rekordiem un sērijas.';
+
+  @override
+  String get calendar => 'Kalendārs';
+
+  @override
+  String get calendarNote => 'Pieskaries izlaistai dienai, lai to spēlētu.';
+
+  @override
+  String get calendarOnDay => 'Atrisināts tajā dienā';
+
+  @override
+  String get calendarLate => 'Atrisināts vēlāk';
+
+  @override
+  String get monthComplete => 'Mēnesis pabeigts!';
+
+  @override
   String get leaderboardToday => 'Šodien';
 
   @override

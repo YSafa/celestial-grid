@@ -19,6 +19,8 @@ class Progress {
     this.fewestMovesLevel,
     this.totalMoves = 0,
     this.movesRecorded = 0,
+    this.solvedDays = const {},
+    this.lateDays = const {},
   });
 
   /// The level the main menu offers next (highest unlocked level).
@@ -55,6 +57,12 @@ class Progress {
   /// Solves whose moves were counted (solves before move tracking are not).
   final int movesRecorded;
 
+  /// Daily puzzles solved on their day (`DailyDay.key`), for the calendar.
+  final Set<String> solvedDays;
+
+  /// Daily puzzles solved later, from the calendar.
+  final Set<String> lateDays;
+
   /// Average solve time, or `null` before the first solve.
   Duration? get averageTime =>
       solvedCount == 0 ? null : totalTime ~/ solvedCount;
@@ -75,10 +83,15 @@ class Progress {
     'fewestMovesLevel': fewestMovesLevel,
     'totalMoves': totalMoves,
     'movesRecorded': movesRecorded,
+    if (solvedDays.isNotEmpty) 'solvedDays': solvedDays.toList()..sort(),
+    if (lateDays.isNotEmpty) 'lateDays': lateDays.toList()..sort(),
   };
 
   factory Progress.fromJson(Map<String, Object?> json) {
     final best = json['bestSeconds'] as int?;
+    Set<String> days(String key) => {
+      ...?(json[key] as List<Object?>?)?.whereType<String>(),
+    };
     return Progress(
       currentLevel: json['currentLevel'] as int? ?? 1,
       solvedCount: json['solvedCount'] as int? ?? 0,
@@ -91,6 +104,8 @@ class Progress {
       fewestMovesLevel: json['fewestMovesLevel'] as int?,
       totalMoves: json['totalMoves'] as int? ?? 0,
       movesRecorded: json['movesRecorded'] as int? ?? 0,
+      solvedDays: days('solvedDays'),
+      lateDays: days('lateDays'),
     );
   }
 }

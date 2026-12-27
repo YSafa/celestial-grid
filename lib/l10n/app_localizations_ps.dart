@@ -872,6 +872,51 @@ class AppLocalizationsPs extends AppLocalizations {
   String get share => 'شریکول';
 
   @override
+  String get duel => 'سیالي';
+
+  @override
+  String duelInvite(int level, String time) {
+    return 'ستا ملګري پړاو $level په $time کې حل کړ. ته یې ماتولی شې؟';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return 'ما پړاو $level په $time کې حل کړ. ما مات کړه!';
+  }
+
+  @override
+  String get duelBeatMe => 'ما مات کړه!';
+
+  @override
+  String duelWon(String time) {
+    return 'خپل ملګری دې مات کړ! د هغه وخت: $time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return 'ستا ملګری ګړندی و: $time';
+  }
+
+  @override
+  String get freePlayNote =>
+      'یوازې د ساتېرۍ لپاره: د ستورو دوړې، ریکارډ او لړۍ نشته.';
+
+  @override
+  String get calendar => 'کلیزه';
+
+  @override
+  String get calendarNote => 'پاتې شوې ورځ ووهه او ولوبېږه.';
+
+  @override
+  String get calendarOnDay => 'په هماغه ورځ حل شوی';
+
+  @override
+  String get calendarLate => 'وروسته حل شوی';
+
+  @override
+  String get monthComplete => 'میاشت بشپړه شوه!';
+
+  @override
   String get leaderboardToday => 'نن';
 
   @override

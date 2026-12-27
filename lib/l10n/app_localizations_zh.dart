@@ -825,6 +825,50 @@ class AppLocalizationsZh extends AppLocalizations {
   String get share => '分享';
 
   @override
+  String get duel => '对决';
+
+  @override
+  String duelInvite(int level, String time) {
+    return '你的朋友用 $time 完成了第$level关。你能超过吗？';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '我用 $time 完成了第$level关。来超过我吧！';
+  }
+
+  @override
+  String get duelBeatMe => '来超过我吧！';
+
+  @override
+  String duelWon(String time) {
+    return '你赢了朋友！对方用时：$time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return '你的朋友更快：$time';
+  }
+
+  @override
+  String get freePlayNote => '仅供娱乐：没有星尘、纪录或连胜。';
+
+  @override
+  String get calendar => '日历';
+
+  @override
+  String get calendarNote => '点击错过的日子即可游玩。';
+
+  @override
+  String get calendarOnDay => '当天完成';
+
+  @override
+  String get calendarLate => '之后完成';
+
+  @override
+  String get monthComplete => '本月全部完成！';
+
+  @override
   String get leaderboardToday => '今天';
 
   @override
@@ -1949,6 +1993,50 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get share => '分享';
+
+  @override
+  String get duel => '對決';
+
+  @override
+  String duelInvite(int level, String time) {
+    return '你的朋友用 $time 完成了第$level關。你能超越嗎？';
+  }
+
+  @override
+  String duelShare(int level, String time) {
+    return '我用 $time 完成了第$level關。來超越我吧！';
+  }
+
+  @override
+  String get duelBeatMe => '來超越我吧！';
+
+  @override
+  String duelWon(String time) {
+    return '你贏了朋友！對方用時：$time';
+  }
+
+  @override
+  String duelLost(String time) {
+    return '你的朋友更快：$time';
+  }
+
+  @override
+  String get freePlayNote => '僅供娛樂：沒有星塵、紀錄或連勝。';
+
+  @override
+  String get calendar => '日曆';
+
+  @override
+  String get calendarNote => '點選錯過的日子即可遊玩。';
+
+  @override
+  String get calendarOnDay => '當天完成';
+
+  @override
+  String get calendarLate => '之後完成';
+
+  @override
+  String get monthComplete => '本月全部完成！';
 
   @override
   String get leaderboardToday => '今天';

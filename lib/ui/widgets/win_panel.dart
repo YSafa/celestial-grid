@@ -264,6 +264,7 @@ class WinActions extends StatelessWidget {
     required this.onNext,
     required this.onMenu,
     this.onWatchAd,
+    this.onDuel,
     this.nextLabel,
   });
 
@@ -276,6 +277,10 @@ class WinActions extends StatelessWidget {
 
   /// Doubles the solve's dust by watching an ad; `null` hides the button.
   final VoidCallback? onWatchAd;
+
+  /// Sends the solve to a friend as a duel: a small button next to the menu
+  /// one; `null` hides it.
+  final VoidCallback? onDuel;
 
   @override
   Widget build(BuildContext context) {
@@ -330,24 +335,53 @@ class WinActions extends StatelessWidget {
           ),
         ],
         const SizedBox(height: 10),
-        OutlinedButton(
-          key: const ValueKey('win-menu'),
-          style: OutlinedButton.styleFrom(
-            backgroundColor: c.glassFill,
-            side: BorderSide(color: c.glassBorder),
-            padding: const EdgeInsets.symmetric(vertical: 14),
-            shape: shape,
-          ),
-          onPressed: onMenu,
-          child: Text(
-            context.s.upper(context.s.mainMenu),
-            style: AppTheme.text(
-              size: 14,
-              weight: 500,
-              spacing: 0.1,
-              color: c.textMuted,
+        Row(
+          children: [
+            Expanded(
+              child: OutlinedButton(
+                key: const ValueKey('win-menu'),
+                style: OutlinedButton.styleFrom(
+                  backgroundColor: c.glassFill,
+                  side: BorderSide(color: c.glassBorder),
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  shape: shape,
+                ),
+                onPressed: onMenu,
+                child: Text(
+                  context.s.upper(context.s.mainMenu),
+                  style: AppTheme.text(
+                    size: 14,
+                    weight: 500,
+                    spacing: 0.1,
+                    color: c.textMuted,
+                  ),
+                ),
+              ),
             ),
-          ),
+            if (onDuel != null) ...[
+              const SizedBox(width: 10),
+              OutlinedButton(
+                key: const ValueKey('send-duel'),
+                style: OutlinedButton.styleFrom(
+                  backgroundColor: c.purple.withValues(alpha: 0.08),
+                  side: BorderSide(color: c.purple.withValues(alpha: 0.45)),
+                  padding: const EdgeInsets.symmetric(vertical: 14),
+                  minimumSize: const Size(64, 0),
+                  shape: shape,
+                ),
+                onPressed: onDuel,
+                child: Tooltip(
+                  message: context.s.duel,
+                  child: Icon(
+                    Icons.share_outlined,
+                    size: 20,
+                    color: c.purple,
+                    semanticLabel: context.s.duel,
+                  ),
+                ),
+              ),
+            ],
+          ],
         ),
       ],
     );

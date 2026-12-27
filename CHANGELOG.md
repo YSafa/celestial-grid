@@ -6,6 +6,17 @@ Player-facing changes of Celestial Grid, newest first. Versions follow
 `+` in `pubspec.yaml` goes up by one for every APK/AAB that leaves the
 computer. Work that is not in a shared build yet goes under *Unreleased*.
 
+## 2.2.0 — 2026-12-27
+
+### Added
+- Duels: after a level, the share button sends a friend a picture and a link
+  ("I solved level 84 in 1:12, beat me"). The link opens the same puzzle in
+  the friend's game, whatever level they are on, and compares the times. It
+  gives no dust, records or progress. Without the game it leads to Google Play.
+- Calendar: every daily puzzle month by month, with a star for a day solved
+  on time and a moon for one solved later. Missed days can be played for fun
+  (no streak, leaderboard or prize); a full month gets a medal.
+
 ## 2.1.3 — 2026-12-27
 
 ### Added
