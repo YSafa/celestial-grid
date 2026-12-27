@@ -902,6 +902,40 @@ class AppLocalizationsJv extends AppLocalizations {
       'Mung kanggo seneng-seneng: tanpa bledug lintang, rekor, utawa runtutan.';
 
   @override
+  String get sky => 'Langit';
+
+  @override
+  String get skyNote =>
+      'Saben level sing rampung nguripake lintang siji, saben 10 level siji rasi lintang.';
+
+  @override
+  String get constellationDone => 'Rasi lintang rampung!';
+
+  @override
+  String get story1 => 'Para pelaut nemokake dalan maneh.';
+
+  @override
+  String get story2 => 'Manuk-manuk wiwit mabur ing wayah bengi.';
+
+  @override
+  String get story3 => 'Bocah-bocah nyuwun maneh marang lintang.';
+
+  @override
+  String get story4 => 'Rembulan bali marang kanca lawase.';
+
+  @override
+  String get story5 => 'Pepeteng mundur ing mburi cakrawala.';
+
+  @override
+  String get story6 => 'Donya sing adoh wis weruh cahyamu.';
+
+  @override
+  String get story7 => 'Langit nembang maneh.';
+
+  @override
+  String get story8 => 'Kabeh lintang sumunar. Langit iki saiki duwekmu.';
+
+  @override
   String get calendar => 'Tanggalan';
 
   @override

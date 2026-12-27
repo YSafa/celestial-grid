@@ -881,6 +881,39 @@ class AppLocalizationsAm extends AppLocalizations {
   String get freePlayNote => 'ለመዝናናት ብቻ፦ የኮከብ አቧራ፣ ሪከርድ ወይም ተከታታይ የለም።';
 
   @override
+  String get sky => 'ሰማይ';
+
+  @override
+  String get skyNote => 'የሚፈቱት እያንዳንዱ ደረጃ ኮከብ ያበራል፤ 10 ደረጃዎች ደግሞ የኮከቦች ስብስብ።';
+
+  @override
+  String get constellationDone => 'የኮከቦች ስብስብ ተጠናቋል!';
+
+  @override
+  String get story1 => 'መርከበኞች እንደገና መንገዳቸውን አገኙ።';
+
+  @override
+  String get story2 => 'ወፎች በሌሊት መብረር ጀመሩ።';
+
+  @override
+  String get story3 => 'ልጆች እንደገና በኮከቦች ይመኛሉ።';
+
+  @override
+  String get story4 => 'ጨረቃ ወደ ድሮ ጓደኞቿ ተመለሰች።';
+
+  @override
+  String get story5 => 'ጨለማው ከአድማስ ጀርባ ሸሸ።';
+
+  @override
+  String get story6 => 'ሩቅ ዓለማት ብርሃንዎን አዩ።';
+
+  @override
+  String get story7 => 'ሰማዩ እንደገና ይዘምራል።';
+
+  @override
+  String get story8 => 'ሁሉም ኮከቦች በርተዋል። ይህ ሰማይ አሁን የእርስዎ ነው።';
+
+  @override
   String get calendar => 'ቀን መቁጠሪያ';
 
   @override

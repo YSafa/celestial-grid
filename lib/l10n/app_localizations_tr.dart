@@ -911,6 +911,40 @@ class AppLocalizationsTr extends AppLocalizations {
       'Sadece eğlencesine: yıldız tozu, rekor ve seri kazandırmaz.';
 
   @override
+  String get sky => 'Gökyüzü';
+
+  @override
+  String get skyNote =>
+      'Çözdüğün her bölüm bir yıldız yakar, 10 bölüm bir takımyıldız.';
+
+  @override
+  String get constellationDone => 'Takımyıldız tamamlandı!';
+
+  @override
+  String get story1 => 'Denizciler yeniden yolunu buldu.';
+
+  @override
+  String get story2 => 'Kuşlar geceleri uçmaya başladı.';
+
+  @override
+  String get story3 => 'Çocuklar yine yıldızlardan dilek tutuyor.';
+
+  @override
+  String get story4 => 'Ay, eski dostlarına kavuştu.';
+
+  @override
+  String get story5 => 'Karanlık ufkun arkasına çekildi.';
+
+  @override
+  String get story6 => 'Uzak dünyalar ışığını gördü.';
+
+  @override
+  String get story7 => 'Gökyüzü yeniden şarkı söylüyor.';
+
+  @override
+  String get story8 => 'Bütün yıldızlar yandı. Bu gökyüzü artık senin.';
+
+  @override
   String get calendar => 'Takvim';
 
   @override

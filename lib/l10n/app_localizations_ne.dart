@@ -899,6 +899,40 @@ class AppLocalizationsNe extends AppLocalizations {
       'रमाइलोका लागि मात्र: ताराको धुलो, कीर्तिमान वा शृङ्खला छैन।';
 
   @override
+  String get sky => 'आकाश';
+
+  @override
+  String get skyNote =>
+      'तपाईंले हल गरेको हरेक तहले एउटा तारा बाल्छ, हरेक 10 तहले एउटा तारामण्डल।';
+
+  @override
+  String get constellationDone => 'तारामण्डल पूरा भयो!';
+
+  @override
+  String get story1 => 'नाविकहरूले फेरि बाटो भेटे।';
+
+  @override
+  String get story2 => 'चराहरू राति उड्न थाले।';
+
+  @override
+  String get story3 => 'बालबालिका फेरि तारासँग कामना गर्छन्।';
+
+  @override
+  String get story4 => 'चन्द्रमा पुराना साथीहरूकहाँ फर्कियो।';
+
+  @override
+  String get story5 => 'अँध्यारो क्षितिजपारि हट्यो।';
+
+  @override
+  String get story6 => 'टाढाका संसारले तपाईंको उज्यालो देखे।';
+
+  @override
+  String get story7 => 'आकाश फेरि गाइरहेको छ।';
+
+  @override
+  String get story8 => 'सबै तारा चम्किरहेका छन्। यो आकाश अब तपाईंको हो।';
+
+  @override
   String get calendar => 'पात्रो';
 
   @override

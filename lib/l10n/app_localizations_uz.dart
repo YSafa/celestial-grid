@@ -903,6 +903,40 @@ class AppLocalizationsUz extends AppLocalizations {
       'Faqat ko\'ngil uchun: yulduz changi, rekord va seriya yo\'q.';
 
   @override
+  String get sky => 'Osmon';
+
+  @override
+  String get skyNote =>
+      'Yechilgan har bir bosqich bitta yulduzni, har 10 bosqich bitta yulduz turkumini yoqadi.';
+
+  @override
+  String get constellationDone => 'Yulduz turkumi tugallandi!';
+
+  @override
+  String get story1 => 'Dengizchilar yana yo\'lini topdi.';
+
+  @override
+  String get story2 => 'Qushlar tunda ucha boshladi.';
+
+  @override
+  String get story3 => 'Bolalar yana yulduzlarga qarab tilak tilaydi.';
+
+  @override
+  String get story4 => 'Oy eski do\'stlariga qaytdi.';
+
+  @override
+  String get story5 => 'Zulmat ufq ortiga chekindi.';
+
+  @override
+  String get story6 => 'Uzoq olamlar nuringizni ko\'rdi.';
+
+  @override
+  String get story7 => 'Osmon yana kuylamoqda.';
+
+  @override
+  String get story8 => 'Barcha yulduzlar porlamoqda. Bu osmon endi sizniki.';
+
+  @override
   String get calendar => 'Taqvim';
 
   @override

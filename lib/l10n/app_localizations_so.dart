@@ -902,6 +902,41 @@ class AppLocalizationsSo extends AppLocalizations {
       'Madadaalo kaliya: ma jiraan boodhka xiddigaha, rikoodh ama taxane.';
 
   @override
+  String get sky => 'Cirka';
+
+  @override
+  String get skyNote =>
+      'Heer kasta oo aad xalliso wuxuu shidaa xiddig, 10kii heerba koox xiddigo.';
+
+  @override
+  String get constellationDone => 'Kooxda xiddigaha waa dhammaatay!';
+
+  @override
+  String get story1 => 'Badmaaxyadu waddadoodii ayay mar kale heleen.';
+
+  @override
+  String get story2 => 'Shimbiruhu habeenkii ayay duulaan bilaabeen.';
+
+  @override
+  String get story3 => 'Carruurtu mar kale ayay xiddigaha wax ka rajeeyaan.';
+
+  @override
+  String get story4 => 'Dayaxu wuxuu ku noqday saaxiibbadiisii hore.';
+
+  @override
+  String get story5 => 'Mugdigu wuxuu gaday cirifka gadaashiisa.';
+
+  @override
+  String get story6 => 'Adduunyo fog ayaa arkay iftiinkaaga.';
+
+  @override
+  String get story7 => 'Cirku mar kale ayuu heesayaa.';
+
+  @override
+  String get story8 =>
+      'Xiddigaha oo dhan way ifayaan. Cirkani hadda waa kaaga.';
+
+  @override
   String get calendar => 'Jadwalka taariikhda';
 
   @override

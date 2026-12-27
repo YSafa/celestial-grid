@@ -903,6 +903,40 @@ class AppLocalizationsHy extends AppLocalizations {
       'Միայն զվարճանքի համար՝ առանց աստղափոշու, ռեկորդների և շարքի։';
 
   @override
+  String get sky => 'Երկինք';
+
+  @override
+  String get skyNote =>
+      'Յուրաքանչյուր լուծված մակարդակ մի աստղ է վառում, ամեն 10 մակարդակ՝ մի համաստեղություն։';
+
+  @override
+  String get constellationDone => 'Համաստեղությունն ավարտված է';
+
+  @override
+  String get story1 => 'Նավաստիները կրկին գտան իրենց ճանապարհը։';
+
+  @override
+  String get story2 => 'Թռչունները սկսեցին թռչել գիշերով։';
+
+  @override
+  String get story3 => 'Երեխաները կրկին երազանք են պահում աստղերին նայելով։';
+
+  @override
+  String get story4 => 'Լուսինը կրկին հին ընկերների մեջ է։';
+
+  @override
+  String get story5 => 'Խավարը նահանջեց հորիզոնից այն կողմ։';
+
+  @override
+  String get story6 => 'Հեռավոր աշխարհները տեսան քո լույսը։';
+
+  @override
+  String get story7 => 'Երկինքը կրկին երգում է։';
+
+  @override
+  String get story8 => 'Բոլոր աստղերը փայլում են։ Այս երկինքն այժմ քոնն է։';
+
+  @override
   String get calendar => 'Օրացույց';
 
   @override

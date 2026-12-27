@@ -144,10 +144,7 @@ void main() {
                               const SizedBox(height: 18),
                               const FittedBox(
                                 fit: BoxFit.scaleDown,
-                                child: GradientTitle(
-                                  appTitle,
-                                  size: 50,
-                                ),
+                                child: GradientTitle(appTitle, size: 50),
                               ),
                               const SizedBox(height: 16),
                               Text(

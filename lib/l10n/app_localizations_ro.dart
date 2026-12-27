@@ -912,6 +912,40 @@ class AppLocalizationsRo extends AppLocalizations {
       'Doar de distracție: fără praf de stele, recorduri sau serie.';
 
   @override
+  String get sky => 'Cer';
+
+  @override
+  String get skyNote =>
+      'Fiecare nivel rezolvat aprinde o stea, iar la fiecare 10 niveluri o constelație.';
+
+  @override
+  String get constellationDone => 'Constelație completă!';
+
+  @override
+  String get story1 => 'Marinarii își regăsesc drumul.';
+
+  @override
+  String get story2 => 'Păsările au început să zboare noaptea.';
+
+  @override
+  String get story3 => 'Copiii își pun din nou dorințe la stele.';
+
+  @override
+  String get story4 => 'Luna e din nou printre vechi prieteni.';
+
+  @override
+  String get story5 => 'Întunericul s-a retras dincolo de orizont.';
+
+  @override
+  String get story6 => 'Lumi îndepărtate ți-au văzut lumina.';
+
+  @override
+  String get story7 => 'Cerul cântă din nou.';
+
+  @override
+  String get story8 => 'Toate stelele strălucesc. Cerul acesta e acum al tău.';
+
+  @override
   String get calendar => 'Calendar';
 
   @override

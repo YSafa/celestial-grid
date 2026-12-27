@@ -902,6 +902,40 @@ class AppLocalizationsYo extends AppLocalizations {
       'Fún ìgbádùn nìkan: kò sí eruku ìràwọ̀, àkọsílẹ̀ tàbí ọ̀wọ́.';
 
   @override
+  String get sky => 'Ojú ọ̀run';
+
+  @override
+  String get skyNote =>
+      'Ìpele kọ̀ọ̀kan tí o yanjú ń tan ìràwọ̀ kan, ìpele 10 kọ̀ọ̀kan ń tan àkójọ ìràwọ̀.';
+
+  @override
+  String get constellationDone => 'Àkójọ ìràwọ̀ ti parí!';
+
+  @override
+  String get story1 => 'Àwọn atukọ̀ ti tún rí ọ̀nà wọn.';
+
+  @override
+  String get story2 => 'Àwọn ẹyẹ ti bẹ̀rẹ̀ sí í fò lóru.';
+
+  @override
+  String get story3 => 'Àwọn ọmọdé tún ń tọrọ lọ́wọ́ ìràwọ̀.';
+
+  @override
+  String get story4 => 'Òṣùpá ti padà sọ́dọ̀ àwọn ọ̀rẹ́ àtijọ́.';
+
+  @override
+  String get story5 => 'Òkùnkùn ti sá sẹ́yìn òfúrufú.';
+
+  @override
+  String get story6 => 'Àwọn ayé jíjìnnà ti rí ìmọ́lẹ̀ rẹ.';
+
+  @override
+  String get story7 => 'Ojú ọ̀run tún ń kọrin.';
+
+  @override
+  String get story8 => 'Gbogbo ìràwọ̀ ń tàn. Tìrẹ ni ojú ọ̀run yìí báyìí.';
+
+  @override
   String get calendar => 'Kàlẹ́ńdà';
 
   @override

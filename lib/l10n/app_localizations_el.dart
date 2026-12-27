@@ -903,6 +903,41 @@ class AppLocalizationsEl extends AppLocalizations {
       'Μόνο για διασκέδαση: χωρίς αστερόσκονη, ρεκόρ ή σερί.';
 
   @override
+  String get sky => 'Ουρανός';
+
+  @override
+  String get skyNote =>
+      'Κάθε επίπεδο που λύνεις ανάβει ένα αστέρι, κάθε 10 επίπεδα έναν αστερισμό.';
+
+  @override
+  String get constellationDone => 'Ο αστερισμός ολοκληρώθηκε!';
+
+  @override
+  String get story1 => 'Οι ναυτικοί βρίσκουν ξανά τον δρόμο τους.';
+
+  @override
+  String get story2 => 'Τα πουλιά άρχισαν να πετούν τη νύχτα.';
+
+  @override
+  String get story3 => 'Τα παιδιά κάνουν ξανά ευχές στα αστέρια.';
+
+  @override
+  String get story4 => 'Το φεγγάρι είναι πάλι με παλιούς φίλους.';
+
+  @override
+  String get story5 => 'Το σκοτάδι αποσύρθηκε πίσω από τον ορίζοντα.';
+
+  @override
+  String get story6 => 'Μακρινοί κόσμοι είδαν το φως σου.';
+
+  @override
+  String get story7 => 'Ο ουρανός τραγουδά ξανά.';
+
+  @override
+  String get story8 =>
+      'Όλα τα αστέρια λάμπουν. Αυτός ο ουρανός είναι πια δικός σου.';
+
+  @override
   String get calendar => 'Ημερολόγιο';
 
   @override

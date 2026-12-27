@@ -902,6 +902,40 @@ class AppLocalizationsBg extends AppLocalizations {
       'Само за забавление: без звезден прах, рекорди и серия.';
 
   @override
+  String get sky => 'Небе';
+
+  @override
+  String get skyNote =>
+      'Всяко решено ниво запалва звезда, всеки 10 нива — съзвездие.';
+
+  @override
+  String get constellationDone => 'Съзвездието е завършено!';
+
+  @override
+  String get story1 => 'Моряците отново намират пътя си.';
+
+  @override
+  String get story2 => 'Птиците започнаха да летят нощем.';
+
+  @override
+  String get story3 => 'Децата пак си пожелават нещо от звездите.';
+
+  @override
+  String get story4 => 'Луната се върна при старите си приятели.';
+
+  @override
+  String get story5 => 'Мракът се оттегли зад хоризонта.';
+
+  @override
+  String get story6 => 'Далечни светове видяха светлината ти.';
+
+  @override
+  String get story7 => 'Небето отново пее.';
+
+  @override
+  String get story8 => 'Всички звезди светят. Това небе вече е твое.';
+
+  @override
   String get calendar => 'Календар';
 
   @override

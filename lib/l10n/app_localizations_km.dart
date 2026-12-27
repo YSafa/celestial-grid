@@ -902,6 +902,40 @@ class AppLocalizationsKm extends AppLocalizations {
       'សម្រាប់កម្សាន្តប៉ុណ្ណោះ៖ គ្មានធូលីផ្កាយ កំណត់ត្រា ឬស៊េរីទេ។';
 
   @override
+  String get sky => 'មេឃ';
+
+  @override
+  String get skyNote =>
+      'កម្រិតនីមួយៗដែលអ្នកដោះស្រាយ បំភ្លឺផ្កាយមួយ ហើយរៀងរាល់ 10 កម្រិត ក្រុមតារានិករមួយ។';
+
+  @override
+  String get constellationDone => 'តារានិករបានបញ្ចប់!';
+
+  @override
+  String get story1 => 'អ្នកដើរសមុទ្ររកឃើញផ្លូវវិញហើយ។';
+
+  @override
+  String get story2 => 'បក្សីចាប់ផ្ដើមហើរពេលយប់។';
+
+  @override
+  String get story3 => 'កុមារបួងសួងនឹងផ្កាយម្ដងទៀត។';
+
+  @override
+  String get story4 => 'ព្រះចន្ទត្រឡប់ទៅរកមិត្តចាស់វិញ។';
+
+  @override
+  String get story5 => 'ភាពងងឹតថយទៅក្រោយជើងមេឃ។';
+
+  @override
+  String get story6 => 'ពិភពឆ្ងាយៗបានឃើញពន្លឺរបស់អ្នក។';
+
+  @override
+  String get story7 => 'មេឃកំពុងច្រៀងម្ដងទៀត។';
+
+  @override
+  String get story8 => 'ផ្កាយទាំងអស់កំពុងភ្លឺ។ មេឃនេះជារបស់អ្នកហើយ។';
+
+  @override
   String get calendar => 'ប្រតិទិន';
 
   @override

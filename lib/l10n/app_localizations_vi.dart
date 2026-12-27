@@ -907,6 +907,40 @@ class AppLocalizationsVi extends AppLocalizations {
       'Chỉ để giải trí: không có bụi sao, kỷ lục hay chuỗi ngày.';
 
   @override
+  String get sky => 'Bầu trời';
+
+  @override
+  String get skyNote =>
+      'Mỗi màn bạn giải thắp sáng một ngôi sao, mỗi 10 màn một chòm sao.';
+
+  @override
+  String get constellationDone => 'Hoàn thành chòm sao!';
+
+  @override
+  String get story1 => 'Thủy thủ lại tìm thấy đường đi.';
+
+  @override
+  String get story2 => 'Chim bắt đầu bay trong đêm.';
+
+  @override
+  String get story3 => 'Trẻ em lại ước nguyện với các vì sao.';
+
+  @override
+  String get story4 => 'Mặt trăng trở về bên bạn cũ.';
+
+  @override
+  String get story5 => 'Bóng tối lùi về sau chân trời.';
+
+  @override
+  String get story6 => 'Những thế giới xa xôi đã thấy ánh sáng của bạn.';
+
+  @override
+  String get story7 => 'Bầu trời lại cất tiếng hát.';
+
+  @override
+  String get story8 => 'Mọi vì sao đều tỏa sáng. Bầu trời này giờ là của bạn.';
+
+  @override
   String get calendar => 'Lịch';
 
   @override

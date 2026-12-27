@@ -900,6 +900,41 @@ class AppLocalizationsMl extends AppLocalizations {
       'രസത്തിന് മാത്രം: നക്ഷത്രപ്പൊടിയോ റെക്കോർഡോ തുടർച്ചയോ ഇല്ല.';
 
   @override
+  String get sky => 'ആകാശം';
+
+  @override
+  String get skyNote =>
+      'നിങ്ങൾ പൂർത്തിയാക്കുന്ന ഓരോ ലെവലും ഒരു നക്ഷത്രം തെളിക്കും, ഓരോ 10 ലെവലും ഒരു നക്ഷത്രരാശി.';
+
+  @override
+  String get constellationDone => 'നക്ഷത്രരാശി പൂർത്തിയായി!';
+
+  @override
+  String get story1 => 'നാവികർ വീണ്ടും വഴി കണ്ടെത്തി.';
+
+  @override
+  String get story2 => 'പക്ഷികൾ രാത്രിയിൽ പറക്കാൻ തുടങ്ങി.';
+
+  @override
+  String get story3 => 'കുട്ടികൾ വീണ്ടും നക്ഷത്രങ്ങളോട് ആഗ്രഹം പറയുന്നു.';
+
+  @override
+  String get story4 => 'ചന്ദ്രൻ പഴയ കൂട്ടുകാരുടെ അടുത്തെത്തി.';
+
+  @override
+  String get story5 => 'ഇരുട്ട് ചക്രവാളത്തിനപ്പുറം മറഞ്ഞു.';
+
+  @override
+  String get story6 => 'അകലെയുള്ള ലോകങ്ങൾ നിങ്ങളുടെ വെളിച്ചം കണ്ടു.';
+
+  @override
+  String get story7 => 'ആകാശം വീണ്ടും പാടുന്നു.';
+
+  @override
+  String get story8 =>
+      'എല്ലാ നക്ഷത്രങ്ങളും തിളങ്ങുന്നു. ഈ ആകാശം ഇനി നിങ്ങളുടേതാണ്.';
+
+  @override
   String get calendar => 'കലണ്ടർ';
 
   @override

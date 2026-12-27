@@ -901,6 +901,40 @@ class AppLocalizationsTe extends AppLocalizations {
   String get freePlayNote => 'సరదా కోసమే: నక్షత్ర ధూళి, రికార్డులు, వరుస లేవు.';
 
   @override
+  String get sky => 'ఆకాశం';
+
+  @override
+  String get skyNote =>
+      'మీరు పరిష్కరించే ప్రతి స్థాయి ఒక నక్షత్రాన్ని, ప్రతి 10 స్థాయిలు ఒక నక్షత్రరాశిని వెలిగిస్తాయి.';
+
+  @override
+  String get constellationDone => 'నక్షత్రరాశి పూర్తయింది!';
+
+  @override
+  String get story1 => 'నావికులు మళ్లీ దారి కనుగొన్నారు.';
+
+  @override
+  String get story2 => 'పక్షులు రాత్రి ఎగరడం మొదలుపెట్టాయి.';
+
+  @override
+  String get story3 => 'పిల్లలు మళ్లీ నక్షత్రాలను కోరికలు కోరుతున్నారు.';
+
+  @override
+  String get story4 => 'చంద్రుడు పాత స్నేహితుల దగ్గరకు చేరాడు.';
+
+  @override
+  String get story5 => 'చీకటి దిగంతం వెనక్కి తగ్గింది.';
+
+  @override
+  String get story6 => 'సుదూర లోకాలు మీ వెలుగును చూశాయి.';
+
+  @override
+  String get story7 => 'ఆకాశం మళ్లీ పాడుతోంది.';
+
+  @override
+  String get story8 => 'అన్ని నక్షత్రాలు మెరుస్తున్నాయి. ఈ ఆకాశం ఇప్పుడు మీది.';
+
+  @override
   String get calendar => 'క్యాలెండర్';
 
   @override

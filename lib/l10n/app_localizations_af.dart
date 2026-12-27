@@ -907,6 +907,40 @@ class AppLocalizationsAf extends AppLocalizations {
       'Net vir die pret: geen sterrestof, rekords of reeks nie.';
 
   @override
+  String get sky => 'Hemel';
+
+  @override
+  String get skyNote =>
+      'Elke vlak wat jy oplos, steek \'n ster aan; elke 10 vlakke \'n sterrebeeld.';
+
+  @override
+  String get constellationDone => 'Sterrebeeld voltooi!';
+
+  @override
+  String get story1 => 'Seevaarders vind weer hul pad.';
+
+  @override
+  String get story2 => 'Voëls het begin om snags te vlieg.';
+
+  @override
+  String get story3 => 'Kinders wens weer op die sterre.';
+
+  @override
+  String get story4 => 'Die maan is terug by ou vriende.';
+
+  @override
+  String get story5 => 'Die donkerte het agter die horison verdwyn.';
+
+  @override
+  String get story6 => 'Verre wêrelde het jou lig gesien.';
+
+  @override
+  String get story7 => 'Die hemel sing weer.';
+
+  @override
+  String get story8 => 'Al die sterre skyn. Hierdie hemel is nou joune.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

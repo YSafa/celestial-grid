@@ -85,6 +85,7 @@ void main() {
         await visit('inventory-button');
         await visit('levels-button', back: 'levels-back');
         await visit('calendar-button', back: 'calendar-back');
+        await visit('sky-button', back: 'sky-back');
         expect(find.byKey(const ValueKey('play-button')), findsOneWidget);
         await tester.tap(find.byKey(const ValueKey('play-button')));
         await tester.pump();

@@ -899,6 +899,40 @@ class AppLocalizationsPl extends AppLocalizations {
       'Tylko dla zabawy: bez gwiezdnego pyłu, rekordów i serii.';
 
   @override
+  String get sky => 'Niebo';
+
+  @override
+  String get skyNote =>
+      'Każdy rozwiązany poziom zapala gwiazdę, a co 10 poziomów gwiazdozbiór.';
+
+  @override
+  String get constellationDone => 'Gwiazdozbiór ukończony!';
+
+  @override
+  String get story1 => 'Żeglarze znów odnajdują drogę.';
+
+  @override
+  String get story2 => 'Ptaki zaczęły latać nocą.';
+
+  @override
+  String get story3 => 'Dzieci znów wypowiadają życzenia do gwiazd.';
+
+  @override
+  String get story4 => 'Księżyc wrócił do starych przyjaciół.';
+
+  @override
+  String get story5 => 'Ciemność cofnęła się za horyzont.';
+
+  @override
+  String get story6 => 'Odległe światy ujrzały twoje światło.';
+
+  @override
+  String get story7 => 'Niebo znów śpiewa.';
+
+  @override
+  String get story8 => 'Wszystkie gwiazdy lśnią. To niebo jest teraz twoje.';
+
+  @override
   String get calendar => 'Kalendarz';
 
   @override

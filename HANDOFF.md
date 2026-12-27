@@ -48,16 +48,10 @@ _Son güncelleme: 2026-12-26_
 - 2.2.0 (30) yazıldı ve derlendi (`dist/`): düello + takvim. TELEFONDA DENENMEDİ (kablo takılı değildi), deneyince `v2.2.0`
   etiketle: sakin mod, takvim, düello gönder, bağlantı oyunu açıyor mu (kapalıyken ve açıkken; `adb shell pm
   get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
-- **2.3.0 planı: takımyıldız yolculuğu (ayrıntı anlatıldı, ONAY BEKLİYOR)**
-  1. Veri (core, saf Dart, testli): 40 takımyıldız, her biri 10 yıldız + çizgiler, gerçek şekle benzer; ad Latince (Orion,
-     Lyra: çevrilmez). Durum sadece `currentLevel`den hesaplanır: yeni kayıt/sunucu yok, eski oyuncunun göğü hazır gelir
-     (177 bölüm = 17 tamam + 7 yıldız). 400. bölümden sonra ikinci tur, altın renk
-  2. Geçiş: ilk kez çözülen bölümde "Sonraki"ye basınca yükleme ekranında yıldız yerine uçar, çizgi çizilir (en fazla 1 sn,
-     dokununca geçilir). 10. yıldızda takımyıldız parlar, adı ve 10 bölüm ödülü birlikte. O geçişte reklam çıkmaz, sonrakine
-     kalır. Tekrar oynanan bölüm, günlük ve düelloda efekt yok; telefonda animasyon kapalıysa efekt yok
-  3. Gökyüzü ekranı: biten takımyıldızlar parlak, sıradaki yarım, gelecektekiler soluk. Giriş: ana menüde başlığın üstündeki
-     yıldız simgesi yerine sıradaki takımyıldızın küçük hali (menü düzeni bozulmaz)
-  4. Hikaye: 5 takımyıldızda bir, tek cümle; 8 cümle x 84 dil (takımyıldız başına cümle 3.000+ çeviri olurdu)
+- 2.3.0 (31) yazıldı: takımyıldız yolculuğu
+- **SIRADAKİ: telefonda dene, sonra tek yayın.** Denenecekler: sakin mod, takvim, düello gönder + bağlantı oyunu açıyor mu
+  (kapalıyken/açıkken), yıldız uçuşu akıcı mı, 10. bölüm geçişi, gökyüzü. Sorun yoksa `v2.2.0` ve `v2.3.0` etiketle, mağaza
+  metni incelemesi bitmişse AAB'yi yükle (sürüm notu: `CHANGELOG` 2.1.2-2.3.0). İyi olur: yeni ekranlarla mağaza görselleri
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
 

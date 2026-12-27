@@ -909,6 +909,40 @@ class AppLocalizationsMs extends AppLocalizations {
       'Sekadar suka-suka: tiada debu bintang, rekod atau rentetan.';
 
   @override
+  String get sky => 'Langit';
+
+  @override
+  String get skyNote =>
+      'Setiap tahap yang diselesaikan menyalakan sebutir bintang, setiap 10 tahap satu buruj.';
+
+  @override
+  String get constellationDone => 'Buruj lengkap!';
+
+  @override
+  String get story1 => 'Para pelaut menemui jalan semula.';
+
+  @override
+  String get story2 => 'Burung mula terbang pada waktu malam.';
+
+  @override
+  String get story3 => 'Kanak-kanak kembali memohon hajat pada bintang.';
+
+  @override
+  String get story4 => 'Bulan kembali bersama kawan lama.';
+
+  @override
+  String get story5 => 'Kegelapan berundur ke balik ufuk.';
+
+  @override
+  String get story6 => 'Dunia yang jauh telah melihat cahaya anda.';
+
+  @override
+  String get story7 => 'Langit menyanyi semula.';
+
+  @override
+  String get story8 => 'Semua bintang bersinar. Langit ini kini milik anda.';
+
+  @override
   String get calendar => 'Kalendar';
 
   @override

@@ -6,6 +6,7 @@
 import 'dart:io';
 import 'dart:ui' as ui;
 
+import 'package:binario/core/constellations.dart';
 import 'package:binario/core/daily.dart';
 import 'package:binario/core/levels.dart';
 import 'package:binario/core/model.dart';
@@ -15,6 +16,7 @@ import 'package:binario/game/game_controller.dart';
 import 'package:binario/game/progress.dart';
 import 'package:binario/storage/game_storage.dart';
 import 'package:binario/ui/app.dart';
+import 'package:binario/ui/loading_screen.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -224,6 +226,27 @@ Future<void> _captureCalendar(WidgetTester tester, {String lang = 'tr'}) async {
   container.dispose();
 }
 
+/// The player's sky, a star on its way and a completed constellation.
+Future<void> _captureSky(WidgetTester tester, {String lang = 'tr'}) async {
+  final now = DateTime.utc(2027, 1, 24, 12);
+  final container = _container(dark: true, lang: lang, clock: () => now);
+  container.read(progressProvider.notifier).restoreUpTo(49);
+  final key = GlobalKey();
+  await _pumpApp(tester, container, key);
+  await tester.pump(const Duration(seconds: 1));
+  await tester.tap(find.byKey(const ValueKey('sky-button')));
+  await _shot(tester, key, 'sky', lang: lang);
+  await tester.tap(find.byKey(const ValueKey('sky-back')));
+  await tester.pump(const Duration(seconds: 1));
+  final context = tester.element(find.byKey(const ValueKey('sky-button')));
+  openLevel(Navigator.of(context), 51, newStar: NewStar.ofLevel(50));
+  await tester.pump();
+  await _shot(tester, key, 'constellation_done', lang: lang);
+
+  await tester.pumpWidget(const SizedBox());
+  container.dispose();
+}
+
 void main() {
   setUpAll(() async {
     Directory(_out).createSync(recursive: true);
@@ -280,5 +303,6 @@ void main() {
       'calendar ($lang)',
       (tester) => _captureCalendar(tester, lang: lang),
     );
+    testWidgets('sky ($lang)', (tester) => _captureSky(tester, lang: lang));
   }
 }

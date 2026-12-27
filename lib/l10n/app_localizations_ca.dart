@@ -912,6 +912,40 @@ class AppLocalizationsCa extends AppLocalizations {
       'Només per diversió: sense pols d\'estels, rècords ni ratxa.';
 
   @override
+  String get sky => 'Cel';
+
+  @override
+  String get skyNote =>
+      'Cada nivell que resols encén un estel; cada 10 nivells, una constel·lació.';
+
+  @override
+  String get constellationDone => 'Constel·lació completada!';
+
+  @override
+  String get story1 => 'Els mariners tornen a trobar el camí.';
+
+  @override
+  String get story2 => 'Els ocells han començat a volar de nit.';
+
+  @override
+  String get story3 => 'Els nens tornen a demanar desitjos als estels.';
+
+  @override
+  String get story4 => 'La lluna torna a ser entre vells amics.';
+
+  @override
+  String get story5 => 'La foscor s\'ha retirat darrere l\'horitzó.';
+
+  @override
+  String get story6 => 'Mons llunyans han vist la teva llum.';
+
+  @override
+  String get story7 => 'El cel torna a cantar.';
+
+  @override
+  String get story8 => 'Tots els estels brillen. Aquest cel ara és teu.';
+
+  @override
   String get calendar => 'Calendari';
 
   @override

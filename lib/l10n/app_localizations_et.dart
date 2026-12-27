@@ -900,6 +900,40 @@ class AppLocalizationsEt extends AppLocalizations {
       'Ainult lõbu pärast: ei tähetolmu, rekordeid ega seeriat.';
 
   @override
+  String get sky => 'Taevas';
+
+  @override
+  String get skyNote =>
+      'Iga lahendatud tase süütab tähe, iga 10 taset tähtkuju.';
+
+  @override
+  String get constellationDone => 'Tähtkuju on valmis!';
+
+  @override
+  String get story1 => 'Meremehed leiavad taas tee.';
+
+  @override
+  String get story2 => 'Linnud hakkasid öösel lendama.';
+
+  @override
+  String get story3 => 'Lapsed soovivad taas tähtede poole vaadates.';
+
+  @override
+  String get story4 => 'Kuu on taas vanade sõprade seas.';
+
+  @override
+  String get story5 => 'Pimedus taandus silmapiiri taha.';
+
+  @override
+  String get story6 => 'Kauged maailmad nägid sinu valgust.';
+
+  @override
+  String get story7 => 'Taevas laulab taas.';
+
+  @override
+  String get story8 => 'Kõik tähed säravad. See taevas on nüüd sinu.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

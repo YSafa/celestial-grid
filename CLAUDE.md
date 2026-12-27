@@ -69,6 +69,10 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
   da uygulamayı "arka plana" atar, kurulum oyunu kapatır). Yorum: günlük kazanma/rekor, 15 çözüm + 3 gün, sürümde bir kez
 - Sakin mod (Ayarlar, `AppSettings.calmMode`): bölümde süre/hamle görünmez, rekor yazılmaz; bölüm, toz, ipucu hakları, reklam
   ve sıralama aynı; sınırsız ipucu yok; günlük etkilenmez
+- Takımyıldızlar (`core/constellations.dart`): bölüm = yıldız, 10 bölüm = takımyıldız, 40 tane, sonra altın tur; her şey
+  `currentLevel`den hesaplanır, kayıt yok. Veriyi `tool/make_constellations.mjs` yazar (elle düzenleme), adlar Latince.
+  Geçiş `LoadingScreen.newStar` sadece ilk çözümde (dokununca geçilir, "animasyon kapalı"da efekt yok); takımyıldız biten
+  kazanmada reklam yok, sonrakine kalır. Hikaye 5 takımyıldızda bir cümle (`story1-8`)
 - Serbest oyun (`game/free_game.dart`): düello ve geçmiş günlük; toz/rekor/ilerleme/seri/reklam yok, kaydedilmez, günlüğün
   ücretsiz hakları. Düello (`core/duel.dart`; "Meydan okuma" zor bölümün adı, karıştırma): bağlantı
   `ysafa.github.io/celestial-grid/duel/?l=&t=&m=`, sayfası `docs/duel/`; Android'in açması için `YSafa.github.io` deposunda

@@ -899,6 +899,40 @@ class AppLocalizationsBe extends AppLocalizations {
       'Проста для забавы: без зорнага пылу, рэкордаў і серыі.';
 
   @override
+  String get sky => 'Неба';
+
+  @override
+  String get skyNote =>
+      'Кожны пройдзены ўзровень запальвае зорку, кожныя 10 узроўняў — сузор\'е.';
+
+  @override
+  String get constellationDone => 'Сузор\'е завершана!';
+
+  @override
+  String get story1 => 'Маракі зноў знаходзяць шлях.';
+
+  @override
+  String get story2 => 'Птушкі пачалі лятаць уначы.';
+
+  @override
+  String get story3 => 'Дзеці зноў загадваюць жаданні на зоркі.';
+
+  @override
+  String get story4 => 'Месяц зноў сярод старых сяброў.';
+
+  @override
+  String get story5 => 'Цемра адступіла за небакрай.';
+
+  @override
+  String get story6 => 'Далёкія светы ўбачылі тваё святло.';
+
+  @override
+  String get story7 => 'Неба зноў спявае.';
+
+  @override
+  String get story8 => 'Усе зоркі ззяюць. Гэта неба цяпер тваё.';
+
+  @override
   String get calendar => 'Каляндар';
 
   @override

@@ -13,6 +13,7 @@ import 'leaderboard_screen.dart';
 import 'levels_screen.dart';
 import 'loading_screen.dart';
 import 'shop_screen.dart';
+import 'sky_screen.dart';
 import 'sound.dart';
 import 'store_prompts_ui.dart';
 import 'l10n.dart';
@@ -26,9 +27,9 @@ import 'widgets/settings_dialog.dart';
 import 'widgets/stats_card.dart';
 import 'widgets/streak_counter.dart';
 
-/// Main menu in the style of the design: sparkle, gradient title, a glowing
-/// pill button that plays or continues the current level, the rules and the
-/// player's statistics.
+/// Main menu in the style of the design: the constellation being made, the
+/// gradient title, a glowing pill button that plays or continues the current
+/// level, the rules and the player's statistics.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -81,12 +82,14 @@ class HomeScreen extends ConsumerWidget {
                         child: Column(
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            Icon(
-                              Icons.auto_awesome,
-                              size: 32,
-                              color: c.cyan.withValues(alpha: 0.5),
+                            SkyMenuButton(
+                              onPressed: () {
+                                playSfx(ref, Sfx.click);
+                                Navigator.of(context)
+                                    .push(fadeRoute<void>(const SkyScreen()));
+                              },
                             ),
-                            const SizedBox(height: 16),
+                            const SizedBox(height: 8),
                             const FittedBox(
                               fit: BoxFit.scaleDown,
                               child: GradientTitle(appTitle, size: 42),

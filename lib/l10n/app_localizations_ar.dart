@@ -900,6 +900,39 @@ class AppLocalizationsAr extends AppLocalizations {
       'للمتعة فقط: بلا غبار نجوم أو أرقام قياسية أو سلسلة.';
 
   @override
+  String get sky => 'السماء';
+
+  @override
+  String get skyNote => 'كل مستوى تحلّه يضيء نجمة، وكل 10 مستويات كوكبة.';
+
+  @override
+  String get constellationDone => 'اكتملت الكوكبة!';
+
+  @override
+  String get story1 => 'وجد البحّارة طريقهم من جديد.';
+
+  @override
+  String get story2 => 'بدأت الطيور تطير ليلًا.';
+
+  @override
+  String get story3 => 'عاد الأطفال يتمنّون على النجوم.';
+
+  @override
+  String get story4 => 'عاد القمر إلى أصدقائه القدامى.';
+
+  @override
+  String get story5 => 'انسحب الظلام خلف الأفق.';
+
+  @override
+  String get story6 => 'رأت العوالم البعيدة نورك.';
+
+  @override
+  String get story7 => 'السماء تغنّي من جديد.';
+
+  @override
+  String get story8 => 'أضاءت كل النجوم. هذه السماء لك الآن.';
+
+  @override
   String get calendar => 'التقويم';
 
   @override

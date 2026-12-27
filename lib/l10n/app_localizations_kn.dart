@@ -902,6 +902,40 @@ class AppLocalizationsKn extends AppLocalizations {
       'ಮೋಜಿಗಾಗಿ ಮಾತ್ರ: ನಕ್ಷತ್ರ ಧೂಳು, ದಾಖಲೆ ಅಥವಾ ಸರಣಿ ಇಲ್ಲ.';
 
   @override
+  String get sky => 'ಆಕಾಶ';
+
+  @override
+  String get skyNote =>
+      'ನೀವು ಬಿಡಿಸುವ ಪ್ರತಿ ಹಂತ ಒಂದು ನಕ್ಷತ್ರವನ್ನು, ಪ್ರತಿ 10 ಹಂತಗಳು ಒಂದು ನಕ್ಷತ್ರಪುಂಜವನ್ನು ಬೆಳಗಿಸುತ್ತವೆ.';
+
+  @override
+  String get constellationDone => 'ನಕ್ಷತ್ರಪುಂಜ ಪೂರ್ಣ!';
+
+  @override
+  String get story1 => 'ನಾವಿಕರು ಮತ್ತೆ ದಾರಿ ಕಂಡುಕೊಂಡರು.';
+
+  @override
+  String get story2 => 'ಹಕ್ಕಿಗಳು ರಾತ್ರಿ ಹಾರಲು ಆರಂಭಿಸಿದವು.';
+
+  @override
+  String get story3 => 'ಮಕ್ಕಳು ಮತ್ತೆ ನಕ್ಷತ್ರಗಳಲ್ಲಿ ಹಾರೈಸುತ್ತಿದ್ದಾರೆ.';
+
+  @override
+  String get story4 => 'ಚಂದ್ರ ಹಳೆಯ ಗೆಳೆಯರ ಬಳಿ ಮರಳಿದ.';
+
+  @override
+  String get story5 => 'ಕತ್ತಲೆ ದಿಗಂತದ ಹಿಂದೆ ಸರಿಯಿತು.';
+
+  @override
+  String get story6 => 'ದೂರದ ಲೋಕಗಳು ನಿಮ್ಮ ಬೆಳಕನ್ನು ಕಂಡವು.';
+
+  @override
+  String get story7 => 'ಆಕಾಶ ಮತ್ತೆ ಹಾಡುತ್ತಿದೆ.';
+
+  @override
+  String get story8 => 'ಎಲ್ಲ ನಕ್ಷತ್ರಗಳೂ ಹೊಳೆಯುತ್ತಿವೆ. ಈ ಆಕಾಶ ಈಗ ನಿಮ್ಮದು.';
+
+  @override
   String get calendar => 'ಕ್ಯಾಲೆಂಡರ್';
 
   @override

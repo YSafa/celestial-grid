@@ -905,6 +905,41 @@ class AppLocalizationsTa extends AppLocalizations {
       'வேடிக்கைக்கு மட்டும்: நட்சத்திரத் தூசி, சாதனை, தொடர் இல்லை.';
 
   @override
+  String get sky => 'வானம்';
+
+  @override
+  String get skyNote =>
+      'நீங்கள் தீர்க்கும் ஒவ்வொரு நிலையும் ஒரு விண்மீனை, ஒவ்வொரு 10 நிலையும் ஒரு விண்மீன் குழுவை ஒளிர்விக்கும்.';
+
+  @override
+  String get constellationDone => 'விண்மீன் குழு நிறைவு!';
+
+  @override
+  String get story1 => 'மாலுமிகள் மீண்டும் வழி கண்டனர்.';
+
+  @override
+  String get story2 => 'பறவைகள் இரவில் பறக்கத் தொடங்கின.';
+
+  @override
+  String get story3 => 'குழந்தைகள் மீண்டும் விண்மீன்களிடம் வேண்டுகிறார்கள்.';
+
+  @override
+  String get story4 => 'நிலவு பழைய நண்பர்களிடம் திரும்பியது.';
+
+  @override
+  String get story5 => 'இருள் அடிவானத்தின் பின் விலகியது.';
+
+  @override
+  String get story6 => 'தொலைதூர உலகங்கள் உங்கள் ஒளியைக் கண்டன.';
+
+  @override
+  String get story7 => 'வானம் மீண்டும் பாடுகிறது.';
+
+  @override
+  String get story8 =>
+      'எல்லா விண்மீன்களும் ஒளிர்கின்றன. இந்த வானம் இனி உங்களுடையது.';
+
+  @override
   String get calendar => 'நாட்காட்டி';
 
   @override

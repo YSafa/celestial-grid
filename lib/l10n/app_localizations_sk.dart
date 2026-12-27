@@ -901,6 +901,40 @@ class AppLocalizationsSk extends AppLocalizations {
       'Len pre zábavu: bez hviezdneho prachu, rekordov a série.';
 
   @override
+  String get sky => 'Obloha';
+
+  @override
+  String get skyNote =>
+      'Každá vyriešená úroveň rozsvieti hviezdu, každých 10 úrovní súhvezdie.';
+
+  @override
+  String get constellationDone => 'Súhvezdie dokončené!';
+
+  @override
+  String get story1 => 'Námorníci opäť nachádzajú cestu.';
+
+  @override
+  String get story2 => 'Vtáky začali lietať v noci.';
+
+  @override
+  String get story3 => 'Deti si opäť želajú pri hviezdach.';
+
+  @override
+  String get story4 => 'Mesiac je späť medzi starými priateľmi.';
+
+  @override
+  String get story5 => 'Tma ustúpila za obzor.';
+
+  @override
+  String get story6 => 'Vzdialené svety uvideli tvoje svetlo.';
+
+  @override
+  String get story7 => 'Obloha opäť spieva.';
+
+  @override
+  String get story8 => 'Všetky hviezdy žiaria. Táto obloha je teraz tvoja.';
+
+  @override
   String get calendar => 'Kalendár';
 
   @override

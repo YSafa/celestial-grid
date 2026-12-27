@@ -901,6 +901,41 @@ class AppLocalizationsZu extends AppLocalizations {
       'Okokuzijabulisa nje: alukho uthuli lwezinkanyezi, amarekhodi noma uchungechunge.';
 
   @override
+  String get sky => 'Isibhakabhaka';
+
+  @override
+  String get skyNote =>
+      'Izinga ngalinye olixazululayo likhanyisa inkanyezi, amazinga ayi-10 iqoqo lezinkanyezi.';
+
+  @override
+  String get constellationDone => 'Iqoqo lezinkanyezi liphelele!';
+
+  @override
+  String get story1 => 'Amatilosi ayitholile futhi indlela.';
+
+  @override
+  String get story2 => 'Izinyoni seziqale ukundiza ebusuku.';
+
+  @override
+  String get story3 => 'Izingane zifisa futhi ezinkanyezini.';
+
+  @override
+  String get story4 => 'Inyanga isibuyele kubangani bayo bakudala.';
+
+  @override
+  String get story5 => 'Ubumnyama buhlehlele ngemuva komkhathizwe.';
+
+  @override
+  String get story6 => 'Imihlaba ekude ikubonile ukukhanya kwakho.';
+
+  @override
+  String get story7 => 'Isibhakabhaka siyacula futhi.';
+
+  @override
+  String get story8 =>
+      'Zonke izinkanyezi ziyakhanya. Lesi sibhakabhaka sesingesakho.';
+
+  @override
   String get calendar => 'Ikhalenda';
 
   @override

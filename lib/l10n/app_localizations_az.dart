@@ -910,6 +910,40 @@ class AppLocalizationsAz extends AppLocalizations {
       'Sadəcə əyləncə üçün: ulduz tozu, rekord və seriya yoxdur.';
 
   @override
+  String get sky => 'Göy üzü';
+
+  @override
+  String get skyNote =>
+      'Həll etdiyin hər mərhələ bir ulduz, hər 10 mərhələ bir bürc yandırır.';
+
+  @override
+  String get constellationDone => 'Bürc tamamlandı!';
+
+  @override
+  String get story1 => 'Dənizçilər yenidən yolunu tapdı.';
+
+  @override
+  String get story2 => 'Quşlar gecələr uçmağa başladı.';
+
+  @override
+  String get story3 => 'Uşaqlar yenə ulduzlara baxıb arzu tutur.';
+
+  @override
+  String get story4 => 'Ay köhnə dostlarına qovuşdu.';
+
+  @override
+  String get story5 => 'Qaranlıq üfüqün arxasına çəkildi.';
+
+  @override
+  String get story6 => 'Uzaq dünyalar işığını gördü.';
+
+  @override
+  String get story7 => 'Göy üzü yenidən mahnı oxuyur.';
+
+  @override
+  String get story8 => 'Bütün ulduzlar yandı. Bu göy üzü artıq sənindir.';
+
+  @override
   String get calendar => 'Təqvim';
 
   @override

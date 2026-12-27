@@ -901,6 +901,40 @@ class AppLocalizationsGa extends AppLocalizations {
       'Mar spraoi amháin: gan deannach réaltaí, curiarrachtaí ná sraith.';
 
   @override
+  String get sky => 'Spéir';
+
+  @override
+  String get skyNote =>
+      'Lasann gach leibhéal a réitíonn tú réalta, agus gach 10 leibhéal réaltbhuíon.';
+
+  @override
+  String get constellationDone => 'Réaltbhuíon críochnaithe!';
+
+  @override
+  String get story1 => 'Tá mairnéalaigh ag aimsiú a slí arís.';
+
+  @override
+  String get story2 => 'Tá na héin tosaithe ag eitilt san oíche.';
+
+  @override
+  String get story3 => 'Tá páistí ag guí ar na réaltaí arís.';
+
+  @override
+  String get story4 => 'Tá an ghealach ar ais i measc seanchairde.';
+
+  @override
+  String get story5 => 'Chúlaigh an dorchadas taobh thiar den léaslíne.';
+
+  @override
+  String get story6 => 'Chonaic domhain i gcéin do sholas.';
+
+  @override
+  String get story7 => 'Tá an spéir ag canadh arís.';
+
+  @override
+  String get story8 => 'Tá gach réalta ag lonrú. Is leatsa an spéir seo anois.';
+
+  @override
   String get calendar => 'Féilire';
 
   @override

@@ -901,6 +901,40 @@ class AppLocalizationsCy extends AppLocalizations {
       'Am hwyl yn unig: dim llwch sêr, recordiau na rhediad.';
 
   @override
+  String get sky => 'Awyr';
+
+  @override
+  String get skyNote =>
+      'Mae pob lefel yn goleuo seren, a phob 10 lefel yn goleuo cytser.';
+
+  @override
+  String get constellationDone => 'Cytser wedi\'i gwblhau!';
+
+  @override
+  String get story1 => 'Mae morwyr yn canfod eu ffordd eto.';
+
+  @override
+  String get story2 => 'Mae adar wedi dechrau hedfan liw nos.';
+
+  @override
+  String get story3 => 'Mae plant yn dymuno ar y sêr eto.';
+
+  @override
+  String get story4 => 'Mae\'r lleuad yn ôl gyda hen ffrindiau.';
+
+  @override
+  String get story5 => 'Ciliodd y tywyllwch y tu ôl i\'r gorwel.';
+
+  @override
+  String get story6 => 'Mae bydoedd pell wedi gweld dy olau.';
+
+  @override
+  String get story7 => 'Mae\'r awyr yn canu eto.';
+
+  @override
+  String get story8 => 'Mae pob seren yn disgleirio. Ti biau\'r awyr hon nawr.';
+
+  @override
   String get calendar => 'Calendr';
 
   @override

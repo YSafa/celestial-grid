@@ -1,6 +1,7 @@
 import 'package:binario/core/model.dart';
 import 'package:binario/game/game_controller.dart';
 import 'package:binario/ui/game_screen.dart';
+import 'package:binario/ui/loading_screen.dart';
 import 'package:binario/ui/l10n.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -89,6 +90,8 @@ void main() {
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.byKey(const ValueKey('loading-screen')), findsOneWidget);
+    // It stays for the won star's flight.
+    await tester.pump(LoadingScreen.flight);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.byKey(const ValueKey('loading-screen')), findsNothing);

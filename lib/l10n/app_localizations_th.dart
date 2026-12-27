@@ -897,6 +897,40 @@ class AppLocalizationsTh extends AppLocalizations {
       'เล่นเพื่อความสนุกเท่านั้น: ไม่มีละอองดาว สถิติ หรือสตรีค';
 
   @override
+  String get sky => 'ท้องฟ้า';
+
+  @override
+  String get skyNote =>
+      'ทุกด่านที่ผ่านจะจุดดาวหนึ่งดวง ทุก 10 ด่านได้กลุ่มดาวหนึ่งกลุ่ม';
+
+  @override
+  String get constellationDone => 'กลุ่มดาวครบแล้ว!';
+
+  @override
+  String get story1 => 'ชาวเรือพบทางอีกครั้ง';
+
+  @override
+  String get story2 => 'นกเริ่มบินในยามค่ำคืน';
+
+  @override
+  String get story3 => 'เด็ก ๆ ขอพรจากดวงดาวอีกครั้ง';
+
+  @override
+  String get story4 => 'ดวงจันทร์กลับมาอยู่กับเพื่อนเก่า';
+
+  @override
+  String get story5 => 'ความมืดถอยไปหลังเส้นขอบฟ้า';
+
+  @override
+  String get story6 => 'โลกอันไกลโพ้นได้เห็นแสงของคุณ';
+
+  @override
+  String get story7 => 'ท้องฟ้ากลับมาขับขานอีกครั้ง';
+
+  @override
+  String get story8 => 'ดาวทุกดวงส่องแสง ท้องฟ้านี้เป็นของคุณแล้ว';
+
+  @override
   String get calendar => 'ปฏิทิน';
 
   @override

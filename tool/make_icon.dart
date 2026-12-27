@@ -23,8 +23,12 @@ void main() {
     File(path).writeAsBytesSync(_png(value, _render(value)));
     print('wrote $path');
   }
-  final ico = _ico([for (final s in [16, 32, 48, 256]) _png(s, _render(s))],
-      [16, 32, 48, 256]);
+  final ico = _ico(
+    [
+      for (final s in [16, 32, 48, 256]) _png(s, _render(s)),
+    ],
+    [16, 32, 48, 256],
+  );
   File('windows/runner/resources/app_icon.ico').writeAsBytesSync(ico);
   print('wrote windows/runner/resources/app_icon.ico');
   File('store/icon-512.png').createSync(recursive: true);
@@ -58,16 +62,23 @@ int _colorAt(double x, double y) {
 }
 
 /// Even-odd point-in-polygon test against a five-pointed star.
-bool _inStar(double x, double y,
-    {required double cx,
-    required double cy,
-    required double outer,
-    required double inner}) {
+bool _inStar(
+  double x,
+  double y, {
+  required double cx,
+  required double cy,
+  required double outer,
+  required double inner,
+}) {
   final pts = [
     for (var i = 0; i < 10; i++)
       (
-        cx + (i.isEven ? outer : inner) * math.cos(-math.pi / 2 + i * math.pi / 5),
-        cy + (i.isEven ? outer : inner) * math.sin(-math.pi / 2 + i * math.pi / 5),
+        cx +
+            (i.isEven ? outer : inner) *
+                math.cos(-math.pi / 2 + i * math.pi / 5),
+        cy +
+            (i.isEven ? outer : inner) *
+                math.sin(-math.pi / 2 + i * math.pi / 5),
       ),
   ];
   var inside = false;
@@ -102,8 +113,10 @@ Uint8List _render(int size) {
       var a = 0.0, r = 0.0, g = 0.0, b = 0.0;
       for (var sy = 0; sy < n; sy++) {
         for (var sx = 0; sx < n; sx++) {
-          final c = _colorAt((px + (sx + 0.5) / n) / size,
-              (py + (sy + 0.5) / n) / size);
+          final c = _colorAt(
+            (px + (sx + 0.5) / n) / size,
+            (py + (sy + 0.5) / n) / size,
+          );
           final ca = (c >>> 24) / 255;
           a += ca;
           r += ((c >> 16) & 0xFF) * ca;

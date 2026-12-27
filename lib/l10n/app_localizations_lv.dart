@@ -898,6 +898,40 @@ class AppLocalizationsLv extends AppLocalizations {
       'Tikai priekam: bez zvaigžņu putekļiem, rekordiem un sērijas.';
 
   @override
+  String get sky => 'Debesis';
+
+  @override
+  String get skyNote =>
+      'Katrs atrisināts līmenis iededz zvaigzni, katri 10 līmeņi – zvaigznāju.';
+
+  @override
+  String get constellationDone => 'Zvaigznājs pabeigts!';
+
+  @override
+  String get story1 => 'Jūrnieki atkal atrod ceļu.';
+
+  @override
+  String get story2 => 'Putni sākuši lidot naktī.';
+
+  @override
+  String get story3 => 'Bērni atkal vēlas vēlēšanos zvaigznēm.';
+
+  @override
+  String get story4 => 'Mēness atkal ir pie veciem draugiem.';
+
+  @override
+  String get story5 => 'Tumsa atkāpās aiz apvāršņa.';
+
+  @override
+  String get story6 => 'Tālas pasaules ieraudzīja tavu gaismu.';
+
+  @override
+  String get story7 => 'Debesis atkal dzied.';
+
+  @override
+  String get story8 => 'Visas zvaigznes mirdz. Šīs debesis tagad ir tavas.';
+
+  @override
   String get calendar => 'Kalendārs';
 
   @override

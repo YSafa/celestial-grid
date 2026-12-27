@@ -900,6 +900,41 @@ class AppLocalizationsEu extends AppLocalizations {
       'Dibertitzeko bakarrik: izar-hautsik, errekorrik eta segidarik gabe.';
 
   @override
+  String get sky => 'Zerua';
+
+  @override
+  String get skyNote =>
+      'Ebazten duzun maila bakoitzak izar bat pizten du; 10 mailak, konstelazio bat.';
+
+  @override
+  String get constellationDone => 'Konstelazioa osatuta!';
+
+  @override
+  String get story1 => 'Marinelek berriro aurkitu dute bidea.';
+
+  @override
+  String get story2 => 'Txoriak gauez hegan hasi dira.';
+
+  @override
+  String get story3 => 'Haurrek berriro eskatzen dizkiete desirak izarrei.';
+
+  @override
+  String get story4 => 'Ilargia lagun zaharren artean dago berriro.';
+
+  @override
+  String get story5 => 'Iluntasuna horizontearen atzera joan da.';
+
+  @override
+  String get story6 => 'Urruneko munduek zure argia ikusi dute.';
+
+  @override
+  String get story7 => 'Zerua kantari dabil berriro.';
+
+  @override
+  String get story8 =>
+      'Izar guztiek dir-dir egiten dute. Zeru hau zurea da orain.';
+
+  @override
   String get calendar => 'Egutegia';
 
   @override

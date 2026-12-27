@@ -903,6 +903,40 @@ class AppLocalizationsKk extends AppLocalizations {
       'Тек көңіл көтеру үшін: жұлдыз шаңы, рекорд және серия жоқ.';
 
   @override
+  String get sky => 'Аспан';
+
+  @override
+  String get skyNote =>
+      'Шешілген әр деңгей бір жұлдыз, әр 10 деңгей бір шоқжұлдыз жағады.';
+
+  @override
+  String get constellationDone => 'Шоқжұлдыз аяқталды!';
+
+  @override
+  String get story1 => 'Теңізшілер жолын қайта тапты.';
+
+  @override
+  String get story2 => 'Құстар түнде ұша бастады.';
+
+  @override
+  String get story3 => 'Балалар жұлдызға қарап қайта тілек тілейді.';
+
+  @override
+  String get story4 => 'Ай ескі достарына оралды.';
+
+  @override
+  String get story5 => 'Қараңғылық көкжиектің артына шегінді.';
+
+  @override
+  String get story6 => 'Алыс әлемдер сенің жарығыңды көрді.';
+
+  @override
+  String get story7 => 'Аспан қайтадан ән салуда.';
+
+  @override
+  String get story8 => 'Барлық жұлдыз жарқырап тұр. Бұл аспан енді сенікі.';
+
+  @override
   String get calendar => 'Күнтізбе';
 
   @override

@@ -912,6 +912,40 @@ class AppLocalizationsEs extends AppLocalizations {
       'Solo por diversión: sin polvo estelar, récords ni racha.';
 
   @override
+  String get sky => 'Cielo';
+
+  @override
+  String get skyNote =>
+      'Cada nivel que resuelves enciende una estrella; cada 10 niveles, una constelación.';
+
+  @override
+  String get constellationDone => '¡Constelación completada!';
+
+  @override
+  String get story1 => 'Los marineros vuelven a encontrar su rumbo.';
+
+  @override
+  String get story2 => 'Los pájaros han empezado a volar de noche.';
+
+  @override
+  String get story3 => 'Los niños vuelven a pedir deseos a las estrellas.';
+
+  @override
+  String get story4 => 'La luna vuelve a estar entre viejos amigos.';
+
+  @override
+  String get story5 => 'La oscuridad se retiró tras el horizonte.';
+
+  @override
+  String get story6 => 'Mundos lejanos han visto tu luz.';
+
+  @override
+  String get story7 => 'El cielo canta de nuevo.';
+
+  @override
+  String get story8 => 'Todas las estrellas brillan. Este cielo ahora es tuyo.';
+
+  @override
   String get calendar => 'Calendario';
 
   @override

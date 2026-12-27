@@ -899,6 +899,40 @@ class AppLocalizationsSq extends AppLocalizations {
       'Vetëm për qejf: pa pluhur yjesh, rekorde ose seri.';
 
   @override
+  String get sky => 'Qielli';
+
+  @override
+  String get skyNote =>
+      'Çdo nivel që zgjidh ndez një yll, çdo 10 nivele një yjësi.';
+
+  @override
+  String get constellationDone => 'Yjësia u plotësua!';
+
+  @override
+  String get story1 => 'Detarët e gjejnë sërish rrugën.';
+
+  @override
+  String get story2 => 'Zogjtë filluan të fluturojnë natën.';
+
+  @override
+  String get story3 => 'Fëmijët u shprehin sërish dëshira yjeve.';
+
+  @override
+  String get story4 => 'Hëna është sërish mes miqve të vjetër.';
+
+  @override
+  String get story5 => 'Errësira u tërhoq pas horizontit.';
+
+  @override
+  String get story6 => 'Botë të largëta e panë dritën tënde.';
+
+  @override
+  String get story7 => 'Qielli këndon përsëri.';
+
+  @override
+  String get story8 => 'Të gjithë yjet shkëlqejnë. Ky qiell tani është i yti.';
+
+  @override
   String get calendar => 'Kalendari';
 
   @override

@@ -899,6 +899,40 @@ class AppLocalizationsIs extends AppLocalizations {
       'Bara til gamans: ekkert stjörnuryk, engin met og engin runa.';
 
   @override
+  String get sky => 'Himinn';
+
+  @override
+  String get skyNote =>
+      'Hvert borð sem þú leysir kveikir á stjörnu og hver 10 borð á stjörnumerki.';
+
+  @override
+  String get constellationDone => 'Stjörnumerki lokið!';
+
+  @override
+  String get story1 => 'Sjómenn rata aftur.';
+
+  @override
+  String get story2 => 'Fuglar eru farnir að fljúga á nóttunni.';
+
+  @override
+  String get story3 => 'Börn óska sér aftur við stjörnurnar.';
+
+  @override
+  String get story4 => 'Tunglið er aftur meðal gamalla vina.';
+
+  @override
+  String get story5 => 'Myrkrið hvarf bak við sjóndeildarhringinn.';
+
+  @override
+  String get story6 => 'Fjarlægir heimar hafa séð ljós þitt.';
+
+  @override
+  String get story7 => 'Himinninn syngur á ný.';
+
+  @override
+  String get story8 => 'Allar stjörnur skína. Þessi himinn er nú þinn.';
+
+  @override
   String get calendar => 'Dagatal';
 
   @override

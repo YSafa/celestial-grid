@@ -908,6 +908,40 @@ class AppLocalizationsId extends AppLocalizations {
       'Hanya untuk seru-seruan: tanpa debu bintang, rekor, atau runtunan.';
 
   @override
+  String get sky => 'Langit';
+
+  @override
+  String get skyNote =>
+      'Setiap level yang kamu selesaikan menyalakan satu bintang, setiap 10 level satu rasi bintang.';
+
+  @override
+  String get constellationDone => 'Rasi bintang lengkap!';
+
+  @override
+  String get story1 => 'Para pelaut menemukan jalan lagi.';
+
+  @override
+  String get story2 => 'Burung-burung mulai terbang di malam hari.';
+
+  @override
+  String get story3 => 'Anak-anak kembali memohon pada bintang.';
+
+  @override
+  String get story4 => 'Bulan kembali bersama sahabat lamanya.';
+
+  @override
+  String get story5 => 'Kegelapan mundur ke balik cakrawala.';
+
+  @override
+  String get story6 => 'Dunia yang jauh telah melihat cahayamu.';
+
+  @override
+  String get story7 => 'Langit bernyanyi lagi.';
+
+  @override
+  String get story8 => 'Semua bintang bersinar. Langit ini kini milikmu.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

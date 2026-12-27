@@ -909,6 +909,40 @@ class AppLocalizationsNb extends AppLocalizations {
       'Bare for moro skyld: ingen stjernestøv, rekorder eller rekke.';
 
   @override
+  String get sky => 'Himmel';
+
+  @override
+  String get skyNote =>
+      'Hvert brett du løser tenner en stjerne, og hvert 10. brett et stjernebilde.';
+
+  @override
+  String get constellationDone => 'Stjernebilde fullført!';
+
+  @override
+  String get story1 => 'Sjøfolk finner veien igjen.';
+
+  @override
+  String get story2 => 'Fugler har begynt å fly om natten.';
+
+  @override
+  String get story3 => 'Barn ønsker seg noe av stjernene igjen.';
+
+  @override
+  String get story4 => 'Månen er tilbake blant gamle venner.';
+
+  @override
+  String get story5 => 'Mørket trakk seg bak horisonten.';
+
+  @override
+  String get story6 => 'Fjerne verdener har sett lyset ditt.';
+
+  @override
+  String get story7 => 'Himmelen synger igjen.';
+
+  @override
+  String get story8 => 'Alle stjernene skinner. Denne himmelen er din nå.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

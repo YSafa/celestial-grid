@@ -902,6 +902,40 @@ class AppLocalizationsFa extends AppLocalizations {
       'فقط برای سرگرمی: بدون غبار ستاره، رکورد یا زنجیره.';
 
   @override
+  String get sky => 'آسمان';
+
+  @override
+  String get skyNote =>
+      'هر مرحله‌ای که حل کنی یک ستاره روشن می‌کند و هر ۱۰ مرحله یک صورت فلکی.';
+
+  @override
+  String get constellationDone => 'صورت فلکی کامل شد!';
+
+  @override
+  String get story1 => 'دریانوردان دوباره راهشان را یافتند.';
+
+  @override
+  String get story2 => 'پرنده‌ها پرواز شبانه را آغاز کردند.';
+
+  @override
+  String get story3 => 'بچه‌ها باز با ستاره‌ها آرزو می‌کنند.';
+
+  @override
+  String get story4 => 'ماه به دوستان قدیمی‌اش پیوست.';
+
+  @override
+  String get story5 => 'تاریکی پشت افق عقب نشست.';
+
+  @override
+  String get story6 => 'دنیاهای دور نور تو را دیدند.';
+
+  @override
+  String get story7 => 'آسمان دوباره آواز می‌خواند.';
+
+  @override
+  String get story8 => 'همهٔ ستاره‌ها می‌درخشند. این آسمان حالا مال توست.';
+
+  @override
   String get calendar => 'تقویم';
 
   @override

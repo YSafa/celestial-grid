@@ -898,6 +898,40 @@ class AppLocalizationsKa extends AppLocalizations {
       'მხოლოდ გასართობად: ვარსკვლავის მტვრის, რეკორდისა და სერიის გარეშე.';
 
   @override
+  String get sky => 'ცა';
+
+  @override
+  String get skyNote =>
+      'ყოველი ამოხსნილი დონე ერთ ვარსკვლავს ანთებს, ყოველი 10 დონე — თანავარსკვლავედს.';
+
+  @override
+  String get constellationDone => 'თანავარსკვლავედი დასრულებულია!';
+
+  @override
+  String get story1 => 'მეზღვაურებმა კვლავ იპოვეს გზა.';
+
+  @override
+  String get story2 => 'ჩიტებმა ღამით ფრენა დაიწყეს.';
+
+  @override
+  String get story3 => 'ბავშვები კვლავ უთქვამენ სურვილს ვარსკვლავებს.';
+
+  @override
+  String get story4 => 'მთვარე ძველ მეგობრებს დაუბრუნდა.';
+
+  @override
+  String get story5 => 'სიბნელემ ჰორიზონტს მიღმა დაიხია.';
+
+  @override
+  String get story6 => 'შორეულმა სამყაროებმა შენი შუქი დაინახეს.';
+
+  @override
+  String get story7 => 'ცა კვლავ მღერის.';
+
+  @override
+  String get story8 => 'ყველა ვარსკვლავი ანათებს. ეს ცა ახლა შენია.';
+
+  @override
   String get calendar => 'კალენდარი';
 
   @override

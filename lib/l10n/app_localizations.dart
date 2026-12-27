@@ -1335,6 +1335,72 @@ abstract class AppLocalizations {
   /// **'Sadece eğlencesine: yıldız tozu, rekor ve seri kazandırmaz.'**
   String get freePlayNote;
 
+  /// No description provided for @sky.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gökyüzü'**
+  String get sky;
+
+  /// No description provided for @skyNote.
+  ///
+  /// In tr, this message translates to:
+  /// **'Çözdüğün her bölüm bir yıldız yakar, 10 bölüm bir takımyıldız.'**
+  String get skyNote;
+
+  /// No description provided for @constellationDone.
+  ///
+  /// In tr, this message translates to:
+  /// **'Takımyıldız tamamlandı!'**
+  String get constellationDone;
+
+  /// No description provided for @story1.
+  ///
+  /// In tr, this message translates to:
+  /// **'Denizciler yeniden yolunu buldu.'**
+  String get story1;
+
+  /// No description provided for @story2.
+  ///
+  /// In tr, this message translates to:
+  /// **'Kuşlar geceleri uçmaya başladı.'**
+  String get story2;
+
+  /// No description provided for @story3.
+  ///
+  /// In tr, this message translates to:
+  /// **'Çocuklar yine yıldızlardan dilek tutuyor.'**
+  String get story3;
+
+  /// No description provided for @story4.
+  ///
+  /// In tr, this message translates to:
+  /// **'Ay, eski dostlarına kavuştu.'**
+  String get story4;
+
+  /// No description provided for @story5.
+  ///
+  /// In tr, this message translates to:
+  /// **'Karanlık ufkun arkasına çekildi.'**
+  String get story5;
+
+  /// No description provided for @story6.
+  ///
+  /// In tr, this message translates to:
+  /// **'Uzak dünyalar ışığını gördü.'**
+  String get story6;
+
+  /// No description provided for @story7.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gökyüzü yeniden şarkı söylüyor.'**
+  String get story7;
+
+  /// No description provided for @story8.
+  ///
+  /// In tr, this message translates to:
+  /// **'Bütün yıldızlar yandı. Bu gökyüzü artık senin.'**
+  String get story8;
+
   /// No description provided for @calendar.
   ///
   /// In tr, this message translates to:

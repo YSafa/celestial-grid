@@ -6,6 +6,18 @@ Player-facing changes of Celestial Grid, newest first. Versions follow
 `+` in `pubspec.yaml` goes up by one for every APK/AAB that leaves the
 computer. Work that is not in a shared build yet goes under *Unreleased*.
 
+## 2.3.0 — 2026-12-27
+
+### Added
+- The constellation journey: every level solved for the first time lights a
+  star, every 10 levels complete one of 40 constellations (then once more in
+  gold). It follows from the level, so everyone's sky is already lit.
+- On the way to the next level the won star flies to its place and draws its
+  line (about a second; a tap skips it). The tenth completes the
+  constellation, with its name, the 10-level reward and, every fifth time, a
+  line of a short story. No full-screen ad then: it waits for the next win.
+- The sky: the constellation above the menu's title opens all of them.
+
 ## 2.2.0 — 2026-12-27
 
 ### Added

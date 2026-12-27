@@ -899,6 +899,40 @@ class AppLocalizationsRu extends AppLocalizations {
       'Просто для удовольствия: без звёздной пыли, рекордов и серии.';
 
   @override
+  String get sky => 'Небо';
+
+  @override
+  String get skyNote =>
+      'Каждый пройденный уровень зажигает звезду, каждые 10 уровней — созвездие.';
+
+  @override
+  String get constellationDone => 'Созвездие завершено!';
+
+  @override
+  String get story1 => 'Моряки снова находят путь.';
+
+  @override
+  String get story2 => 'Птицы начали летать по ночам.';
+
+  @override
+  String get story3 => 'Дети снова загадывают желания на звёзды.';
+
+  @override
+  String get story4 => 'Луна снова среди старых друзей.';
+
+  @override
+  String get story5 => 'Тьма отступила за горизонт.';
+
+  @override
+  String get story6 => 'Далёкие миры увидели твой свет.';
+
+  @override
+  String get story7 => 'Небо снова поёт.';
+
+  @override
+  String get story8 => 'Все звёзды сияют. Это небо теперь твоё.';
+
+  @override
   String get calendar => 'Календарь';
 
   @override

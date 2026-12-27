@@ -900,6 +900,41 @@ class AppLocalizationsIg extends AppLocalizations {
       'Naanị maka ntụrụndụ: enweghị ájá kpakpando, ihe ndekọ ma ọ bụ usoro.';
 
   @override
+  String get sky => 'Mbara igwe';
+
+  @override
+  String get skyNote =>
+      'Ọkwa ọ bụla i doziri na-amụnye otu kpakpando, ọkwa 10 ọ bụla otu ìgwè kpakpando.';
+
+  @override
+  String get constellationDone => 'Ìgwè kpakpando zuru ezu!';
+
+  @override
+  String get story1 => 'Ndị ọkwọ ụgbọ mmiri achọtala ụzọ ha ọzọ.';
+
+  @override
+  String get story2 => 'Nnụnụ amalitela ife efe n\'abalị.';
+
+  @override
+  String get story3 => 'Ụmụaka na-arịọ kpakpando arịrịọ ọzọ.';
+
+  @override
+  String get story4 => 'Ọnwa alaghachiri na ndị enyi ya ochie.';
+
+  @override
+  String get story5 => 'Ọchịchịrị alaghachiri n\'azụ mbara igwe.';
+
+  @override
+  String get story6 => 'Ụwa ndị dị anya ahụla ìhè gị.';
+
+  @override
+  String get story7 => 'Mbara igwe na-abụ abụ ọzọ.';
+
+  @override
+  String get story8 =>
+      'Kpakpando niile na-enwu. Mbara igwe a bụ nke gị ugbu a.';
+
+  @override
   String get calendar => 'Kalenda';
 
   @override

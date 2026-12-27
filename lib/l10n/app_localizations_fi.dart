@@ -901,6 +901,40 @@ class AppLocalizationsFi extends AppLocalizations {
       'Vain huvin vuoksi: ei tähtipölyä, ennätyksiä tai putkea.';
 
   @override
+  String get sky => 'Taivas';
+
+  @override
+  String get skyNote =>
+      'Jokainen ratkaistu taso sytyttää tähden, joka 10. taso tähdistön.';
+
+  @override
+  String get constellationDone => 'Tähdistö valmis!';
+
+  @override
+  String get story1 => 'Merenkulkijat löytävät taas tiensä.';
+
+  @override
+  String get story2 => 'Linnut alkoivat lentää öisin.';
+
+  @override
+  String get story3 => 'Lapset toivovat taas tähdiltä.';
+
+  @override
+  String get story4 => 'Kuu on jälleen vanhojen ystävien seurassa.';
+
+  @override
+  String get story5 => 'Pimeys vetäytyi horisontin taa.';
+
+  @override
+  String get story6 => 'Kaukaiset maailmat näkivät valosi.';
+
+  @override
+  String get story7 => 'Taivas laulaa taas.';
+
+  @override
+  String get story8 => 'Kaikki tähdet loistavat. Tämä taivas on nyt sinun.';
+
+  @override
   String get calendar => 'Kalenteri';
 
   @override

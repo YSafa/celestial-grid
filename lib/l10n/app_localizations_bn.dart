@@ -898,6 +898,40 @@ class AppLocalizationsBn extends AppLocalizations {
   String get freePlayNote => 'শুধু মজার জন্য: তারার ধুলো, রেকর্ড বা ধারা নেই।';
 
   @override
+  String get sky => 'আকাশ';
+
+  @override
+  String get skyNote =>
+      'প্রতিটি সমাধান করা লেভেল একটি তারা জ্বালায়, প্রতি ১০ লেভেলে একটি তারামণ্ডল।';
+
+  @override
+  String get constellationDone => 'তারামণ্ডল সম্পূর্ণ!';
+
+  @override
+  String get story1 => 'নাবিকেরা আবার পথ খুঁজে পেয়েছে।';
+
+  @override
+  String get story2 => 'পাখিরা রাতে উড়তে শুরু করেছে।';
+
+  @override
+  String get story3 => 'শিশুরা আবার তারার কাছে ইচ্ছা জানায়।';
+
+  @override
+  String get story4 => 'চাঁদ পুরোনো বন্ধুদের কাছে ফিরেছে।';
+
+  @override
+  String get story5 => 'অন্ধকার দিগন্তের ওপারে সরে গেছে।';
+
+  @override
+  String get story6 => 'দূরের জগৎ তোমার আলো দেখেছে।';
+
+  @override
+  String get story7 => 'আকাশ আবার গান গাইছে।';
+
+  @override
+  String get story8 => 'সব তারা জ্বলছে। এই আকাশ এখন তোমার।';
+
+  @override
   String get calendar => 'ক্যালেন্ডার';
 
   @override

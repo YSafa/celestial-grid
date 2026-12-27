@@ -887,6 +887,40 @@ class AppLocalizationsLo extends AppLocalizations {
       'ເພື່ອຄວາມມ່ວນເທົ່ານັ້ນ: ບໍ່ມີຝຸ່ນດາວ, ສະຖິຕິ ຫຼື ສະຕຣີກ.';
 
   @override
+  String get sky => 'ທ້ອງຟ້າ';
+
+  @override
+  String get skyNote =>
+      'ທຸກດ່ານທີ່ແກ້ໄດ້ຈະຈູດດາວໜຶ່ງດວງ, ທຸກ 10 ດ່ານໄດ້ກຸ່ມດາວໜຶ່ງກຸ່ມ.';
+
+  @override
+  String get constellationDone => 'ກຸ່ມດາວສຳເລັດແລ້ວ!';
+
+  @override
+  String get story1 => 'ຊາວເຮືອພົບທາງອີກຄັ້ງ.';
+
+  @override
+  String get story2 => 'ນົກເລີ່ມບິນຕອນກາງຄືນ.';
+
+  @override
+  String get story3 => 'ເດັກນ້ອຍຂໍພອນຈາກດາວອີກຄັ້ງ.';
+
+  @override
+  String get story4 => 'ດວງຈັນກັບໄປຫາໝູ່ເກົ່າ.';
+
+  @override
+  String get story5 => 'ຄວາມມືດຖອຍໄປຫຼັງຂອບຟ້າ.';
+
+  @override
+  String get story6 => 'ໂລກທີ່ຫ່າງໄກໄດ້ເຫັນແສງຂອງເຈົ້າ.';
+
+  @override
+  String get story7 => 'ທ້ອງຟ້າຮ້ອງເພງອີກຄັ້ງ.';
+
+  @override
+  String get story8 => 'ດາວທຸກດວງສ່ອງແສງ. ທ້ອງຟ້ານີ້ເປັນຂອງເຈົ້າແລ້ວ.';
+
+  @override
   String get calendar => 'ປະຕິທິນ';
 
   @override

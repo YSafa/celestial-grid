@@ -831,6 +831,39 @@ class AppLocalizationsKo extends AppLocalizations {
   String get freePlayNote => '재미로만 즐겨요: 별가루, 기록, 연속 기록은 없어요.';
 
   @override
+  String get sky => '밤하늘';
+
+  @override
+  String get skyNote => '레벨을 풀 때마다 별 하나가, 10레벨마다 별자리 하나가 빛나요.';
+
+  @override
+  String get constellationDone => '별자리 완성!';
+
+  @override
+  String get story1 => '뱃사람들이 다시 길을 찾았어요.';
+
+  @override
+  String get story2 => '새들이 밤에도 날기 시작했어요.';
+
+  @override
+  String get story3 => '아이들이 다시 별에게 소원을 빌어요.';
+
+  @override
+  String get story4 => '달이 옛 친구들 곁으로 돌아왔어요.';
+
+  @override
+  String get story5 => '어둠이 지평선 너머로 물러났어요.';
+
+  @override
+  String get story6 => '머나먼 세계가 당신의 빛을 보았어요.';
+
+  @override
+  String get story7 => '하늘이 다시 노래해요.';
+
+  @override
+  String get story8 => '모든 별이 빛나요. 이 하늘은 이제 당신의 것이에요.';
+
+  @override
   String get calendar => '달력';
 
   @override

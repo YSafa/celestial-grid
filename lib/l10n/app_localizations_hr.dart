@@ -899,6 +899,40 @@ class AppLocalizationsHr extends AppLocalizations {
       'Samo za zabavu: bez zvjezdane prašine, rekorda i niza.';
 
   @override
+  String get sky => 'Nebo';
+
+  @override
+  String get skyNote =>
+      'Svaka riješena razina pali jednu zvijezdu, svakih 10 razina jedno zviježđe.';
+
+  @override
+  String get constellationDone => 'Zviježđe dovršeno!';
+
+  @override
+  String get story1 => 'Mornari opet pronalaze put.';
+
+  @override
+  String get story2 => 'Ptice su počele letjeti noću.';
+
+  @override
+  String get story3 => 'Djeca opet zamišljaju želje uz zvijezde.';
+
+  @override
+  String get story4 => 'Mjesec je opet među starim prijateljima.';
+
+  @override
+  String get story5 => 'Tama se povukla iza obzora.';
+
+  @override
+  String get story6 => 'Daleki svjetovi vidjeli su tvoje svjetlo.';
+
+  @override
+  String get story7 => 'Nebo opet pjeva.';
+
+  @override
+  String get story8 => 'Sve zvijezde sjaje. Ovo je nebo sada tvoje.';
+
+  @override
   String get calendar => 'Kalendar';
 
   @override

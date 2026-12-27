@@ -898,6 +898,40 @@ class AppLocalizationsSl extends AppLocalizations {
       'Samo za zabavo: brez zvezdnega prahu, rekordov in niza.';
 
   @override
+  String get sky => 'Nebo';
+
+  @override
+  String get skyNote =>
+      'Vsaka rešena stopnja prižge zvezdo, vsakih 10 stopenj ozvezdje.';
+
+  @override
+  String get constellationDone => 'Ozvezdje dokončano!';
+
+  @override
+  String get story1 => 'Mornarji spet najdejo pot.';
+
+  @override
+  String get story2 => 'Ptice so začele leteti ponoči.';
+
+  @override
+  String get story3 => 'Otroci si spet nekaj zaželijo ob zvezdah.';
+
+  @override
+  String get story4 => 'Luna je spet med starimi prijatelji.';
+
+  @override
+  String get story5 => 'Tema se je umaknila za obzorje.';
+
+  @override
+  String get story6 => 'Daljni svetovi so videli tvojo svetlobo.';
+
+  @override
+  String get story7 => 'Nebo spet poje.';
+
+  @override
+  String get story8 => 'Vse zvezde sijejo. To nebo je zdaj tvoje.';
+
+  @override
   String get calendar => 'Koledar';
 
   @override

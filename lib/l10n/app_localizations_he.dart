@@ -895,6 +895,39 @@ class AppLocalizationsHe extends AppLocalizations {
   String get freePlayNote => 'רק בשביל הכיף: בלי אבק כוכבים, שיאים או רצף.';
 
   @override
+  String get sky => 'שמיים';
+
+  @override
+  String get skyNote => 'כל שלב שנפתר מדליק כוכב, וכל 10 שלבים קבוצת כוכבים.';
+
+  @override
+  String get constellationDone => 'קבוצת הכוכבים הושלמה!';
+
+  @override
+  String get story1 => 'המלחים שוב מוצאים את דרכם.';
+
+  @override
+  String get story2 => 'הציפורים התחילו לעוף בלילה.';
+
+  @override
+  String get story3 => 'ילדים שוב מביעים משאלות לכוכבים.';
+
+  @override
+  String get story4 => 'הירח חזר אל חבריו הוותיקים.';
+
+  @override
+  String get story5 => 'החושך נסוג אל מעבר לאופק.';
+
+  @override
+  String get story6 => 'עולמות רחוקים ראו את האור שלך.';
+
+  @override
+  String get story7 => 'השמיים שרים שוב.';
+
+  @override
+  String get story8 => 'כל הכוכבים זורחים. השמיים האלה עכשיו שלך.';
+
+  @override
   String get calendar => 'לוח שנה';
 
   @override

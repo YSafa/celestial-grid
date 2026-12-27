@@ -910,6 +910,40 @@ class AppLocalizationsSv extends AppLocalizations {
       'Bara för skojs skull: inget stjärnstoft, inga rekord och ingen svit.';
 
   @override
+  String get sky => 'Himmel';
+
+  @override
+  String get skyNote =>
+      'Varje nivå du löser tänder en stjärna, var 10:e nivå en stjärnbild.';
+
+  @override
+  String get constellationDone => 'Stjärnbilden är klar!';
+
+  @override
+  String get story1 => 'Sjömän hittar vägen igen.';
+
+  @override
+  String get story2 => 'Fåglar har börjat flyga om natten.';
+
+  @override
+  String get story3 => 'Barn önskar sig något av stjärnorna igen.';
+
+  @override
+  String get story4 => 'Månen är tillbaka bland gamla vänner.';
+
+  @override
+  String get story5 => 'Mörkret drog sig bakom horisonten.';
+
+  @override
+  String get story6 => 'Avlägsna världar har sett ditt ljus.';
+
+  @override
+  String get story7 => 'Himlen sjunger igen.';
+
+  @override
+  String get story8 => 'Alla stjärnor lyser. Den här himlen är din nu.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

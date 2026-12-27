@@ -903,6 +903,40 @@ class AppLocalizationsHu extends AppLocalizations {
       'Csak a móka kedvéért: nincs csillagpor, rekord vagy sorozat.';
 
   @override
+  String get sky => 'Égbolt';
+
+  @override
+  String get skyNote =>
+      'Minden megoldott pálya egy csillagot gyújt, minden 10 pálya egy csillagképet.';
+
+  @override
+  String get constellationDone => 'Kész a csillagkép!';
+
+  @override
+  String get story1 => 'A tengerészek újra megtalálják az utat.';
+
+  @override
+  String get story2 => 'A madarak éjjel is repülni kezdtek.';
+
+  @override
+  String get story3 => 'A gyerekek újra kívánnak a csillagoktól.';
+
+  @override
+  String get story4 => 'A hold újra régi barátai között van.';
+
+  @override
+  String get story5 => 'A sötétség a látóhatár mögé húzódott.';
+
+  @override
+  String get story6 => 'Távoli világok látták a fényedet.';
+
+  @override
+  String get story7 => 'Az égbolt újra énekel.';
+
+  @override
+  String get story8 => 'Minden csillag ragyog. Ez az égbolt már a tiéd.';
+
+  @override
   String get calendar => 'Naptár';
 
   @override

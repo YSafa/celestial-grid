@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' show ProviderListenable;
 import 'package:material_ui/material_ui.dart';
 
+import '../core/constellations.dart';
 import '../core/daily.dart';
 import '../core/daily_calendar.dart';
 import '../core/duel.dart';
@@ -164,7 +165,12 @@ class _GameScreenState extends ConsumerState<GameScreen> {
       // A full-screen ad is shown when leaving this win screen: request it
       // now, only when one is due (never earlier, so none goes unshown).
       if (!after.isDaily &&
-          ref.read(adsProvider.notifier).interstitialDue(after.level)) {
+          ref
+              .read(adsProvider.notifier)
+              .interstitialDue(
+                after.level,
+                completesConstellation: _newStar(after)?.completes ?? false,
+              )) {
         ref.read(adServiceProvider).prepareInterstitial();
       } else if (after.newTimeRecord || after.newMoveRecord) {
         // A happy moment without an ad to follow.
@@ -242,6 +248,11 @@ class _GameScreenState extends ConsumerState<GameScreen> {
     });
   }
 
+  /// The star that winning [game] lights: only a first solve does (it is the
+  /// one that earns dust).
+  static NewStar? _newStar(GameState game) =>
+      game.isWon && game.reward.dust > 0 ? NewStar.ofLevel(game.level) : null;
+
   /// Leaves the win screen with [go] (next level or menu), first showing a
   /// full-screen ad when one is due (see [AdsController.interstitialDue]).
   /// An ad that was not ready in time stays due for the next win.
@@ -253,6 +264,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
         counter.interstitialDue(
           game.level,
           watchedRewarded: game.rewardDoubled,
+          completesConstellation: _newStar(game)?.completes ?? false,
         )) {
       if (await ads.showInterstitial()) counter.interstitialShown();
       if (!mounted) return;
@@ -479,6 +491,7 @@ class _GameScreenState extends ConsumerState<GameScreen> {
                           Navigator.of(context),
                           game.level + 1,
                           replace: true,
+                          newStar: _newStar(game),
                         ),
                       ),
                       onMenu: () => _leaveWin(game, _backToMenu),

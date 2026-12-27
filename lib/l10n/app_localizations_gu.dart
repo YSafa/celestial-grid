@@ -900,6 +900,40 @@ class AppLocalizationsGu extends AppLocalizations {
       'ફક્ત મજા માટે: તારાની ધૂળ, રેકોર્ડ કે સિલસિલો નહીં.';
 
   @override
+  String get sky => 'આકાશ';
+
+  @override
+  String get skyNote =>
+      'તમે ઉકેલેલું દરેક લેવલ એક તારો પ્રગટાવે છે, દર 10 લેવલે એક નક્ષત્રમંડળ.';
+
+  @override
+  String get constellationDone => 'નક્ષત્રમંડળ પૂર્ણ!';
+
+  @override
+  String get story1 => 'નાવિકોને ફરી રસ્તો મળ્યો.';
+
+  @override
+  String get story2 => 'પક્ષીઓ રાત્રે ઊડવા લાગ્યાં.';
+
+  @override
+  String get story3 => 'બાળકો ફરી તારાઓ પાસે ઇચ્છા માગે છે.';
+
+  @override
+  String get story4 => 'ચંદ્ર જૂના મિત્રો પાસે પાછો આવ્યો.';
+
+  @override
+  String get story5 => 'અંધારું ક્ષિતિજ પાછળ સરી ગયું.';
+
+  @override
+  String get story6 => 'દૂરની દુનિયાઓએ તમારો પ્રકાશ જોયો.';
+
+  @override
+  String get story7 => 'આકાશ ફરી ગાઈ રહ્યું છે.';
+
+  @override
+  String get story8 => 'બધા તારા ઝળકે છે. આ આકાશ હવે તમારું છે.';
+
+  @override
   String get calendar => 'કેલેન્ડર';
 
   @override

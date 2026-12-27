@@ -912,6 +912,40 @@ class AppLocalizationsIt extends AppLocalizations {
       'Solo per divertimento: niente polvere di stelle, record o serie.';
 
   @override
+  String get sky => 'Cielo';
+
+  @override
+  String get skyNote =>
+      'Ogni livello risolto accende una stella, ogni 10 livelli una costellazione.';
+
+  @override
+  String get constellationDone => 'Costellazione completata!';
+
+  @override
+  String get story1 => 'I marinai ritrovano la rotta.';
+
+  @override
+  String get story2 => 'Gli uccelli hanno iniziato a volare di notte.';
+
+  @override
+  String get story3 => 'I bambini esprimono di nuovo desideri alle stelle.';
+
+  @override
+  String get story4 => 'La luna è tornata tra vecchi amici.';
+
+  @override
+  String get story5 => 'L\'oscurità si è ritirata dietro l\'orizzonte.';
+
+  @override
+  String get story6 => 'Mondi lontani hanno visto la tua luce.';
+
+  @override
+  String get story7 => 'Il cielo canta di nuovo.';
+
+  @override
+  String get story8 => 'Tutte le stelle brillano. Questo cielo ora è tuo.';
+
+  @override
   String get calendar => 'Calendario';
 
   @override

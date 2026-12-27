@@ -903,6 +903,41 @@ class AppLocalizationsHa extends AppLocalizations {
       'Don nishaɗi kawai: babu ƙurar taurari, bajinta ko jeri.';
 
   @override
+  String get sky => 'Sararin sama';
+
+  @override
+  String get skyNote =>
+      'Kowane mataki da ka warware yana kunna tauraro, kowane matakai 10 kuma taron taurari.';
+
+  @override
+  String get constellationDone => 'Taron taurari ya cika!';
+
+  @override
+  String get story1 => 'Matuƙan jirgin ruwa sun sake samun hanya.';
+
+  @override
+  String get story2 => 'Tsuntsaye sun fara tashi da dare.';
+
+  @override
+  String get story3 => 'Yara suna sake roƙon taurari.';
+
+  @override
+  String get story4 => 'Wata ya koma wurin tsofaffin abokansa.';
+
+  @override
+  String get story5 => 'Duhu ya koma bayan sararin sama.';
+
+  @override
+  String get story6 => 'Duniyoyi masu nisa sun ga haskenka.';
+
+  @override
+  String get story7 => 'Sararin sama yana sake waƙa.';
+
+  @override
+  String get story8 =>
+      'Dukan taurari suna haske. Wannan sararin sama naka ne yanzu.';
+
+  @override
   String get calendar => 'Kalanda';
 
   @override

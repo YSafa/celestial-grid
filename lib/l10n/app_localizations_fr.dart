@@ -912,6 +912,41 @@ class AppLocalizationsFr extends AppLocalizations {
       'Juste pour le plaisir : ni poussière d\'étoiles, ni records, ni série.';
 
   @override
+  String get sky => 'Ciel';
+
+  @override
+  String get skyNote =>
+      'Chaque niveau résolu allume une étoile, et tous les 10 niveaux une constellation.';
+
+  @override
+  String get constellationDone => 'Constellation terminée !';
+
+  @override
+  String get story1 => 'Les marins retrouvent leur chemin.';
+
+  @override
+  String get story2 => 'Les oiseaux se sont mis à voler la nuit.';
+
+  @override
+  String get story3 => 'Les enfants font à nouveau des vœux aux étoiles.';
+
+  @override
+  String get story4 => 'La lune a retrouvé ses vieux amis.';
+
+  @override
+  String get story5 => 'L\'obscurité s\'est retirée derrière l\'horizon.';
+
+  @override
+  String get story6 => 'Des mondes lointains ont vu ta lumière.';
+
+  @override
+  String get story7 => 'Le ciel chante à nouveau.';
+
+  @override
+  String get story8 =>
+      'Toutes les étoiles brillent. Ce ciel est à toi maintenant.';
+
+  @override
   String get calendar => 'Calendrier';
 
   @override

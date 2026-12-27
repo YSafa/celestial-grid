@@ -904,6 +904,41 @@ class AppLocalizationsFil extends AppLocalizations {
       'Pampasaya lang: walang alikabok ng bituin, rekord, o streak.';
 
   @override
+  String get sky => 'Langit';
+
+  @override
+  String get skyNote =>
+      'Bawat level na malutas mo ay may iniilawang bituin; bawat 10 level, isang konstelasyon.';
+
+  @override
+  String get constellationDone => 'Kumpleto ang konstelasyon!';
+
+  @override
+  String get story1 => 'Natagpuan muli ng mga mandaragat ang daan.';
+
+  @override
+  String get story2 => 'Nagsimulang lumipad sa gabi ang mga ibon.';
+
+  @override
+  String get story3 => 'Humihiling muli sa mga bituin ang mga bata.';
+
+  @override
+  String get story4 => 'Kasama na ulit ng buwan ang mga dating kaibigan.';
+
+  @override
+  String get story5 => 'Umatras ang dilim sa likod ng abot-tanaw.';
+
+  @override
+  String get story6 => 'Nakita ng malalayong mundo ang liwanag mo.';
+
+  @override
+  String get story7 => 'Umaawit muli ang langit.';
+
+  @override
+  String get story8 =>
+      'Nagniningning ang lahat ng bituin. Sa iyo na ang langit na ito.';
+
+  @override
   String get calendar => 'Kalendaryo';
 
   @override

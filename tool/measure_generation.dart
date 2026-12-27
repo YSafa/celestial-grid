@@ -16,6 +16,8 @@ void main() {
   times.sort();
   String ms(int us) => (us / 1000).toStringAsFixed(1);
   print('Levels 1-$count generated in ${total.elapsedMilliseconds} ms');
-  print('median ${ms(times[count ~/ 2])} ms, '
-      'p95 ${ms(times[(count * 0.95).floor()])} ms, max ${ms(times.last)} ms');
+  print(
+    'median ${ms(times[count ~/ 2])} ms, '
+    'p95 ${ms(times[(count * 0.95).floor()])} ms, max ${ms(times.last)} ms',
+  );
 }

@@ -901,6 +901,40 @@ class AppLocalizationsUr extends AppLocalizations {
       'صرف تفریح کے لیے: ستاروں کی دھول، ریکارڈ یا سلسلہ نہیں۔';
 
   @override
+  String get sky => 'آسمان';
+
+  @override
+  String get skyNote =>
+      'ہر حل شدہ لیول ایک ستارہ روشن کرتا ہے، ہر 10 لیول ایک جھرمٹ۔';
+
+  @override
+  String get constellationDone => 'جھرمٹ مکمل!';
+
+  @override
+  String get story1 => 'ملاحوں کو پھر راستہ مل گیا۔';
+
+  @override
+  String get story2 => 'پرندے رات کو اڑنے لگے۔';
+
+  @override
+  String get story3 => 'بچے پھر ستاروں سے دعا مانگتے ہیں۔';
+
+  @override
+  String get story4 => 'چاند پرانے دوستوں کے پاس لوٹ آیا۔';
+
+  @override
+  String get story5 => 'اندھیرا افق کے پیچھے ہٹ گیا۔';
+
+  @override
+  String get story6 => 'دور کی دنیاؤں نے آپ کی روشنی دیکھی۔';
+
+  @override
+  String get story7 => 'آسمان پھر گا رہا ہے۔';
+
+  @override
+  String get story8 => 'سب ستارے چمک رہے ہیں۔ یہ آسمان اب آپ کا ہے۔';
+
+  @override
   String get calendar => 'کیلنڈر';
 
   @override

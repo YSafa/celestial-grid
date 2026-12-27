@@ -903,6 +903,40 @@ class AppLocalizationsPa extends AppLocalizations {
       'ਸਿਰਫ਼ ਮਜ਼ੇ ਲਈ: ਤਾਰਿਆਂ ਦੀ ਧੂੜ, ਰਿਕਾਰਡ ਜਾਂ ਲੜੀ ਨਹੀਂ।';
 
   @override
+  String get sky => 'ਅਸਮਾਨ';
+
+  @override
+  String get skyNote =>
+      'ਤੁਹਾਡਾ ਹੱਲ ਕੀਤਾ ਹਰ ਪੱਧਰ ਇੱਕ ਤਾਰਾ ਜਗਾਉਂਦਾ ਹੈ, ਹਰ 10 ਪੱਧਰ ਇੱਕ ਤਾਰਾ-ਮੰਡਲ।';
+
+  @override
+  String get constellationDone => 'ਤਾਰਾ-ਮੰਡਲ ਪੂਰਾ!';
+
+  @override
+  String get story1 => 'ਮਲਾਹਾਂ ਨੂੰ ਫਿਰ ਰਾਹ ਮਿਲ ਗਿਆ।';
+
+  @override
+  String get story2 => 'ਪੰਛੀ ਰਾਤ ਨੂੰ ਉੱਡਣ ਲੱਗੇ।';
+
+  @override
+  String get story3 => 'ਬੱਚੇ ਫਿਰ ਤਾਰਿਆਂ ਤੋਂ ਮੰਨਤ ਮੰਗਦੇ ਹਨ।';
+
+  @override
+  String get story4 => 'ਚੰਦ ਪੁਰਾਣੇ ਦੋਸਤਾਂ ਕੋਲ ਮੁੜ ਆਇਆ।';
+
+  @override
+  String get story5 => 'ਹਨੇਰਾ ਦਿਸਹੱਦੇ ਪਿੱਛੇ ਚਲਾ ਗਿਆ।';
+
+  @override
+  String get story6 => 'ਦੂਰ ਦੀਆਂ ਦੁਨੀਆਂ ਨੇ ਤੁਹਾਡੀ ਰੌਸ਼ਨੀ ਵੇਖੀ।';
+
+  @override
+  String get story7 => 'ਅਸਮਾਨ ਫਿਰ ਗਾ ਰਿਹਾ ਹੈ।';
+
+  @override
+  String get story8 => 'ਸਾਰੇ ਤਾਰੇ ਚਮਕ ਰਹੇ ਹਨ। ਇਹ ਅਸਮਾਨ ਹੁਣ ਤੁਹਾਡਾ ਹੈ।';
+
+  @override
   String get calendar => 'ਕੈਲੰਡਰ';
 
   @override

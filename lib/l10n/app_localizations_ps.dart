@@ -902,6 +902,40 @@ class AppLocalizationsPs extends AppLocalizations {
       'یوازې د ساتېرۍ لپاره: د ستورو دوړې، ریکارډ او لړۍ نشته.';
 
   @override
+  String get sky => 'اسمان';
+
+  @override
+  String get skyNote =>
+      'هر حل شوی پړاو یو ستوری روښانوي، هر ۱۰ پړاوونه یو ستوریز ډله.';
+
+  @override
+  String get constellationDone => 'ستوریزه ډله بشپړه شوه!';
+
+  @override
+  String get story1 => 'سمندري مسافرو بیا لاره وموندله.';
+
+  @override
+  String get story2 => 'مرغانو د شپې الوتل پیل کړل.';
+
+  @override
+  String get story3 => 'ماشومان بیا له ستورو هیلې غواړي.';
+
+  @override
+  String get story4 => 'سپوږمۍ زړو ملګرو ته ستنه شوه.';
+
+  @override
+  String get story5 => 'تیاره د افق شاته پر شا شوه.';
+
+  @override
+  String get story6 => 'لرې نړیو ستا رڼا ولیده.';
+
+  @override
+  String get story7 => 'اسمان بیا سندرې وایي.';
+
+  @override
+  String get story8 => 'ټول ستوري ځلېږي. دا اسمان اوس ستا دی.';
+
+  @override
   String get calendar => 'کلیزه';
 
   @override

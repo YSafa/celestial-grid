@@ -900,6 +900,40 @@ class AppLocalizationsSr extends AppLocalizations {
       'Само за забаву: без звездане прашине, рекорда и низа.';
 
   @override
+  String get sky => 'Небо';
+
+  @override
+  String get skyNote =>
+      'Сваки решен ниво пали једну звезду, сваких 10 нивоа једно сазвежђе.';
+
+  @override
+  String get constellationDone => 'Сазвежђе завршено!';
+
+  @override
+  String get story1 => 'Морнари опет налазе пут.';
+
+  @override
+  String get story2 => 'Птице су почеле да лете ноћу.';
+
+  @override
+  String get story3 => 'Деца опет замишљају жеље уз звезде.';
+
+  @override
+  String get story4 => 'Месец је опет међу старим пријатељима.';
+
+  @override
+  String get story5 => 'Тама се повукла иза хоризонта.';
+
+  @override
+  String get story6 => 'Далеки светови су видели твоју светлост.';
+
+  @override
+  String get story7 => 'Небо опет пева.';
+
+  @override
+  String get story8 => 'Све звезде сијају. Ово небо је сада твоје.';
+
+  @override
   String get calendar => 'Календар';
 
   @override

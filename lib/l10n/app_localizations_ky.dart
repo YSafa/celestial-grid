@@ -903,6 +903,40 @@ class AppLocalizationsKy extends AppLocalizations {
       'Көңүл ачуу үчүн гана: жылдыз чаңы, рекорд жана серия жок.';
 
   @override
+  String get sky => 'Асман';
+
+  @override
+  String get skyNote =>
+      'Чечилген ар бир деңгээл бир жылдызды, ар 10 деңгээл бир топ жылдызды жагат.';
+
+  @override
+  String get constellationDone => 'Топ жылдыз бүттү!';
+
+  @override
+  String get story1 => 'Деңизчилер жолун кайра тапты.';
+
+  @override
+  String get story2 => 'Куштар түнкүсүн уча баштады.';
+
+  @override
+  String get story3 => 'Балдар кайрадан жылдыздарга карап тилек кылат.';
+
+  @override
+  String get story4 => 'Ай эски досторуна кайтты.';
+
+  @override
+  String get story5 => 'Караңгылык көк жээктин артына чегинди.';
+
+  @override
+  String get story6 => 'Алыскы дүйнөлөр жарыгыңды көрдү.';
+
+  @override
+  String get story7 => 'Асман кайра ырдап жатат.';
+
+  @override
+  String get story8 => 'Бардык жылдыздар жаркырап турат. Бул асман эми сеники.';
+
+  @override
   String get calendar => 'Календарь';
 
   @override

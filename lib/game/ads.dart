@@ -41,10 +41,16 @@ class AdsController extends Notifier<AdState> {
 
   /// Whether leaving the win screen of [level] should show a full-screen
   /// ad. Never for an ad-free player, in the first [AdRules.adFreeLevels]
-  /// levels, or right after the player chose to watch an ad on that win
-  /// screen.
-  bool interstitialDue(int level, {bool watchedRewarded = false}) =>
+  /// levels, right after the player chose to watch an ad on that win screen,
+  /// or when the win [completesConstellation]: that moment stays undisturbed
+  /// and the ad waits for the next win.
+  bool interstitialDue(
+    int level, {
+    bool watchedRewarded = false,
+    bool completesConstellation = false,
+  }) =>
       !state.adFree &&
+      !completesConstellation &&
       level > AdRules.adFreeLevels &&
       !watchedRewarded &&
       state.solvesSinceInterstitial >= AdRules.interstitialEvery;

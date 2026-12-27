@@ -903,6 +903,40 @@ class AppLocalizationsTk extends AppLocalizations {
       'Diňe güýmenje üçin: ýyldyz tozy, rekord we yzygiderlilik ýok.';
 
   @override
+  String get sky => 'Asman';
+
+  @override
+  String get skyNote =>
+      'Çözen her tapgyryň bir ýyldyzy, her 10 tapgyr bir ýyldyzlar toplumyny ýakýar.';
+
+  @override
+  String get constellationDone => 'Ýyldyzlar toplumy tamamlandy!';
+
+  @override
+  String get story1 => 'Deňizçiler ýoluny ýene tapdy.';
+
+  @override
+  String get story2 => 'Guşlar gijelerine uçup başlady.';
+
+  @override
+  String get story3 => 'Çagalar ýene ýyldyzlara seredip arzuw edýär.';
+
+  @override
+  String get story4 => 'Aý köne dostlaryna gowuşdy.';
+
+  @override
+  String get story5 => 'Garaňkylyk gözýetimiň aňyrsyna çekildi.';
+
+  @override
+  String get story6 => 'Uzak dünýäler yşygyňy gördi.';
+
+  @override
+  String get story7 => 'Asman ýene aýdym aýdýar.';
+
+  @override
+  String get story8 => 'Ähli ýyldyzlar ýalpyldaýar. Bu asman indi seniňki.';
+
+  @override
   String get calendar => 'Senenama';
 
   @override

@@ -903,6 +903,40 @@ class AppLocalizationsMn extends AppLocalizations {
       'Зөвхөн зугаа: одны тоос, дээд амжилт, цуваа байхгүй.';
 
   @override
+  String get sky => 'Тэнгэр';
+
+  @override
+  String get skyNote =>
+      'Тайлсан түвшин бүр нэг од, 10 түвшин тутам нэг одны орд асаана.';
+
+  @override
+  String get constellationDone => 'Одны орд бүрэн боллоо!';
+
+  @override
+  String get story1 => 'Далайчид замаа дахин оллоо.';
+
+  @override
+  String get story2 => 'Шувууд шөнөөр нисэж эхэллээ.';
+
+  @override
+  String get story3 => 'Хүүхдүүд оддоос дахин хүсэл гуйж байна.';
+
+  @override
+  String get story4 => 'Сар хуучин нөхөдтэйгөө уулзлаа.';
+
+  @override
+  String get story5 => 'Харанхуй тэнгэрийн хаяаны цаана ухарлаа.';
+
+  @override
+  String get story6 => 'Алс холын ертөнцүүд гэрлийг чинь харлаа.';
+
+  @override
+  String get story7 => 'Тэнгэр дахин дуулж байна.';
+
+  @override
+  String get story8 => 'Бүх од гялалзаж байна. Энэ тэнгэр одоо чинийх.';
+
+  @override
   String get calendar => 'Хуанли';
 
   @override

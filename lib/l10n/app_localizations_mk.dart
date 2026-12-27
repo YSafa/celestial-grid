@@ -903,6 +903,40 @@ class AppLocalizationsMk extends AppLocalizations {
       'Само за забава: без ѕвезден прав, рекорди и низа.';
 
   @override
+  String get sky => 'Небо';
+
+  @override
+  String get skyNote =>
+      'Секое решено ниво пали ѕвезда, секои 10 нивоа соѕвездие.';
+
+  @override
+  String get constellationDone => 'Соѕвездието е завршено!';
+
+  @override
+  String get story1 => 'Морнарите повторно го наоѓаат патот.';
+
+  @override
+  String get story2 => 'Птиците почнаа да летаат ноќе.';
+
+  @override
+  String get story3 => 'Децата повторно им посакуваат желби на ѕвездите.';
+
+  @override
+  String get story4 => 'Месечината е повторно меѓу старите пријатели.';
+
+  @override
+  String get story5 => 'Темнината се повлече зад хоризонтот.';
+
+  @override
+  String get story6 => 'Далечни светови ја видоа твојата светлина.';
+
+  @override
+  String get story7 => 'Небото повторно пее.';
+
+  @override
+  String get story8 => 'Сите ѕвезди сјаат. Ова небо сега е твое.';
+
+  @override
   String get calendar => 'Календар';
 
   @override

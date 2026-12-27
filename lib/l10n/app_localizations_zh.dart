@@ -854,6 +854,39 @@ class AppLocalizationsZh extends AppLocalizations {
   String get freePlayNote => '仅供娱乐：没有星尘、纪录或连胜。';
 
   @override
+  String get sky => '星空';
+
+  @override
+  String get skyNote => '每完成一关点亮一颗星，每10关点亮一个星座。';
+
+  @override
+  String get constellationDone => '星座完成！';
+
+  @override
+  String get story1 => '水手们重新找到了航向。';
+
+  @override
+  String get story2 => '鸟儿开始在夜里飞翔。';
+
+  @override
+  String get story3 => '孩子们又对着星星许愿。';
+
+  @override
+  String get story4 => '月亮与老朋友重逢。';
+
+  @override
+  String get story5 => '黑暗退到了地平线之后。';
+
+  @override
+  String get story6 => '遥远的世界看见了你的光。';
+
+  @override
+  String get story7 => '天空再次歌唱。';
+
+  @override
+  String get story8 => '所有星星都在闪耀。这片天空现在属于你。';
+
+  @override
   String get calendar => '日历';
 
   @override
@@ -2022,6 +2055,39 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get freePlayNote => '僅供娛樂：沒有星塵、紀錄或連勝。';
+
+  @override
+  String get sky => '星空';
+
+  @override
+  String get skyNote => '每完成一關點亮一顆星，每10關點亮一個星座。';
+
+  @override
+  String get constellationDone => '星座完成！';
+
+  @override
+  String get story1 => '水手們重新找到了航向。';
+
+  @override
+  String get story2 => '鳥兒開始在夜裡飛翔。';
+
+  @override
+  String get story3 => '孩子們又對著星星許願。';
+
+  @override
+  String get story4 => '月亮與老朋友重逢。';
+
+  @override
+  String get story5 => '黑暗退到了地平線之後。';
+
+  @override
+  String get story6 => '遙遠的世界看見了你的光。';
+
+  @override
+  String get story7 => '天空再次歌唱。';
+
+  @override
+  String get story8 => '所有星星都在閃耀。這片天空現在屬於你。';
 
   @override
   String get calendar => '日曆';

@@ -900,6 +900,40 @@ class AppLocalizationsLt extends AppLocalizations {
       'Tik pramogai: be žvaigždžių dulkių, rekordų ir serijos.';
 
   @override
+  String get sky => 'Dangus';
+
+  @override
+  String get skyNote =>
+      'Kiekvienas įveiktas lygis uždega žvaigždę, kas 10 lygių – žvaigždyną.';
+
+  @override
+  String get constellationDone => 'Žvaigždynas užbaigtas!';
+
+  @override
+  String get story1 => 'Jūreiviai vėl randa kelią.';
+
+  @override
+  String get story2 => 'Paukščiai pradėjo skraidyti naktį.';
+
+  @override
+  String get story3 => 'Vaikai vėl galvoja norus žiūrėdami į žvaigždes.';
+
+  @override
+  String get story4 => 'Mėnulis vėl tarp senų draugų.';
+
+  @override
+  String get story5 => 'Tamsa pasitraukė už horizonto.';
+
+  @override
+  String get story6 => 'Tolimi pasauliai pamatė tavo šviesą.';
+
+  @override
+  String get story7 => 'Dangus vėl dainuoja.';
+
+  @override
+  String get story8 => 'Visos žvaigždės šviečia. Šis dangus dabar tavo.';
+
+  @override
   String get calendar => 'Kalendorius';
 
   @override

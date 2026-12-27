@@ -956,6 +956,40 @@ class AppLocalizationsEn extends AppLocalizations {
   String get freePlayNote => 'Just for fun: no star dust, records or streak.';
 
   @override
+  String get sky => 'Sky';
+
+  @override
+  String get skyNote =>
+      'Every level you solve lights a star, every 10 levels a constellation.';
+
+  @override
+  String get constellationDone => 'Constellation complete!';
+
+  @override
+  String get story1 => 'Sailors find their way again.';
+
+  @override
+  String get story2 => 'Birds have begun to fly by night.';
+
+  @override
+  String get story3 => 'Children are wishing upon stars again.';
+
+  @override
+  String get story4 => 'The moon is back among old friends.';
+
+  @override
+  String get story5 => 'The darkness withdrew behind the horizon.';
+
+  @override
+  String get story6 => 'Distant worlds have seen your light.';
+
+  @override
+  String get story7 => 'The sky is singing again.';
+
+  @override
+  String get story8 => 'Every star is shining. This sky is yours now.';
+
+  @override
   String get calendar => 'Calendar';
 
   @override

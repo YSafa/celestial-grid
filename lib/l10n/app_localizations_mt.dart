@@ -899,6 +899,40 @@ class AppLocalizationsMt extends AppLocalizations {
       'Għall-gost biss: l-ebda trab tal-istilel, rekords jew sensiela.';
 
   @override
+  String get sky => 'Sema';
+
+  @override
+  String get skyNote =>
+      'Kull livell li ssolvi jixgħel stilla, u kull 10 livelli kostellazzjoni.';
+
+  @override
+  String get constellationDone => 'Kostellazzjoni lesta!';
+
+  @override
+  String get story1 => 'Il-baħrin reġgħu sabu triqithom.';
+
+  @override
+  String get story2 => 'L-għasafar bdew itiru billejl.';
+
+  @override
+  String get story3 => 'It-tfal reġgħu jixtiequ xewqa lill-istilel.';
+
+  @override
+  String get story4 => 'Il-qamar reġa\' fost ħbieb qodma.';
+
+  @override
+  String get story5 => 'Id-dlam irtira wara x-xefaq.';
+
+  @override
+  String get story6 => 'Dinjiet imbiegħda raw id-dawl tiegħek.';
+
+  @override
+  String get story7 => 'Is-sema qed ikanta mill-ġdid.';
+
+  @override
+  String get story8 => 'L-istilel kollha jiddu. Dan is-sema issa tiegħek.';
+
+  @override
   String get calendar => 'Kalendarju';
 
   @override

@@ -909,6 +909,40 @@ class AppLocalizationsDa extends AppLocalizations {
       'Kun for sjov: ingen stjernestøv, rekorder eller stime.';
 
   @override
+  String get sky => 'Himmel';
+
+  @override
+  String get skyNote =>
+      'Hver bane, du løser, tænder en stjerne, og hver 10. bane et stjernebillede.';
+
+  @override
+  String get constellationDone => 'Stjernebillede fuldført!';
+
+  @override
+  String get story1 => 'Sømænd finder igen vej.';
+
+  @override
+  String get story2 => 'Fugle er begyndt at flyve om natten.';
+
+  @override
+  String get story3 => 'Børn ønsker igen ved stjernerne.';
+
+  @override
+  String get story4 => 'Månen er tilbage blandt gamle venner.';
+
+  @override
+  String get story5 => 'Mørket trak sig bag horisonten.';
+
+  @override
+  String get story6 => 'Fjerne verdener har set dit lys.';
+
+  @override
+  String get story7 => 'Himlen synger igen.';
+
+  @override
+  String get story8 => 'Alle stjerner skinner. Denne himmel er nu din.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

@@ -902,6 +902,41 @@ class AppLocalizationsXh extends AppLocalizations {
       'Yolonwabo kuphela: akukho luthuli lweenkwenkwezi, zirekhodi okanye uthotho.';
 
   @override
+  String get sky => 'Isibhakabhaka';
+
+  @override
+  String get skyNote =>
+      'Inqanaba ngalinye olisombululayo likhanyisa inkwenkwezi, amanqanaba ali-10 iqela leenkwenkwezi.';
+
+  @override
+  String get constellationDone => 'Iqela leenkwenkwezi ligqityiwe!';
+
+  @override
+  String get story1 => 'Oomatiloshe bayifumene kwakhona indlela.';
+
+  @override
+  String get story2 => 'Iintaka ziqalile ukubhabha ebusuku.';
+
+  @override
+  String get story3 => 'Abantwana banqwenela kwakhona ezinkwenkwezini.';
+
+  @override
+  String get story4 => 'Inyanga ibuyele kubahlobo bayo bakudala.';
+
+  @override
+  String get story5 => 'Ubumnyama burhoxile ngasemva komda wesibhakabhaka.';
+
+  @override
+  String get story6 => 'Amazwe akude alubonile ukhanyo lwakho.';
+
+  @override
+  String get story7 => 'Isibhakabhaka siyacula kwakhona.';
+
+  @override
+  String get story8 =>
+      'Zonke iinkwenkwezi ziyakhanya. Esi sibhakabhaka sesakho ngoku.';
+
+  @override
   String get calendar => 'Ikhalenda';
 
   @override

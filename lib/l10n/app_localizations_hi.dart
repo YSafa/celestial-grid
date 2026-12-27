@@ -901,6 +901,40 @@ class AppLocalizationsHi extends AppLocalizations {
       'सिर्फ़ मज़े के लिए: तारों की धूल, रिकॉर्ड या सिलसिला नहीं।';
 
   @override
+  String get sky => 'आकाश';
+
+  @override
+  String get skyNote =>
+      'हर हल किया लेवल एक तारा जलाता है, हर 10 लेवल एक तारामंडल।';
+
+  @override
+  String get constellationDone => 'तारामंडल पूरा!';
+
+  @override
+  String get story1 => 'नाविकों को फिर से रास्ता मिल गया।';
+
+  @override
+  String get story2 => 'पक्षी रात में उड़ने लगे।';
+
+  @override
+  String get story3 => 'बच्चे फिर तारों से मन्नत माँगते हैं।';
+
+  @override
+  String get story4 => 'चाँद पुराने दोस्तों के पास लौट आया।';
+
+  @override
+  String get story5 => 'अँधेरा क्षितिज के पीछे चला गया।';
+
+  @override
+  String get story6 => 'दूर की दुनियाओं ने आपकी रोशनी देखी।';
+
+  @override
+  String get story7 => 'आकाश फिर से गा रहा है।';
+
+  @override
+  String get story8 => 'सारे तारे चमक रहे हैं। यह आकाश अब आपका है।';
+
+  @override
   String get calendar => 'कैलेंडर';
 
   @override

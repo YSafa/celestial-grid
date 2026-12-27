@@ -899,6 +899,40 @@ class AppLocalizationsMr extends AppLocalizations {
   String get freePlayNote => 'फक्त मजेसाठी: तारकाधूळ, विक्रम किंवा सलगता नाही.';
 
   @override
+  String get sky => 'आकाश';
+
+  @override
+  String get skyNote =>
+      'तुम्ही सोडवलेला प्रत्येक स्तर एक तारा उजळतो, दर 10 स्तरांनी एक तारकासमूह.';
+
+  @override
+  String get constellationDone => 'तारकासमूह पूर्ण!';
+
+  @override
+  String get story1 => 'खलाशांना पुन्हा वाट सापडली.';
+
+  @override
+  String get story2 => 'पक्षी रात्री उडू लागले.';
+
+  @override
+  String get story3 => 'मुले पुन्हा ताऱ्यांकडे इच्छा मागतात.';
+
+  @override
+  String get story4 => 'चंद्र जुन्या मित्रांकडे परतला.';
+
+  @override
+  String get story5 => 'अंधार क्षितिजामागे गेला.';
+
+  @override
+  String get story6 => 'दूरच्या जगांनी तुमचा प्रकाश पाहिला.';
+
+  @override
+  String get story7 => 'आकाश पुन्हा गात आहे.';
+
+  @override
+  String get story8 => 'सर्व तारे चमकत आहेत. हे आकाश आता तुमचे आहे.';
+
+  @override
   String get calendar => 'दिनदर्शिका';
 
   @override

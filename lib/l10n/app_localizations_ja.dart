@@ -828,6 +828,39 @@ class AppLocalizationsJa extends AppLocalizations {
   String get freePlayNote => 'お楽しみ用です。星くず・記録・連続記録はつきません。';
 
   @override
+  String get sky => '星空';
+
+  @override
+  String get skyNote => 'レベルをクリアするたびに星がひとつ灯り、10レベルで星座が完成します。';
+
+  @override
+  String get constellationDone => '星座が完成しました！';
+
+  @override
+  String get story1 => '船乗りたちが再び道を見つけました。';
+
+  @override
+  String get story2 => '鳥たちが夜空を飛び始めました。';
+
+  @override
+  String get story3 => '子どもたちがまた星に願いをかけています。';
+
+  @override
+  String get story4 => '月が古い友だちと再会しました。';
+
+  @override
+  String get story5 => '闇が地平線の向こうへ退きました。';
+
+  @override
+  String get story6 => '遠い世界があなたの光を見つけました。';
+
+  @override
+  String get story7 => '空が再び歌っています。';
+
+  @override
+  String get story8 => 'すべての星が輝いています。この空はもうあなたのものです。';
+
+  @override
   String get calendar => 'カレンダー';
 
   @override

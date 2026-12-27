@@ -901,6 +901,40 @@ class AppLocalizationsSi extends AppLocalizations {
       'විනෝදයට පමණයි: තරු දූවිලි, වාර්තා හෝ අඛණ්ඩතාව නැත.';
 
   @override
+  String get sky => 'අහස';
+
+  @override
+  String get skyNote =>
+      'ඔබ විසඳන සෑම මට්ටමක්ම තරුවක් දල්වයි, සෑම මට්ටම් 10කටම තරු රටාවක්.';
+
+  @override
+  String get constellationDone => 'තරු රටාව සම්පූර්ණයි!';
+
+  @override
+  String get story1 => 'නැවියන්ට නැවත මග හමු විය.';
+
+  @override
+  String get story2 => 'කුරුල්ලෝ රාත්‍රියේ පියාඹන්නට පටන් ගත්හ.';
+
+  @override
+  String get story3 => 'ළමයි නැවත තරු දෙස බලා පතති.';
+
+  @override
+  String get story4 => 'සඳ පැරණි මිතුරන් වෙත පැමිණියේය.';
+
+  @override
+  String get story5 => 'අඳුර ක්ෂිතිජය පිටුපසට ගියේය.';
+
+  @override
+  String get story6 => 'දුර ලෝක ඔබේ එළිය දුටුවේය.';
+
+  @override
+  String get story7 => 'අහස නැවත ගයයි.';
+
+  @override
+  String get story8 => 'සියලු තරු බබළයි. මේ අහස දැන් ඔබේය.';
+
+  @override
   String get calendar => 'දින දර්ශනය';
 
   @override

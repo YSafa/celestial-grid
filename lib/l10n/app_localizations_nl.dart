@@ -911,6 +911,40 @@ class AppLocalizationsNl extends AppLocalizations {
       'Gewoon voor de lol: geen sterrenstof, records of reeks.';
 
   @override
+  String get sky => 'Hemel';
+
+  @override
+  String get skyNote =>
+      'Elk level dat je oplost ontsteekt een ster, elke 10 levels een sterrenbeeld.';
+
+  @override
+  String get constellationDone => 'Sterrenbeeld voltooid!';
+
+  @override
+  String get story1 => 'Zeelui vinden hun weg weer.';
+
+  @override
+  String get story2 => 'Vogels zijn \'s nachts gaan vliegen.';
+
+  @override
+  String get story3 => 'Kinderen doen weer een wens bij de sterren.';
+
+  @override
+  String get story4 => 'De maan is terug bij oude vrienden.';
+
+  @override
+  String get story5 => 'Het duister trok zich terug achter de horizon.';
+
+  @override
+  String get story6 => 'Verre werelden hebben jouw licht gezien.';
+
+  @override
+  String get story7 => 'De hemel zingt weer.';
+
+  @override
+  String get story8 => 'Alle sterren stralen. Deze hemel is nu van jou.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override

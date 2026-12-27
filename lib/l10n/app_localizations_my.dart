@@ -901,6 +901,41 @@ class AppLocalizationsMy extends AppLocalizations {
   String get freePlayNote => 'ပျော်ရုံသာ - ကြယ်မှုန်၊ စံချိန်၊ ဆက်တိုက် မရပါ။';
 
   @override
+  String get sky => 'ကောင်းကင်';
+
+  @override
+  String get skyNote =>
+      'ဖြေရှင်းသော အဆင့်တိုင်းက ကြယ်တစ်လုံးကို ထွန်းလင်းစေပြီး ၁၀ ဆင့်တိုင်းက ကြယ်စုတစ်စုကို ထွန်းလင်းစေသည်။';
+
+  @override
+  String get constellationDone => 'ကြယ်စု ပြီးပြည့်စုံပြီ။';
+
+  @override
+  String get story1 => 'သင်္ဘောသားတို့ လမ်းပြန်တွေ့ပြီ။';
+
+  @override
+  String get story2 => 'ငှက်များ ညဘက် ပျံသန်းစပြုပြီ။';
+
+  @override
+  String get story3 => 'ကလေးများ ကြယ်များထံ ဆုတောင်းကြပြန်ပြီ။';
+
+  @override
+  String get story4 => 'လမင်းသည် မိတ်ဟောင်းများထံ ပြန်ရောက်ပြီ။';
+
+  @override
+  String get story5 => 'အမှောင်သည် မိုးကုပ်စက်ဝိုင်းနောက်သို့ ဆုတ်သွားပြီ။';
+
+  @override
+  String get story6 => 'ဝေးကွာသော ကမ္ဘာများက သင့်အလင်းကို မြင်ပြီ။';
+
+  @override
+  String get story7 => 'ကောင်းကင်က သီချင်းပြန်ဆိုနေပြီ။';
+
+  @override
+  String get story8 =>
+      'ကြယ်အားလုံး တောက်ပနေပြီ။ ဤကောင်းကင်သည် ယခု သင့်အပိုင်ဖြစ်သည်။';
+
+  @override
   String get calendar => 'ပြက္ခဒိန်';
 
   @override

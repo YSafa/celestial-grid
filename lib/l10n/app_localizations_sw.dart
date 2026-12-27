@@ -898,6 +898,40 @@ class AppLocalizationsSw extends AppLocalizations {
       'Kwa burudani tu: hakuna vumbi la nyota, rekodi wala mfululizo.';
 
   @override
+  String get sky => 'Anga';
+
+  @override
+  String get skyNote =>
+      'Kila kiwango unachotatua huwasha nyota, kila viwango 10 kundinyota.';
+
+  @override
+  String get constellationDone => 'Kundinyota limekamilika!';
+
+  @override
+  String get story1 => 'Mabaharia wamepata njia tena.';
+
+  @override
+  String get story2 => 'Ndege wameanza kuruka usiku.';
+
+  @override
+  String get story3 => 'Watoto wanaomba matakwa kwa nyota tena.';
+
+  @override
+  String get story4 => 'Mwezi umerudi kwa marafiki wa zamani.';
+
+  @override
+  String get story5 => 'Giza limerudi nyuma ya upeo wa macho.';
+
+  @override
+  String get story6 => 'Dunia za mbali zimeona nuru yako.';
+
+  @override
+  String get story7 => 'Anga linaimba tena.';
+
+  @override
+  String get story8 => 'Nyota zote zinang\'aa. Anga hili sasa ni lako.';
+
+  @override
   String get calendar => 'Kalenda';
 
   @override

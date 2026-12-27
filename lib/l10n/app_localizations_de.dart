@@ -913,6 +913,40 @@ class AppLocalizationsDe extends AppLocalizations {
       'Nur zum Spaß: kein Sternenstaub, keine Rekorde, keine Serie.';
 
   @override
+  String get sky => 'Himmel';
+
+  @override
+  String get skyNote =>
+      'Jedes gelöste Level entzündet einen Stern, alle 10 Level ein Sternbild.';
+
+  @override
+  String get constellationDone => 'Sternbild vollendet!';
+
+  @override
+  String get story1 => 'Seeleute finden wieder ihren Weg.';
+
+  @override
+  String get story2 => 'Vögel fliegen nun auch bei Nacht.';
+
+  @override
+  String get story3 => 'Kinder wünschen sich wieder etwas bei den Sternen.';
+
+  @override
+  String get story4 => 'Der Mond ist zurück bei alten Freunden.';
+
+  @override
+  String get story5 => 'Die Dunkelheit wich hinter den Horizont.';
+
+  @override
+  String get story6 => 'Ferne Welten haben dein Licht gesehen.';
+
+  @override
+  String get story7 => 'Der Himmel singt wieder.';
+
+  @override
+  String get story8 => 'Alle Sterne leuchten. Dieser Himmel gehört jetzt dir.';
+
+  @override
   String get calendar => 'Kalender';
 
   @override
