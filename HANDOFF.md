@@ -46,8 +46,8 @@ _Son güncelleme: 2026-12-26_
 - 2.3.0 (32) yazıldı: takımyıldız yolculuğu. Telefonda (USB, 27.12) tamam: açılış, düello + bağlantı, takvim, gökyüzü, sakin mod.
   Kullanıcı isteğiyle yıldız uçuşu yavaşladı (1,8 sn) ve istatistiğe sakin mod sayısı eklendi: hızını onaylasın
 - **2.3.0 (32) 27.12'de yayına girdi.** Yeni mağaza açıklaması ve 8'er görsel (EN + TR) aynı gün incelemeye gönderildi; bitmeden
-  Play Console'da başka değişiklik gönderme (baştan başlar). Kullanıcı USB sürümünü kaldırıp Play'den kursun (Google Play'e
-  bağlı), sonra düello bağlantısı Play imzasıyla da oyunu açıyor mu dene (`pm get-app-links` → `verified`)
+  Play Console'da başka değişiklik gönderme (baştan başlar). Kullanıcı Play'den yeniden kurdu, düello bağlantısı
+  Play sürümünde de oyunu açıyor
 - Dahili testteki "BEN" listesinin işareti 27.12'de kaldırıldı: hiçbir test kanalında test kullanıcısı yok
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
