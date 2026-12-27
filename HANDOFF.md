@@ -31,10 +31,8 @@ _Son güncelleme: 2026-12-26_
 - Türkçe mağaza girişi incelemeye gönderildi
 
 ## Sıradaki adım
-0. 2.1.1 (24) 26.12'de yayına girdi, etiket `v2.1.1` atıldı. Test listesini kaldırma değişikliği incelemeye gönderildi;
-   onaylanınca arkadaşlar herkese açık yorum yazabilir
-1. Mağaza metni (binairo, takuzu, sudoku kelimeleri; EN + TR) 26.12'de test listesiyle birlikte incelemeye gönderildi.
-   İkisi onaylanmadan yeni değişiklik gönderme (inceleme baştan başlar). Yapay zeka beyanı: "etiketleme" (kullanıcı kararı)
+0. 2.1.1 (24) yayında. Yeni mağaza metni ve test listesinin kaldırılması 27.12'de onaylandı, incelemede bekleyen bir şey yok:
+   yeni sürüm gönderilebilir, arkadaşlar herkese açık yorum yazabilir
 4. App Check → Enforce'tan ÖNCE: Firebase proje ayarlarına telefondaki imzanın SHA-256'sını ekle (Play Integrity
    bunu ister; şu an sadece izlemede, bir şey bozulmuyor), sonra istek grafiğine bak
 5. İstersen TR ekran görüntüleri (Play ürün adlarının Türkçesi tamam)
@@ -50,7 +48,7 @@ _Son güncelleme: 2026-12-26_
   get-app-links com.ysafa.binario` → verified olmalı). GBox için ayrı çözüm yok (kullanıcı kararı)
 - 2.3.0 (32) yazıldı: takımyıldız yolculuğu. Telefonda (USB, 27.12) tamam: açılış, düello + bağlantı, takvim, gökyüzü, sakin mod.
   Kullanıcı isteğiyle yıldız uçuşu yavaşladı (1,8 sn) ve istatistiğe sakin mod sayısı eklendi: hızını onaylasın
-- **SIRADAKİ: tek yayın.** `v2.2.0` ve `v2.3.0` etiketle, mağaza metni incelemesi bitmişse AAB'yi yükle (kullanıcı yükler),
+- **SIRADAKİ: tek yayın.** `v2.2.0` ve `v2.3.0` etiketle, `dist/CelestialGrid-2.3.0.aab` yüklenir (kullanıcı yükler),
   sürüm notu `CHANGELOG` 2.1.2-2.3.0. İyi olur: yeni ekranlarla mağaza görselleri
 7. Fikirler: daha fazla tema, arka planda süs; bölüm sıralaması 25'ten fazla; rozet sadece ipucuna baksın
    (sunucuda hints ayrı alan gerekir)
