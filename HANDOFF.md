@@ -46,6 +46,10 @@ _Son güncelleme: 2026-12-26_
      seri, Play linki. Tahta/çözüm yok (yıldız-ay ızgarası cevabın kendisi). Emojiler kodda, çeviride değil
   3. Yorum penceresi: Google'ın kendisi (in-app review). En az 15 çözüm + ilk açılıştan 3 gün sonra, günlük kazanınca ya da
      rekorda; reklam veya bildirim sorusuyla aynı anda değil, bir sürümde en fazla bir deneme. Önce "beğendin mi" sorulmaz
+  4. Sıralama açılışta yavaş (kullanıcı bildirdi, onay bekliyor): istekler sırayla gidiyor (günlük 4, bölüm 2; PC'de ~300 ms,
+     paralel ~80 ms), açılışta buna ilk bağlantı + oturum + App Check (Play Integrity) ekleniyor (telefonda ölçülmedi, asıl
+     payın bu olduğu tahmin). Çözüm: son görülen tabloyu hemen göster, arkada yenile; istekleri paralel yap
+  5. Reklam sıklığı aynı kalır (`AdRules`): yeni pencerelerde/günlükte reklam yok
   - Ortak: Play yoksa (GBox, Windows, USB kurulum) üçü de sessizce atlar; yeni kayıt anahtarı `allowList`'e; servisler
     sahte sürümlü (test/Windows); metinler TR+EN, sonra 84 dil; R8 sonrası telefonda dene
   - Bilinen sınır: güncelleme penceresi ilk kez 2.1.2'den SONRAKİ sürümde görünür; yorum penceresini Google her
