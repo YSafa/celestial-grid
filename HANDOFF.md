@@ -76,5 +76,11 @@ _Son güncelleme: 2026-12-26_
 - Ekran görüntüsünde kazanma panelindeki buton tembel listede çizilmez → menüden ilerle
 - `dart format lib test` ilgisiz dosyaları biçimler → sadece değişen dosyalar
 
+## Disk temizliği (kullanıcı kararı, 28.12.2026)
+- `build\windows` silindi (10 GB). Kullanıcı Windows'ta denemek istemiyor, istemeden yeniden oluşturma
+- Oyun tamamen bitip güncelleme atılmayacağı zaman (kullanıcı söyleyince) silinebilir: `build` (8 GB; içinde yüklenmemiş
+  `build/daily` bulmacası kalmadığına bak), `.dart_tool` (4,8 GB), `%USERPROFILE%\.gradle` (8,7 GB; önce başka Android
+  projesi kullanıyor mu sor). O zamana kadar DOKUNMA: güncelleme derlemesini hızlandırıyorlar
+
 ## Açık sorular
 - Arka plan müziği, başarımlar; az konuşulan dillerin çevirileri anadili konuşan biri tarafından kontrol edilmedi

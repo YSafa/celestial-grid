@@ -18,7 +18,8 @@ liderlik tablosu + seri. Bilerek yok: zorluk seçimi, farklı tahta boyutları.
 ## Kurallar
 - Kodu tamamen Claude yazar. Kod/yorum İngilizce, her sınıf ve önemli fonksiyona doc yorumu; kullanıcıya Türkçe.
 - `core/` saf Dart, Flutter'a bağımlı olamaz; her core adımı testle biter.
-- Her adım sonunda uygulamada neyi nasıl deneyeceğini söyle; değişiklikten sonra `--phone` pencereyi aç.
+- Her adım sonunda uygulamada neyi nasıl deneyeceğini söyle; deneme telefonda yapılır. Windows
+  (`--phone`) penceresini sadece kullanıcı isterse aç (`build\windows` 10 GB olur, Firebase paketi yeniden iner).
 - Alt ajan serbest: sadece gerçekten zaman kazandırıyor ve çok token harcatmıyorsa.
 - Görsel işlerde Figma tasarımına bağlı kal (`design/figma-make/celestial-grid/src/app/`).
 - Büyük adımda önce planı anlat, onay al. Sadece istenen yere dokun. Hata düzeltme ile refactor'u karıştırma.
