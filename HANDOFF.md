@@ -76,6 +76,10 @@ _Son güncelleme: 2026-12-26_
 - Ekran görüntüsünde kazanma panelindeki buton tembel listede çizilmez → menüden ilerle
 - `dart format lib test` ilgisiz dosyaları biçimler → sadece değişen dosyalar
 
+## Reklam gösterim oranı
+- 28.12.2026'da incelendi, kod değişmedi. Ocak ortasında tekrar bak. Rakamlar Claude'un özel notunda (ad-show-rate);
+  AdMob istatistiklerini bu depoya yazma (depo herkese açık)
+
 ## Disk temizliği (kullanıcı kararı, 28.12.2026)
 - `build\windows` silindi (10 GB). Kullanıcı Windows'ta denemek istemiyor, istemeden yeniden oluşturma
 - Oyun tamamen bitip güncelleme atılmayacağı zaman (kullanıcı söyleyince) silinebilir: `build` (8 GB; içinde yüklenmemiş
