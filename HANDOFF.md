@@ -87,4 +87,6 @@ _Son güncelleme: 2026-12-26_
   projesi kullanıyor mu sor). O zamana kadar DOKUNMA: güncelleme derlemesini hızlandırıyorlar
 
 ## Açık sorular
+- BELKİ (karar yok, sonraki güncellemelerde düşünülecek): kazanma ekranındaki "2x toz" reklamına günlük sınır. Sayı belli
+  değil (15 ya da 20 konuşuldu). Yapılırsa sınıra gelince düğme gizlensin. Kullanıcı istemeden ekleme, AdMob ayarını da değiştirme
 - Arka plan müziği, başarımlar; az konuşulan dillerin çevirileri anadili konuşan biri tarafından kontrol edilmedi
