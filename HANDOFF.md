@@ -86,10 +86,20 @@ _Son güncelleme: 2026-12-26_
   `build/daily` bulmacası kalmadığına bak), `.dart_tool` (4,8 GB), `%USERPROFILE%\.gradle` (8,7 GB; önce başka Android
   projesi kullanıyor mu sor). O zamana kadar DOKUNMA: güncelleme derlemesini hızlandırıyorlar
 
+## Sonraki sürüme girecekler (kullanıcı onayladı, 31.12.2026; sürüm çıkarılacağı zaman yazılacak)
+- Tam ekran reklam kazanma ekranından ÖNCE gelsin (şu an "Sonraki"/Ana menü'ye basınca geliyor). AdMob "Next" düğmesinden
+  önce çıkmasını öneriyor: support.google.com/admob/answer/6201350; Play beklenmedik reklamı yasaklıyor (answer/9857753)
+  - İstek: sırası gelen (3.) bölüm başlarken; yüklenen reklam 1 saat geçerli, eskidiyse yenisini iste
+  - Bölüm bitince ~1 sn bitmiş tahta (dokunma kapalı), sonra reklam, sonra kazanma ekranı. "Sonraki"den sonra reklam yok
+  - Hazır değilse kazanma ekranı hemen açılır, reklam sonraki bölümün sonuna kalır
+  - Aynı kalır: 3 bölümde bir, ilk 10 bölüm, takımyıldız biten bölüm ve reklamsız oyuncuda yok. "2x toz" teklifi reklamdan
+    sonra kalır (`watchedRewarded` kuralı anlamını yitirir)
+  - Testler (`ads_test`, `economy_ui_test`, `sky_ui_test`) ve CLAUDE.md'deki reklam satırları da değişecek. Kullanıcı
+    reklamsız: telefonda reklamlı bir hesapla denenmeli
+
 ## Açık sorular
 - BELKİ (karar yok, sonraki güncellemelerde düşünülecek): kazanma ekranındaki "2x toz" reklamına günlük sınır. Sayı belli
   değil (15 ya da 20 konuşuldu). Yapılırsa sınıra gelince düğme gizlensin. Kullanıcı istemeden ekleme, AdMob ayarını da değiştirme
 - 31.12.2026'da kontrol edildi, değişiklik gerekmedi: paylaşma (günlük + düello) 84 dilde oyuncunun dilinde (sadece düello
-  web sayfası TR/EN, öteki diller İngilizce görür). Tam ekran reklam zaten 3. çözümün kazanma ekranından çıkarken gelir;
-  yüklenmediyse, "2x toz" izlendiyse ya da takımyıldız bittiyse sonraki kazanmaya kalır
+  web sayfası TR/EN, öteki diller İngilizce görür).
 - Arka plan müziği, başarımlar; az konuşulan dillerin çevirileri anadili konuşan biri tarafından kontrol edilmedi
