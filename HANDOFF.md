@@ -89,4 +89,7 @@ _Son güncelleme: 2026-12-26_
 ## Açık sorular
 - BELKİ (karar yok, sonraki güncellemelerde düşünülecek): kazanma ekranındaki "2x toz" reklamına günlük sınır. Sayı belli
   değil (15 ya da 20 konuşuldu). Yapılırsa sınıra gelince düğme gizlensin. Kullanıcı istemeden ekleme, AdMob ayarını da değiştirme
+- 31.12.2026'da kontrol edildi, değişiklik gerekmedi: paylaşma (günlük + düello) 84 dilde oyuncunun dilinde (sadece düello
+  web sayfası TR/EN, öteki diller İngilizce görür). Tam ekran reklam zaten 3. çözümün kazanma ekranından çıkarken gelir;
+  yüklenmediyse, "2x toz" izlendiyse ya da takımyıldız bittiyse sonraki kazanmaya kalır
 - Arka plan müziği, başarımlar; az konuşulan dillerin çevirileri anadili konuşan biri tarafından kontrol edilmedi
